@@ -17,6 +17,12 @@ ARMS = ('ordinary', 'assisted')
 FOUR_ARMS = ('ordinary', 'instructed', 'superpowers', 'assisted')
 PAIRS = (('ordinary', 'instructed'), ('ordinary', 'superpowers'), ('instructed', 'assisted'),
          ('superpowers', 'assisted'), ('ordinary', 'assisted'))
+# docs/superpowers/specs/2026-11-29-heldout-gemini-design.md: one pair, so Holm leaves it unchanged.
+GEMINI_PAIRS = (('ordinary', 'instructed'),)
+# docs/superpowers/specs/2026-11-29-heldout-wording-design.md: each wording against the instruction.
+WORDING_PAIRS = (('generic', 'instructed'), ('tdd', 'instructed'))
+STUDIES = {'four': (FOUR_ARMS, PAIRS), 'gemini': (('ordinary', 'instructed'), GEMINI_PAIRS),
+           'wording': (('instructed', 'generic', 'tdd'), WORDING_PAIRS)}
 
 
 def _by_task(graded, arms):
@@ -70,8 +76,12 @@ def _runs(records, graded):
 
 def _per_arm(graded, arms):
     by_arm = {arm: [r for r in graded if r['arm'] == arm] for arm in arms}
+    # Antigravity counts its model requests; Claude Code's records carry cost instead.
+    requests = {arm: [r['observation']['requests'] for r in runs if 'requests' in r.get('observation', {})]
+                for arm, runs in by_arm.items()}
     return {'mean_seconds': {arm: sum(r['seconds'] for r in runs) / len(runs) if runs else None
                              for arm, runs in by_arm.items()},
+            'mean_requests': {arm: sum(n) / len(n) if n else None for arm, n in requests.items()},
             'total_cost': {arm: round(sum(r['cost'] or 0 for r in runs), 4) for arm, runs in by_arm.items()}}
 
 
@@ -83,27 +93,29 @@ def analyse(records):
             'primary': pair, 'secondary': {'resolve': resolve, **_per_arm(graded, ARMS)}}
 
 
-def four(records):
+def four(records, arms=FOUR_ARMS, pairs=PAIRS):
     graded = [r for r in records if r['state'] == 'graded']
-    pairs = {f'{a} - {b}': compare(records, a, b) for a, b in PAIRS}
-    for value, adjusted in zip(pairs.values(), holm([value['p'] for value in pairs.values()])):
+    compared = {f'{a} - {b}': compare(records, a, b) for a, b in pairs}
+    for value, adjusted in zip(compared.values(), holm([value['p'] for value in compared.values()])):
         value['holm_p'] = adjusted
-    resolved = {arm: [r for r in graded if r['arm'] == arm and r['resolved']] for arm in FOUR_ARMS}
-    return {'runs': _runs(records, graded), 'tasks': len(_by_task(graded, FOUR_ARMS)),
-            'primary': pairs,
+    resolved = {arm: [r for r in graded if r['arm'] == arm and r['resolved']] for arm in arms}
+    return {'runs': _runs(records, graded), 'tasks': len(_by_task(graded, arms)),
+            'primary': compared,
             'secondary': {'resolved_changing_a_test': {arm: {'resolved': len(runs),
                                                             'changing_a_test': sum(bool(r.get('changes_test')) for r in runs)}
                                                       for arm, runs in resolved.items()},
-                          **_per_arm(graded, FOUR_ARMS)}}
+                          **_per_arm(graded, arms)}}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('results', type=Path, help='a JSON list of run records')
     parser.add_argument('--four-arms', action='store_true', help='the 2026-11-26 study: five pairs, Holm-adjusted')
+    parser.add_argument('--study', choices=('gemini', 'wording'), help='the 2026-11-29 studies, by their designs')
     args = parser.parse_args()
     records = json.loads(args.results.read_text(encoding='utf8'))
-    print(json.dumps(four(records) if args.four_arms else analyse(records), indent=2))
+    study = 'four' if args.four_arms else args.study
+    print(json.dumps(four(records, *STUDIES[study]) if study else analyse(records), indent=2))
 
 
 if __name__ == '__main__':

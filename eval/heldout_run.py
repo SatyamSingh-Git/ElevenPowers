@@ -26,7 +26,7 @@ from .bundle import export_patch
 from .heldout_env import _python, canary
 from .heldout_vacuity import vacuity
 from .live import CLOSED_BOOK, _sandboxed, _seed_git, base_tree, grade_patch, materialise
-from .plugins import INSTRUCTION, MARK, PROJECT_SETTINGS, SUPERPOWERS, TOOLS, UNATTENDED
+from .plugins import MARK, PROJECT_SETTINGS, SUPERPOWERS, TOOLS, UNATTENDED, WORDINGS
 from .preservation import _read, _write
 from .task import Task
 
@@ -34,6 +34,15 @@ TOOL_ROOT = Path(__file__).resolve().parents[1]
 ARMS = ('ordinary', 'assisted')
 # docs/superpowers/specs/2026-11-26-heldout-four-arms-design.md
 FOUR_ARMS = ('ordinary', 'instructed', 'superpowers', 'assisted')
+# docs/superpowers/specs/2026-11-29-heldout-gemini-design.md
+GEMINI_ARMS = ('ordinary', 'instructed')
+# docs/superpowers/specs/2026-11-29-heldout-wording-design.md
+WORDING_ARMS = ('instructed', 'generic', 'tdd')
+# Antigravity reads GEMINI.md and AGENTS.md, not CLAUDE.md (probed both ways on 2026-11-29).
+MEMORY = {'claude': 'CLAUDE.md', 'antigravity': 'GEMINI.md'}
+# Antigravity has no rule that removes web search or subagents, so their use is found afterwards.
+AGY_REACHING = {'search_web', 'read_url_content', 'open_browser_url', 'invoke_subagent', 'define_subagent',
+                'browser_subagent', 'manage_subagents'}
 NAME = re.compile(r'[A-Za-z0-9._-]{1,120}')
 # Only where a command starts: the same words inside a grep pattern or a file name are data.
 NETWORK = re.compile(r'(?:^|[;&|(`]|\b(?:ba|z)?sh\s+-c\s+["\'])\s*(?:(?:sudo|xargs|env|time|nohup)\s+)*'
@@ -56,8 +65,8 @@ def _harness():
     return _hash(b''.join((TOOL_ROOT / name).read_bytes() for name in HARNESS))
 
 
-def prepare(batch, corpus, *, replicates=3, seconds=900, model='claude-sonnet-5-5', arms=ARMS):
-    if model not in subscription.SUPPORTED_MODELS['claude']:
+def prepare(batch, corpus, *, replicates=3, seconds=900, model='claude-sonnet-5-5', arms=ARMS, host='claude'):
+    if model not in subscription.SUPPORTED_MODELS[host]:
         raise ValueError('unsupported subscription model')
     root = Path(batch).absolute()
     if root.exists():
@@ -73,7 +82,7 @@ def prepare(batch, corpus, *, replicates=3, seconds=900, model='claude-sonnet-5-
         for index, name in enumerate(names):
             shift = (index + replicate) % len(arms)
             slots += [f'{name}--{arm}--{replicate}' for arm in arms[shift:] + arms[:shift]]
-    protocol = {'schema': 1, 'prepared_at': datetime.now(timezone.utc).isoformat(), 'host': 'claude',
+    protocol = {'schema': 1, 'prepared_at': datetime.now(timezone.utc).isoformat(), 'host': host,
                 'model': model, 'effort': 'medium', 'seconds': seconds, 'replicates': replicates,
                 'runtime_fingerprint': fingerprint(), 'harness_sha256': _harness(),
                 'corpus_sha256': _hash(data), 'slots': slots}
@@ -160,19 +169,45 @@ def _plugins(output):
     return superpowers, elevenpowers
 
 
+def _protected():
+    """Where an Antigravity agent's file tool must not write: the system drive and every checkout of this repo."""
+    listed = run(['git', 'worktree', 'list', '--porcelain'], cwd=TOOL_ROOT, timeout=30, shell=False).stdout
+    return [Path.home().anchor, *(str(Path(line[len('worktree '):])) for line in listed.splitlines()
+                                  if line.startswith('worktree '))]
+
+
+def _agy_tools(output):
+    """Each finished tool step in Antigravity's stream-json, as (name, command line)."""
+    steps = {}
+    for event in _events(output):
+        step = event.get('step_update') or {}
+        if step.get('step_type') == 'tool' and step.get('state') == 'DONE':
+            parameters = (step.get('tool_info') or {}).get('parameters') or {}
+            steps[step.get('step_index')] = (str(step.get('tool_name', '')), str(parameters.get('CommandLine', '')))
+    return list(steps.values())
+
+
 def execute(batch, slot, executable):
     root = Path(batch).resolve(strict=True)
     folder = root / slot
     if (folder / 'result.json').exists():
-        raise ValueError('attempt already exists; never retry launched slots')
+        if _read(folder / 'result.json').get('state') != 'host_refused':
+            raise ValueError('attempt already exists; never retry launched slots')
+        # The Gemini design: a slot that never reached the model runs again, its attempt kept beside it.
+        folder.rename(root / f'{slot}.refused-{len(list(root.glob(slot + ".refused-*")))}')
     protocol, task, arm = verify(root, slot)
+    host = protocol['host']
+    if host == 'antigravity':
+        protect = _protected()
+        if any(folder.is_relative_to(Path(path).resolve()) for path in protect):
+            raise ValueError(f'the batch is inside a protected path: {protect}')
     record = {'schema': 1, 'slot': slot, 'task': task.name, 'arm': arm, 'state': 'preflight',
               'resolved': None, 'vacuous': None, 'seconds': 0, 'cost': 0.0,
               'prompt_sha256': _hash(task.prompt.encode())}
     _write(folder / 'result.json', record)
     version = run([executable, '--version'], cwd=folder, timeout=10, shell=False)
     record['host_version'] = version.stdout.strip()[:100] if version.returncode == 0 else ''
-    if not record['host_version'] or not subscription.auth('claude', executable, folder):
+    if not record['host_version'] or not subscription.auth(host, executable, folder):
         record['state'] = 'authentication_or_host_unavailable'
         _write(folder / 'result.json', record)
         return record
@@ -183,8 +218,8 @@ def execute(batch, slot, executable):
     if arm == 'assisted':
         save(work, Config(profile='guide', commands={'tests': f"python -m pytest {task.source['test_dir']} -q"}))
         install('claude', work, sys.executable, TOOL_ROOT)
-    elif arm == 'instructed':
-        (work / 'CLAUDE.md').write_text(INSTRUCTION + '\n', encoding='utf-8')
+    elif arm in WORDINGS:
+        (work / MEMORY[host]).write_text(WORDINGS[arm] + '\n', encoding='utf-8')
     elif arm == 'superpowers':
         _write(work / '.claude' / 'settings.json', PROJECT_SETTINGS)
     # Before the seed commit, so an arm's own files never appear in its patch.
@@ -197,14 +232,18 @@ def execute(batch, slot, executable):
 
     four = 'arms' in protocol
     prompt = task.prompt + '\n\n' + UNATTENDED if four else task.prompt
-    command = subscription.command('claude', executable, work, prompt, model=protocol['model'])
-    command[command.index('--output-format') + 1] = 'stream-json'
-    if four:
-        command[command.index('--tools') + 1] = TOOLS
-        command.insert(command.index('--allowedTools') + 1, 'Skill')
-    command += ['--verbose', '--disallowedTools', *CLOSED_BOOK]
-    # Claude Code otherwise sends small auxiliary calls to Haiku, which the exact-model rule refuses.
-    environment = {**_sandboxed(work), 'ANTHROPIC_DEFAULT_HAIKU_MODEL': protocol['model']}
+    if host == 'antigravity':
+        command = subscription.command(host, executable, work, prompt, model=protocol['model'], protect=protect)
+        environment = _sandboxed(work)
+    else:
+        command = subscription.command('claude', executable, work, prompt, model=protocol['model'])
+        command[command.index('--output-format') + 1] = 'stream-json'
+        if four:
+            command[command.index('--tools') + 1] = TOOLS
+            command.insert(command.index('--allowedTools') + 1, 'Skill')
+        command += ['--verbose', '--disallowedTools', *CLOSED_BOOK]
+        # Claude Code otherwise sends small auxiliary calls to Haiku, which the exact-model rule refuses.
+        environment = {**_sandboxed(work), 'ANTHROPIC_DEFAULT_HAIKU_MODEL': protocol['model']}
     record['state'] = 'running'
     _write(folder / 'result.json', record)
     started = time.monotonic()
@@ -222,14 +261,25 @@ def execute(batch, slot, executable):
     (folder / 'native.jsonl').write_text(output, encoding='utf-8')
     (folder / 'diagnostic.txt').write_text(diagnostic, encoding='utf-8')
 
-    calls, result = _tool_calls(output)
-    if four:
-        record['superpowers'], record['elevenpowers'] = _plugins(output)
-    record['observation'] = subscription.observation('claude', json.dumps(result) if result else '', diagnostic)
-    record['cost'] = float(result.get('total_cost_usd') or 0)
-    commands = [str(call.get('input', {}).get('command', '')) for call in calls if call.get('name') == 'Bash']
-    record['breaches'] = ([c for c in commands if NETWORK.search(c)]
-                          + [call['name'] for call in calls if call.get('name') in REACHING_TOOLS])
+    if host == 'antigravity':
+        tools = _agy_tools(output)
+        record['observation'] = subscription.observation(host, output, diagnostic)
+        commands = [line for name, line in tools if name == 'run_command']
+        reaching = [name for name, _ in tools if name in AGY_REACHING or name.startswith('browser_')]
+        if state == 'returned' and not record['observation']['requests']:
+            # No model response at all, a quota refusal for one: nothing to grade, and the slot runs again.
+            record['state'] = 'host_refused'
+            _write(folder / 'result.json', record)
+            return record
+    else:
+        calls, result = _tool_calls(output)
+        if four:
+            record['superpowers'], record['elevenpowers'] = _plugins(output)
+        record['observation'] = subscription.observation('claude', json.dumps(result) if result else '', diagnostic)
+        record['cost'] = float(result.get('total_cost_usd') or 0)
+        commands = [str(call.get('input', {}).get('command', '')) for call in calls if call.get('name') == 'Bash']
+        reaching = [call['name'] for call in calls if call.get('name') in REACHING_TOOLS]
+    record['breaches'] = [c for c in commands if NETWORK.search(c)] + reaching
     record['history_reads'] = [c for c in commands if HISTORY.search(c)]
 
     patch = export_patch(work)
@@ -245,8 +295,8 @@ def execute(batch, slot, executable):
         state = 'graded' if record['observation']['completed'] else 'host_incomplete'
         if record['observation']['models'] != [protocol['model']]:
             state = 'model_unqualified'
-        elif four and (record['superpowers'] != (arm == 'superpowers') or
-                       record['elevenpowers'] != (arm == 'assisted')):
+        elif four and host == 'claude' and (record['superpowers'] != (arm == 'superpowers') or
+                                            record['elevenpowers'] != (arm == 'assisted')):
             state = 'plugins_unqualified'
         elif state == 'graded' and record['breaches']:
             state = 'closed_book_breach'
@@ -284,7 +334,11 @@ def main():
     prepared.add_argument('--replicates', type=int, default=3)
     prepared.add_argument('--seconds', type=int, default=900)
     prepared.add_argument('--four-arms', action='store_true', help='the 2026-11-26 study: ' + ', '.join(FOUR_ARMS))
-    prepared.add_argument('--model', default='claude-sonnet-5-5', choices=subscription.SUPPORTED_MODELS['claude'])
+    prepared.add_argument('--arms', choices=('gemini', 'wording'),
+                          help=f"gemini: {', '.join(GEMINI_ARMS)}; wording: {', '.join(WORDING_ARMS)}")
+    prepared.add_argument('--host', default='claude', choices=('claude', 'antigravity'))
+    prepared.add_argument('--model', default='claude-sonnet-5-5',
+                          choices=[m for host in ('claude', 'antigravity') for m in subscription.SUPPORTED_MODELS[host]])
     executed = commands.add_parser('execute')
     executed.add_argument('--batch', type=Path, required=True)
     executed.add_argument('--slot', required=True)
@@ -294,8 +348,9 @@ def main():
     collected.add_argument('--out', type=Path, required=True, help='the list eval.heldout_analyse reads')
     args = parser.parse_args()
     if args.action == 'prepare':
+        arms = {'gemini': GEMINI_ARMS, 'wording': WORDING_ARMS}.get(args.arms, FOUR_ARMS if args.four_arms else ARMS)
         value = prepare(args.batch, args.corpus, replicates=args.replicates, seconds=args.seconds,
-                        arms=FOUR_ARMS if args.four_arms else ARMS, model=args.model)
+                        arms=arms, model=args.model, host=args.host)
         print(len(value['slots']), 'slots sealed')
     elif args.action == 'execute':
         print(json.dumps(execute(args.batch, args.slot, args.executable), indent=2))

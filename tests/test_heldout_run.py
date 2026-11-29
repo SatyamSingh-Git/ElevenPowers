@@ -203,11 +203,11 @@ def test_collect_reports_every_scheduled_slot_including_unlaunched_ones(tmp_path
     assert analyse(records)["runs"] == {"scheduled": 2, "graded": 1, "incomplete": 1}
 
 
-def _four(tmp_path, monkeypatch, plugins=None, spoke=None):
-    """A sealed four-arm batch on one task, and a fake host that reports each arm's plugins."""
+def _four(tmp_path, monkeypatch, plugins=None, spoke=None, arms=h.FOUR_ARMS):
+    """A sealed batch of these arms on one task, and a fake host that reports each arm's plugins."""
     from eval import plugins as p
     corpus, tasks = _corpus(tmp_path)
-    protocol = h.prepare(tmp_path / "batch", corpus, replicates=1, seconds=60, arms=h.FOUR_ARMS)
+    protocol = h.prepare(tmp_path / "batch", corpus, replicates=1, seconds=60, arms=arms)
     monkeypatch.setattr(h.subscription, "auth", lambda *a: True)
     calls, actual = [], h.run
 
@@ -316,3 +316,120 @@ def test_a_haiku_batch_records_its_model_and_launches_it(tmp_path, monkeypatch):
     assert seen == [("claude-haiku-5-5", "claude-haiku-5-5")]
     with pytest.raises(ValueError, match="model"):
         h.prepare(tmp_path / "other", corpus, model="claude-haiku-4")
+
+
+def _gemini(tmp_path, monkeypatch, steps=None, reported="gemini-4-hydrogen-medium", status="SUCCESS"):
+    """A sealed Gemini batch on one task, and a fake Antigravity host replaying the given steps."""
+    from tests.test_subscription import AGY_RUN
+    corpus, _ = _corpus(tmp_path)
+    protocol = h.prepare(tmp_path / "batch", corpus, replicates=1, seconds=60, arms=h.GEMINI_ARMS,
+                         host="antigravity", model="gemini-4-hydrogen-medium")
+    monkeypatch.setattr(h.subscription, "auth", lambda *a: True)
+    monkeypatch.setattr(h, "_protected", lambda: ["Z:\\protected"])
+    calls, actual = [], h.run
+
+    def external(command, **kwargs):
+        if not (isinstance(command, list) and command[0] == "fake-agy"):
+            return actual(command, **kwargs)
+        if command[-1] == "--version":
+            return SimpleNamespace(returncode=0, stdout="1.5.20", stderr="")
+        root = Path(kwargs["cwd"])
+        calls.append({"arm": root.parent.name.split("--")[1], "command": command,
+                      "gemini": (root / "GEMINI.md").read_text(encoding="utf8") if (root / "GEMINI.md").exists() else None,
+                      "claude": (root / "CLAUDE.md").exists()})
+        (root / "pkg" / "mod.py").write_text("def value():\n    return 2\n", encoding="utf8")
+        init = {**AGY_RUN[0], "init": {**AGY_RUN[0]["init"], "model": reported}}
+        result = {"event": "result", "result": {**AGY_RUN[-1]["result"], "status": status}}
+        events = [init, *(AGY_RUN[1:-1] if steps is None else steps), result]
+        return SimpleNamespace(returncode=0, stdout="\n".join(json.dumps(e) for e in events), stderr="")
+    monkeypatch.setattr(h, "run", external)
+    return protocol, calls
+
+
+def _tool(name, **parameters):
+    return {"event": "step_update", "step_update": {"step_index": 9, "state": "DONE", "step_type": "tool",
+                                                    "tool_name": name, "tool_info": {"name": name, "parameters": parameters}}}
+
+
+def test_a_gemini_batch_runs_two_arms_on_antigravity_with_the_instruction_in_gemini_md(tmp_path, monkeypatch):
+    from eval import plugins as p
+    protocol, calls = _gemini(tmp_path, monkeypatch)
+    assert (protocol["host"], protocol["model"], protocol["arms"]) == (
+        "antigravity", "gemini-4-hydrogen-medium", ["ordinary", "instructed"])
+    records = {slot.split("--")[1]: h.execute(tmp_path / "batch", slot, "fake-agy") for slot in protocol["slots"]}
+    assert {arm: r["state"] for arm, r in records.items()} == {"ordinary": "graded", "instructed": "graded"}
+    assert records["instructed"]["observation"]["requests"] == 2 and records["instructed"]["cost"] == 0
+    seen = {call["arm"]: call for call in calls}
+    assert seen["instructed"]["gemini"] == p.INSTRUCTION + "\n" and seen["ordinary"]["gemini"] is None
+    assert not any(call["claude"] for call in calls)
+    for call in calls:
+        command = call["command"]
+        assert command[command.index("-p") + 1] == "Make value() return 2.\n\n" + p.UNATTENDED
+        assert "--dangerously-skip-permissions" in command
+        assert "write_file(Z:\\protected)" in json.loads(command[command.index("--settings") + 1])["permissions"]["deny"]
+    patch = (tmp_path / "batch" / "t--instructed--0" / "patch.diff").read_text(encoding="utf8")
+    assert "GEMINI.md" not in patch and "pkg/mod.py" in patch
+
+
+@pytest.mark.parametrize("step", [
+    _tool("search_web", query="cachetools fix"),
+    _tool("read_url_content", Url="https://github.com/x"),
+    _tool("browser_click_element", index=1),
+    _tool("invoke_subagent", task="find the fix"),
+    _tool("run_command", CommandLine="curl -s https://pypi.org/x"),
+])
+def test_gemini_web_search_browsing_subagents_and_network_commands_are_breaches(tmp_path, monkeypatch, step):
+    from tests.test_subscription import AGY_RUN
+    protocol, _ = _gemini(tmp_path, monkeypatch, steps=[*AGY_RUN[1:-1], step])
+    record = h.execute(tmp_path / "batch", protocol["slots"][0], "fake-agy")
+    assert record["state"] == "closed_book_breach" and record["breaches"]
+
+
+def test_a_gemini_test_run_is_not_a_breach(tmp_path, monkeypatch):
+    from tests.test_subscription import AGY_RUN
+    steps = [*AGY_RUN[1:-1], _tool("run_command", CommandLine="python -m pytest -q")]
+    protocol, _ = _gemini(tmp_path, monkeypatch, steps=steps)
+    record = h.execute(tmp_path / "batch", protocol["slots"][0], "fake-agy")
+    assert record["state"] == "graded" and record["breaches"] == []
+
+
+def test_a_gemini_run_that_never_reached_the_model_is_relaunched_and_the_attempt_kept(tmp_path, monkeypatch):
+    protocol, _ = _gemini(tmp_path, monkeypatch, steps=[], status="ERROR")
+    slot = protocol["slots"][0]
+    assert h.execute(tmp_path / "batch", slot, "fake-agy")["state"] == "host_refused"
+    _gemini(tmp_path / "again", monkeypatch)
+    assert h.execute(tmp_path / "batch", slot, "fake-agy")["state"] == "graded"
+    kept = tmp_path / "batch" / f"{slot}.refused-0" / "result.json"
+    assert json.loads(kept.read_text(encoding="utf8"))["state"] == "host_refused"
+    with pytest.raises(ValueError, match="never retry"):
+        h.execute(tmp_path / "batch", slot, "fake-agy")
+    assert [r["slot"] for r in h.collect(tmp_path / "batch")] == protocol["slots"]
+
+
+def test_a_gemini_run_reporting_another_model_is_unqualified(tmp_path, monkeypatch):
+    protocol, _ = _gemini(tmp_path, monkeypatch, reported="gemini-3.8-flash-medium")
+    assert h.execute(tmp_path / "batch", protocol["slots"][0], "fake-agy")["state"] == "model_unqualified"
+
+
+def test_a_gemini_workspace_inside_a_protected_path_is_refused(tmp_path, monkeypatch):
+    protocol, _ = _gemini(tmp_path, monkeypatch)
+    monkeypatch.setattr(h, "_protected", lambda: [str(tmp_path)])
+    with pytest.raises(ValueError, match="protected"):
+        h.execute(tmp_path / "batch", protocol["slots"][0], "fake-agy")
+
+
+def test_the_host_and_model_must_agree(tmp_path):
+    corpus, _ = _corpus(tmp_path)
+    with pytest.raises(ValueError, match="model"):
+        h.prepare(tmp_path / "a", corpus, arms=h.GEMINI_ARMS, host="antigravity", model="claude-sonnet-5-5")
+    with pytest.raises(ValueError, match="model"):
+        h.prepare(tmp_path / "b", corpus, arms=h.GEMINI_ARMS, model="gemini-4-hydrogen-medium")
+
+
+def test_each_wording_arm_gets_only_its_own_sentence(tmp_path, monkeypatch):
+    from eval import plugins as p
+    protocol, calls = _four(tmp_path, monkeypatch, arms=h.WORDING_ARMS)
+    for slot in protocol["slots"]:
+        assert h.execute(tmp_path / "batch", slot, "fake-host")["state"] == "graded", slot
+    assert {call["arm"]: call["memory"] for call in calls} == {arm: p.WORDINGS[arm] + "\n" for arm in h.WORDING_ARMS}
+    assert p.WORDINGS["instructed"] == p.INSTRUCTION

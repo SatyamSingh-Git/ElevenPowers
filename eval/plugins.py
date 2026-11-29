@@ -14,3 +14,7 @@ UNATTENDED = ("I won't be around to answer questions while you work on this, so 
               "yourself and finish the request in this turn.")
 # The held-out instructed arm's whole CLAUDE.md.
 INSTRUCTION = 'Add a test that fails without your change.'
+# docs/superpowers/specs/2026-11-29-heldout-wording-design.md: the instruction and two other wordings.
+WORDINGS = {'instructed': INSTRUCTION,
+            'generic': 'Write tests for your changes.',
+            'tdd': 'Use test-driven development: write a failing test before you change the code.'}

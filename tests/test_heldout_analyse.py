@@ -87,6 +87,34 @@ def test_the_four_arm_primaries_are_the_five_pairs_each_as_the_two_arm_analysis_
     assert value["runs"] == {"scheduled": 25, "graded": 24, "incomplete": 1}
 
 
+def test_the_gemini_primary_is_one_pair_and_the_wording_primaries_two_holm_adjusted():
+    from eval.heldout_analyse import GEMINI_PAIRS, WORDING_PAIRS, compare, four, holm
+    assert GEMINI_PAIRS == (("ordinary", "instructed"),)
+    assert WORDING_PAIRS == (("generic", "instructed"), ("tdd", "instructed"))
+    gemini = [run(t, "ordinary", vacuous=True) for t in ("a", "b")] + [run(t, "instructed") for t in ("a", "b")]
+    value = four(gemini, arms=("ordinary", "instructed"), pairs=GEMINI_PAIRS)
+    assert list(value["primary"]) == ["ordinary - instructed"]
+    assert value["primary"]["ordinary - instructed"]["holm_p"] == value["primary"]["ordinary - instructed"]["p"]
+    assert set(value["secondary"]["mean_seconds"]) == {"ordinary", "instructed"}
+    plan = {"a": {"instructed": False, "generic": True, "tdd": False},
+            "b": {"instructed": False, "generic": True, "tdd": True},
+            "c": {"instructed": True, "generic": True, "tdd": False}}
+    wording = [run(t, arm, vacuous=v) for t, arms in plan.items() for arm, v in arms.items()]
+    value = four(wording, arms=("instructed", "generic", "tdd"), pairs=WORDING_PAIRS)
+    raw = [compare(wording, a, b)["p"] for a, b in WORDING_PAIRS]
+    assert [value["primary"][f"{a} - {b}"]["holm_p"] for a, b in WORDING_PAIRS] == holm(raw)
+    assert value["primary"]["generic - instructed"]["differences"] == {"a": 1.0, "b": 1.0}
+
+
+def test_mean_model_requests_are_reported_where_the_host_counts_them():
+    from eval.heldout_analyse import four
+    records = [dict(run("a", "ordinary"), observation={"requests": 10}),
+               dict(run("b", "ordinary"), observation={"requests": 20}),
+               run("a", "instructed")]
+    requests = four(records, arms=("ordinary", "instructed"), pairs=(("ordinary", "instructed"),))
+    assert requests["secondary"]["mean_requests"] == {"ordinary": 15.0, "instructed": None}
+
+
 def test_the_four_arm_secondaries_count_patches_changing_a_test_per_arm():
     from eval.heldout_analyse import four
     records = [dict(run("t1", "ordinary", vacuous=True), changes_test=False),
