@@ -5,8 +5,22 @@ The four-arm study repeated on a second model, everything else unchanged:
 Harness: `../sweep-2026-11-26-four/harness/` (driver and delivery probe, the probe now
 taking the model).
 
-**Status: done, 480 of 480 launched, 453 graded.** Transfer done (below); mutation and
-the T4 re-grade are running.
+**Status: done, 480 of 480 launched, 453 graded.** Every follow-up is done (below).
+
+## Mutation score (`mutation.json`, the four-arm mutation design unchanged)
+
+Mutants killed on the changed lines: ordinary 82% (317/386), instructed 90% (375/415),
+superpowers 86% (308/360), assisted 91% (346/381); 14 to 19 resolved runs per arm had no
+mutant. No pair differs after Holm (smallest adjusted p 0.71). As on Sonnet, mutation
+score on the changed lines barely separates the arms that VACUOUS separates.
+
+## The revert probe with new files, and its repeatability (`regrade-new-files*.json`)
+
+Seven resolved patches create a source file (ordinary 2, instructed 3, assisted 2); none
+changed verdict. Four runs did change, all uvicorn: graded again on a fresh base tree, the
+verdict agreed on 328 of 332 runs (98.8%, Cohen's kappa 0.95), 300 of 300 outside uvicorn.
+Re-graded, ordinary - instructed has Holm p 0.035 and no other pair is below 0.12: the
+same reading.
 
 ## Test transfer (`transfer.json`, the four-arm transfer design unchanged)
 
