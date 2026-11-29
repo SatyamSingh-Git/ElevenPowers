@@ -8,10 +8,10 @@
 |---|---|---|---|---|
 | T1 | one model | the whole design on Haiku 5.5 ([addendum](../superpowers/specs/2026-11-29-heldout-four-arms-haiku-design.md)) | ~$3 | running |
 | T2 | one wording of the instruction | two more wordings plus the original, fresh, same tasks (below) | ~$30 | after T1 |
-| T3 | p-values without effect sizes | task-clustered bootstrap 95% intervals for every pair's vacuity difference (*added*) | $0 | now |
+| T3 | p-values without effect sizes | task-clustered bootstrap 95% intervals for every pair's vacuity difference (*added*) | $0 | done (Sonnet), below |
 | T4 | the revert probe skips a fix placed in a new file (one task) | re-grade every resolved run with new files included; report both (*added*) | $0 | after T1 (the probe is in the sealed harness) |
-| T5 | the model may have seen the fixes | each task's commit date; the share of agent patches identical to the upstream change, per arm (*added*) | $0 | now |
-| T6 | small fixes only | the vacuity differences split at the median upstream fix size (*added*) | $0 | now |
+| T5 | the model may have seen the fixes | each task's commit date; the share of agent patches identical to the upstream change, per arm (*added*) | $0 | done (Sonnet), below |
+| T6 | small fixes only | the vacuity differences split at the median upstream fix size (*added*) | $0 | done (Sonnet), below |
 | T7 | the authors built one of the setups | sealed protocols and analysis pushed before runs (done); one fresh-context review of the analysis code against the records, told nothing of the conclusions | review only | at the end |
 | T8 | one host, Python only | not addressable on this machine (no Codex install); stated as a limit | — | stated |
 
@@ -47,3 +47,32 @@ arm shares.
 Tasks split at the median upstream source change (10.5 lines): the pooled VACUOUS share
 per arm in each half, with the T3 bootstrap interval for instruction minus nothing and
 instruction minus ElevenPowers.
+
+## Results so far
+
+Four-arm Sonnet sweep, `results/heldout/sweep-2026-11-26-four/effects.json`, computed by
+`eval/heldout_effects.py` after the designs above were pushed.
+
+**T3.** Difference in pooled VACUOUS share among resolved runs, 95% task-clustered interval:
+
+| pair | difference | interval |
+|---|---|---|
+| ordinary - instructed | +0.79 | [+0.65, +0.91] |
+| ordinary - superpowers | -0.02 | [-0.10, +0.07] |
+| instructed - assisted | -0.49 | [-0.65, -0.33] |
+| superpowers - assisted | +0.32 | [+0.17, +0.48] |
+| ordinary - assisted | +0.30 | [+0.15, +0.47] |
+
+The intervals agree with the Holm-adjusted tests: the four significant pairs exclude zero,
+ordinary against superpowers straddles it.
+
+**T5.** Upstream fixes are dated 2026-06-09 to 2026-10-19. Resolved patches reproducing
+the upstream source change exactly: ordinary 20/91, instructed 7/90, superpowers 21/89,
+assisted 21/90, every one on a task below the median fix size. Vacuous among them:
+16/20, 0/7, 17/21, 10/21, the same order as in all runs. Reproducing upstream does not
+explain the difference between arms.
+
+**T6.** Twenty tasks in each half. Vacuous share, smaller fixes: ordinary 0.85,
+instructed 0.00, superpowers 0.87, assisted 0.50; larger: 0.70, 0.00, 0.71, 0.47.
+ordinary - instructed +0.85 [+0.69, +0.98] and +0.70 [+0.44, +0.92]; instructed - assisted
+-0.50 [-0.72, -0.28] and -0.47 [-0.70, -0.23]. The effect holds in both halves.
