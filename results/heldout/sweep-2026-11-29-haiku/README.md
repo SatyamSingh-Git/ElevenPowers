@@ -5,8 +5,20 @@ The four-arm study repeated on a second model, everything else unchanged:
 Harness: `../sweep-2026-11-26-four/harness/` (driver and delivery probe, the probe now
 taking the model).
 
-**Status: done, 480 of 480 launched, 453 graded.** Transfer, mutation and the T4 re-grade
-are running.
+**Status: done, 480 of 480 launched, 453 graded.** Transfer done (below); mutation and
+the T4 re-grade are running.
+
+## Test transfer (`transfer.json`, the four-arm transfer design unchanged)
+
+| | ordinary | instructed | superpowers | assisted |
+|---|---|---|---|---|
+| resolved runs changing a test | 63 | 87 | 67 | 75 |
+| all pinning tests transfer | 53 | 76 | 61 | 64 |
+| no pinning test | 5 | 6 | 5 | 8 |
+| pinning tests transferring | 114 / 115 | 212 / 218 | 151 / 158 | 151 / 151 |
+
+Primary (instructed - assisted, share of runs whose pinning tests all transfer): one task
+differs, p = 1.0. As on Sonnet, the tests that pin the change pass on the maintainers' fix.
 
 ## Result (pre-registered analysis, `analysis.json`)
 

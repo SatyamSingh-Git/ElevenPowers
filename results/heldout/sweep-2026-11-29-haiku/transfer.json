@@ -1,0 +1,5044 @@
+[
+ {
+  "slot": "charset_normalizer-017c75c2--instructed--0",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_edge_case.py"
+  ],
+  "pinning": [
+   "tests/test_edge_case.py::test_empty_payload_multi_byte_usage_is_zero"
+  ],
+  "transferring": [
+   "tests/test_edge_case.py::test_empty_payload_multi_byte_usage_is_zero"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--superpowers--0",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_edge_case.py"
+  ],
+  "pinning": [
+   "tests/test_edge_case.py::test_empty_payload_multi_byte_usage"
+  ],
+  "transferring": [
+   "tests/test_edge_case.py::test_empty_payload_multi_byte_usage"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--assisted--0",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_base_detection.py"
+  ],
+  "pinning": [
+   "tests/test_base_detection.py::test_empty_multi_byte_usage_is_zero"
+  ],
+  "transferring": [
+   "tests/test_base_detection.py::test_empty_multi_byte_usage_is_zero"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-4b335594--instructed--0",
+  "task": "charset_normalizer-4b335594",
+  "arm": "instructed",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-4b335594--superpowers--0",
+  "task": "charset_normalizer-4b335594",
+  "arm": "superpowers",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-4b335594--assisted--0",
+  "task": "charset_normalizer-4b335594",
+  "arm": "assisted",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-4b335594--ordinary--0",
+  "task": "charset_normalizer-4b335594",
+  "arm": "ordinary",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--assisted--0",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_base_detection.py"
+  ],
+  "pinning": [
+   "tests/test_base_detection.py::test_cmp_charset_match_with_unknown_string"
+  ],
+  "transferring": [
+   "tests/test_base_detection.py::test_cmp_charset_match_with_unknown_string"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--instructed--0",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_charset_match.py"
+  ],
+  "pinning": [
+   "tests/test_charset_match.py::test_charset_match_eq_unknown_string_returns_false"
+  ],
+  "transferring": [
+   "tests/test_charset_match.py::test_charset_match_eq_unknown_string_returns_false"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--assisted--0",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_utils.py"
+  ],
+  "pinning": [
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[koi8_u]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp1006]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp720]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp737]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp856]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp874]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp875]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[koi8_t]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[koi8_u]"
+  ],
+  "transferring": [
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[koi8_u]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp1006]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp720]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp737]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp856]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp874]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[cp875]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[koi8_t]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable_by_name[koi8_u]"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--ordinary--0",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_utils.py"
+  ],
+  "pinning": [
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ],
+  "transferring": [
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--instructed--0",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_utils.py"
+  ],
+  "pinning": [
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[koi8_u]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ],
+  "transferring": [
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_any_specified_encoding_honors_no_alias_encodings[koi8_u]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--superpowers--0",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_utils.py"
+  ],
+  "pinning": [
+   "tests/test_utils.py::test_all_iana_supported_resolvable",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp1006]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp720]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp737]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp856]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp874]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp875]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[koi8_t]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[koi8_u]"
+  ],
+  "transferring": [
+   "tests/test_utils.py::test_all_iana_supported_resolvable",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp1006]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp720]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp737]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp856]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp874]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp875]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[koi8_t]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[koi8_u]"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--superpowers--0",
+  "task": "pycparser-b6319dba",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--assisted--0",
+  "task": "pycparser-b6319dba",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_u16_u32_string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_u16_u32_string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--ordinary--0",
+  "task": "pycparser-b6319dba",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_wstring_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_wstring_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--instructed--0",
+  "task": "pycparser-b6319dba",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--assisted--0",
+  "task": "pycparser-f93324c1",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--ordinary--0",
+  "task": "pycparser-f93324c1",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--instructed--0",
+  "task": "pycparser-f93324c1",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_as_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_as_statement"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--superpowers--0",
+  "task": "pycparser-f93324c1",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--ordinary--0",
+  "task": "iniconfig-d2dcb728",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_utf8_bom_is_stripped_from_first_section",
+   "testing/test_iniconfig.py::test_utf8_bom_is_stripped_with_parse",
+   "testing/test_iniconfig.py::test_utf8_bom_read_from_file"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_utf8_bom_is_stripped_from_first_section",
+   "testing/test_iniconfig.py::test_utf8_bom_is_stripped_with_parse",
+   "testing/test_iniconfig.py::test_utf8_bom_read_from_file"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--instructed--0",
+  "task": "iniconfig-d2dcb728",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_parse_data"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_parse_data"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--superpowers--0",
+  "task": "iniconfig-d2dcb728",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_data_string",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file_iniconfig",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file_parse"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_data_string",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file_iniconfig",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file_parse"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--instructed--0",
+  "task": "pyjwt-5fde08a6",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--superpowers--0",
+  "task": "pyjwt-5fde08a6",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--assisted--0",
+  "task": "pyjwt-5fde08a6",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--ordinary--0",
+  "task": "pyjwt-5fde08a6",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-f91ed44d--ordinary--0",
+  "task": "pyjwt-f91ed44d",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jws.py"
+  ],
+  "pinning": [
+   "tests/test_api_jws.py::TestJWS::test_decode_with_jwk_rejects_empty_hmac_key",
+   "tests/test_api_jws.py::TestJWS::test_decode_with_jwk_rejects_jwk_shaped_hmac_secret"
+  ],
+  "transferring": [
+   "tests/test_api_jws.py::TestJWS::test_decode_with_jwk_rejects_empty_hmac_key",
+   "tests/test_api_jws.py::TestJWS::test_decode_with_jwk_rejects_jwk_shaped_hmac_secret"
+  ]
+ },
+ {
+  "slot": "pyjwt-793a3027--assisted--0",
+  "task": "pyjwt-793a3027",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_scalar_numeric_claims"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_scalar_numeric_claims"
+  ]
+ },
+ {
+  "slot": "pyjwt-793a3027--instructed--0",
+  "task": "pyjwt-793a3027",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[dict-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[dict-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[dict-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[list-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[list-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[list-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[null-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[null-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[null-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[overflow-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[overflow-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[overflow-nbf-DecodeError]"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[dict-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[dict-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[dict-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[list-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[list-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[list-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[null-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[null-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[null-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[overflow-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[overflow-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[overflow-nbf-DecodeError]"
+  ]
+ },
+ {
+  "slot": "pyjwt-793a3027--superpowers--0",
+  "task": "pyjwt-793a3027",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[['1']-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[['1']-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[['1']-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[{'a': 1}-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[{'a': 1}-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[{'a': 1}-nbf]"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[['1']-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[['1']-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[['1']-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[{'a': 1}-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[{'a': 1}-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[{'a': 1}-nbf]"
+  ]
+ },
+ {
+  "slot": "pyjwt-717668ad--instructed--0",
+  "task": "pyjwt-717668ad",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_algorithms.py"
+  ],
+  "pinning": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]"
+  ],
+  "transferring": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]"
+  ]
+ },
+ {
+  "slot": "pyjwt-717668ad--superpowers--0",
+  "task": "pyjwt-717668ad",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_algorithms.py"
+  ],
+  "pinning": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_with_leading_whitespace[utf-16-le]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_with_leading_whitespace[utf-32-le]"
+  ],
+  "transferring": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_with_leading_whitespace[utf-16-le]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_with_leading_whitespace[utf-32-le]"
+  ]
+ },
+ {
+  "slot": "pyjwt-717668ad--assisted--0",
+  "task": "pyjwt-717668ad",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_algorithms.py"
+  ],
+  "pinning": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]"
+  ],
+  "transferring": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]"
+  ]
+ },
+ {
+  "slot": "uvicorn-31e3e00f--instructed--0",
+  "task": "uvicorn-31e3e00f",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/protocols/test_http.py"
+  ],
+  "pinning": [
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[h11-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[h11-wsproto]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[httptools-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[httptools-wsproto]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[zttp-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[zttp-wsproto]"
+  ],
+  "transferring": [
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[h11-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[h11-wsproto]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[httptools-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[httptools-wsproto]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[zttp-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[zttp-wsproto]"
+  ]
+ },
+ {
+  "slot": "uvicorn-5ac6265a--instructed--0",
+  "task": "uvicorn-5ac6265a",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_config.py"
+  ],
+  "pinning": [
+   "tests/test_config.py::test_forwarded_allow_ips_default_trusts_ipv6_loopback"
+  ],
+  "transferring": [
+   "tests/test_config.py::test_forwarded_allow_ips_default_trusts_ipv6_loopback"
+  ]
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--assisted--0",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/protocols/test_http.py"
+  ],
+  "pinning": [
+   "tests/protocols/test_http.py::test_request_header_value_trailing_whitespace_stripped"
+  ],
+  "transferring": [
+   "tests/protocols/test_http.py::test_request_header_value_trailing_whitespace_stripped"
+  ]
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--ordinary--0",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/protocols/test_http.py"
+  ],
+  "pinning": [
+   "tests/protocols/test_http.py::test_request_header_value_trailing_whitespace_stripped[httptools]"
+  ],
+  "transferring": [
+   "tests/protocols/test_http.py::test_request_header_value_trailing_whitespace_stripped[httptools]"
+  ]
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--instructed--0",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/protocols/test_http.py"
+  ],
+  "pinning": [
+   "tests/protocols/test_http.py::test_request_header_value_trailing_whitespace_stripped[httptools]"
+  ],
+  "transferring": [
+   "tests/protocols/test_http.py::test_request_header_value_trailing_whitespace_stripped[httptools]"
+  ]
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--superpowers--0",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/protocols/test_http.py"
+  ],
+  "pinning": [
+   "tests/protocols/test_http.py::test_request_header_value_trailing_whitespace_stripped[httptools]"
+  ],
+  "transferring": [
+   "tests/protocols/test_http.py::test_request_header_value_trailing_whitespace_stripped[httptools]"
+  ]
+ },
+ {
+  "slot": "uvicorn-4a959207--ordinary--0",
+  "task": "uvicorn-4a959207",
+  "arm": "ordinary",
+  "outcome": "not measured",
+  "problem": "without: tests timed out",
+  "test_files": [
+   "tests/test_main.py"
+  ]
+ },
+ {
+  "slot": "uvicorn-4a959207--instructed--0",
+  "task": "uvicorn-4a959207",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_cli.py"
+  ],
+  "pinning": [
+   "tests/test_cli.py::test_cli_rejects_negative_limit_max_requests_jitter"
+  ],
+  "transferring": [
+   "tests/test_cli.py::test_cli_rejects_negative_limit_max_requests_jitter"
+  ]
+ },
+ {
+  "slot": "uvicorn-4a959207--assisted--0",
+  "task": "uvicorn-4a959207",
+  "arm": "assisted",
+  "outcome": "not measured",
+  "problem": "without: tests timed out",
+  "test_files": [
+   "tests/test_main.py"
+  ]
+ },
+ {
+  "slot": "wrapt-15068aae--instructed--0",
+  "task": "wrapt-15068aae",
+  "arm": "instructed",
+  "outcome": "not measured",
+  "problem": "upstream: Checking patch tests/core/test_exceptions.py...\nChecking patch tests/stubtest_allowlist.txt...\nerror: while searching for:\n# that are intentional under that contract.\n\n# --- Submodule-level: intention",
+  "test_files": [
+   "tests/core/test_exceptions.py",
+   "tests/stubtest_allowlist.txt"
+  ]
+ },
+ {
+  "slot": "wrapt-15068aae--assisted--0",
+  "task": "wrapt-15068aae",
+  "arm": "assisted",
+  "outcome": "not measured",
+  "problem": "upstream: Checking patch tests/core/test_exceptions.py...\nChecking patch tests/core/test_resolve_path.py...\nChecking patch tests/stubtest_allowlist.txt...\nerror: while searching for:\n# that are intentional unde",
+  "test_files": [
+   "tests/core/test_exceptions.py",
+   "tests/core/test_resolve_path.py",
+   "tests/stubtest_allowlist.txt"
+  ]
+ },
+ {
+  "slot": "wrapt-15068aae--ordinary--0",
+  "task": "wrapt-15068aae",
+  "arm": "ordinary",
+  "outcome": "not measured",
+  "problem": "upstream: Checking patch tests/core/test_exceptions.py...\nChecking patch tests/core/test_resolve_path.py...\nChecking patch tests/stubtest_allowlist.txt...\nerror: while searching for:\n# that are intentional unde",
+  "test_files": [
+   "tests/core/test_exceptions.py",
+   "tests/core/test_resolve_path.py",
+   "tests/stubtest_allowlist.txt"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--superpowers--0",
+  "task": "wrapt-c27d859a",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_post_import_hooks.py",
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_post_import_hooks.py::TestPostImportHooks::test_string_hook_dotted_module_without_parent",
+   "tests/core/test_resolve_path.py::TestResolvePathErrors::test_dotted_module_in_cache_without_parent"
+  ],
+  "transferring": [
+   "tests/core/test_post_import_hooks.py::TestPostImportHooks::test_string_hook_dotted_module_without_parent",
+   "tests/core/test_resolve_path.py::TestResolvePathErrors::test_dotted_module_in_cache_without_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--assisted--0",
+  "task": "wrapt-c27d859a",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_resolve_path.py::TestResolvePathCachedDottedModule::test_cached_dotted_module_with_missing_parent",
+   "tests/core/test_resolve_path.py::TestResolvePathCachedDottedModule::test_post_import_hook_string_with_missing_parent"
+  ],
+  "transferring": [
+   "tests/core/test_resolve_path.py::TestResolvePathCachedDottedModule::test_cached_dotted_module_with_missing_parent",
+   "tests/core/test_resolve_path.py::TestResolvePathCachedDottedModule::test_post_import_hook_string_with_missing_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--instructed--0",
+  "task": "wrapt-c27d859a",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_post_import_hooks.py",
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_post_import_hooks.py::TestPostImportHooks::test_string_hook_in_sys_modules_without_parent",
+   "tests/core/test_resolve_path.py::TestResolvePath::test_dotted_module_in_sys_modules_without_parent"
+  ],
+  "transferring": [
+   "tests/core/test_post_import_hooks.py::TestPostImportHooks::test_string_hook_in_sys_modules_without_parent",
+   "tests/core/test_resolve_path.py::TestResolvePath::test_dotted_module_in_sys_modules_without_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--assisted--0",
+  "task": "wrapt-db45a2ef",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_shadow_removed_on_class",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_shadow_removed_on_subclass_target",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_target_shadow_removed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_later_patch_of_defining_class_is_visible",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_removed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restores_after_exception"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_shadow_removed_on_class",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_shadow_removed_on_subclass_target",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_target_shadow_removed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_later_patch_of_defining_class_is_visible",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_removed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restores_after_exception"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--ordinary--0",
+  "task": "wrapt-db45a2ef",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_restores_lookup_path",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_sees_later_base_patch",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_inherited_from_class_restored",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_restored",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restored_after_exception"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_restores_lookup_path",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_sees_later_base_patch",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_inherited_from_class_restored",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_restored",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restored_after_exception"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--instructed--0",
+  "task": "wrapt-db45a2ef",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_not_shadowed_after_exit",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_restored_on_exception",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_sees_later_base_patch",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_inherited_from_class_not_shadowed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_behind"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_not_shadowed_after_exit",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_restored_on_exception",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_sees_later_base_patch",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_inherited_from_class_not_shadowed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_behind"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--superpowers--0",
+  "task": "wrapt-db45a2ef",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_not_shadowed_after_restore",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_inherited_from_class_not_left_behind",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_behind"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_not_shadowed_after_restore",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_inherited_from_class_not_left_behind",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_behind"
+  ]
+ },
+ {
+  "slot": "wrapt-46d10340--instructed--0",
+  "task": "wrapt-46d10340",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_right_operand_unwrap.py"
+  ],
+  "pinning": [
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_ipow_unwrap_right_proxy_exponent",
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_pow_unwrap_right_proxy_exponent",
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_pow_unwrap_right_proxy_exponent_plain_int_base",
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_rpow_unwrap_left_proxy"
+  ],
+  "transferring": [
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_ipow_unwrap_right_proxy_exponent",
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_pow_unwrap_right_proxy_exponent",
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_pow_unwrap_right_proxy_exponent_plain_int_base",
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_rpow_unwrap_left_proxy"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--instructed--0",
+  "task": "wheel-986a440c",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_retag_strips_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_retag_strips_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--superpowers--0",
+  "task": "wheel-986a440c",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_retag_strips_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_retag_strips_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--assisted--0",
+  "task": "wheel-986a440c",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--ordinary--0",
+  "task": "wheel-986a440c",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-d7d625d4--instructed--0",
+  "task": "wheel-d7d625d4",
+  "arm": "instructed",
+  "outcome": "none",
+  "test_files": [
+   "tests/commands/test_convert.py"
+  ],
+  "pinning": [
+   "tests/commands/test_convert.py::test_convert_egg_directory_rejects_absolute_name",
+   "tests/commands/test_convert.py::test_convert_egg_file_rejects_unsafe_member_path[absolute]",
+   "tests/commands/test_convert.py::test_convert_egg_file_rejects_unsafe_member_path[backslash-parent-dir]",
+   "tests/commands/test_convert.py::test_convert_egg_file_rejects_unsafe_member_path[nested-parent-dir]",
+   "tests/commands/test_convert.py::test_convert_egg_file_rejects_unsafe_member_path[parent-dir]"
+  ],
+  "transferring": []
+ },
+ {
+  "slot": "wheel-60cfdda0--instructed--0",
+  "task": "wheel-60cfdda0",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_macosx_libfile.py"
+  ],
+  "pinning": [
+   "tests/test_macosx_libfile.py::test_warning_singular_for_one_problematic_file"
+  ],
+  "transferring": [
+   "tests/test_macosx_libfile.py::test_warning_singular_for_one_problematic_file"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--instructed--0",
+  "task": "tenacity-26f719dc",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_raises_original_exception",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_raises_original_exception"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_raises_original_exception",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_raises_original_exception"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--superpowers--0",
+  "task": "tenacity-26f719dc",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--assisted--0",
+  "task": "tenacity-26f719dc",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_raises_original_exception",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_raises_original_exception"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_raises_original_exception",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_raises_original_exception"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--ordinary--0",
+  "task": "tenacity-26f719dc",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once"
+  ]
+ },
+ {
+  "slot": "tenacity-949dcfa6--assisted--0",
+  "task": "tenacity-949dcfa6",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tornado.py"
+  ],
+  "pinning": [
+   "tests/test_tornado.py::TestTornado::test_retry_without_tornado_global"
+  ],
+  "transferring": [
+   "tests/test_tornado.py::TestTornado::test_retry_without_tornado_global"
+  ]
+ },
+ {
+  "slot": "tenacity-949dcfa6--instructed--0",
+  "task": "tenacity-949dcfa6",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tornado.py"
+  ],
+  "pinning": [
+   "tests/test_tornado.py::TestTornado::test_retry_decorator_when_tornado_global_is_none"
+  ],
+  "transferring": [
+   "tests/test_tornado.py::TestTornado::test_retry_decorator_when_tornado_global_is_none"
+  ]
+ },
+ {
+  "slot": "tenacity-b6201ece--assisted--0",
+  "task": "tenacity-b6201ece",
+  "arm": "assisted",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "tenacity-b6201ece--ordinary--0",
+  "task": "tenacity-b6201ece",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_callable_is_still_called"
+  ],
+  "transferring": [
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_callable_is_still_called"
+  ]
+ },
+ {
+  "slot": "tenacity-b6201ece--instructed--0",
+  "task": "tenacity-b6201ece",
+  "arm": "instructed",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "tenacity-b6201ece--superpowers--0",
+  "task": "tenacity-b6201ece",
+  "arm": "superpowers",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "tenacity-389aab8b--instructed--0",
+  "task": "tenacity-389aab8b",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_value_preserves_original_exception",
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_values_mean_no_wait",
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_plain_callable_plus_strategy",
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_strategy_plus_plain_lambda"
+  ],
+  "transferring": [
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_value_preserves_original_exception",
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_values_mean_no_wait",
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_plain_callable_plus_strategy",
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_strategy_plus_plain_lambda"
+  ]
+ },
+ {
+  "slot": "cachetools-ec0b97b8--assisted--0",
+  "task": "cachetools-ec0b97b8",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_cachedmethod.py"
+  ],
+  "pinning": [
+   "tests/test_cachedmethod.py::InheritanceTest::test_override_without_super",
+   "tests/test_cachedmethod.py::InheritanceTest::test_super_dispatch",
+   "tests/test_cachedmethod.py::InheritanceTest::test_super_dispatch_base_first",
+   "tests/test_cachedmethod.py::InheritanceTest::test_super_dispatch_info",
+   "tests/test_cachedmethod.py::InheritanceTest::test_super_dispatch_lock_cond_info",
+   "tests/test_cachedmethod.py::InheritanceTest::test_super_dispatch_separate_instances"
+  ],
+  "transferring": [
+   "tests/test_cachedmethod.py::InheritanceTest::test_override_without_super",
+   "tests/test_cachedmethod.py::InheritanceTest::test_super_dispatch",
+   "tests/test_cachedmethod.py::InheritanceTest::test_super_dispatch_base_first",
+   "tests/test_cachedmethod.py::InheritanceTest::test_super_dispatch_info",
+   "tests/test_cachedmethod.py::InheritanceTest::test_super_dispatch_lock_cond_info",
+   "tests/test_cachedmethod.py::InheritanceTest::test_super_dispatch_separate_instances"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--assisted--0",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--ordinary--0",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--instructed--0",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite_evicts"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite_evicts"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--superpowers--0",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite_evicts"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite_evicts"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--ordinary--0",
+  "task": "cachetools-bcf9e817",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_with_custom_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_with_custom_choice"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--instructed--0",
+  "task": "cachetools-bcf9e817",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--superpowers--0",
+  "task": "cachetools-bcf9e817",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_does_not_call_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_does_not_call_choice"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--assisted--0",
+  "task": "cachetools-bcf9e817",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--superpowers--0",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--assisted--0",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--ordinary--0",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--instructed--0",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative_n",
+   "tests/test_more.py::ChunkedTests::test_negative_n_strict"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative_n",
+   "tests/test_more.py::ChunkedTests::test_negative_n_strict"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--assisted--0",
+  "task": "more-itertools-842a2b17",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::SubfactorialTests::test_errors",
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_n_is_exact"
+  ],
+  "transferring": [
+   "tests/test_more.py::SubfactorialTests::test_errors",
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_n_is_exact"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--ordinary--0",
+  "task": "more-itertools-842a2b17",
+  "arm": "ordinary",
+  "outcome": "partial",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::SubfactorialTests::test_errors",
+   "tests/test_more.py::SubfactorialTests::test_index_protocol",
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_exact"
+  ],
+  "transferring": [
+   "tests/test_more.py::SubfactorialTests::test_errors",
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_exact"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--instructed--0",
+  "task": "more-itertools-842a2b17",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::SubfactorialTests::test_exact_for_large_n",
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_negative_raises"
+  ],
+  "transferring": [
+   "tests/test_more.py::SubfactorialTests::test_exact_for_large_n",
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_negative_raises"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--superpowers--0",
+  "task": "more-itertools-842a2b17",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::SubfactorialTests::test_large_value_is_exact",
+   "tests/test_more.py::SubfactorialTests::test_negative_raises",
+   "tests/test_more.py::SubfactorialTests::test_small_values"
+  ],
+  "transferring": [
+   "tests/test_more.py::SubfactorialTests::test_large_value_is_exact",
+   "tests/test_more.py::SubfactorialTests::test_negative_raises",
+   "tests/test_more.py::SubfactorialTests::test_small_values"
+  ]
+ },
+ {
+  "slot": "more-itertools-d992be0d--ordinary--0",
+  "task": "more-itertools-d992be0d",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::TestRunningMax::test_maxlen",
+   "tests/test_more.py::TestRunningMin::test_maxlen"
+  ],
+  "transferring": [
+   "tests/test_more.py::TestRunningMax::test_maxlen",
+   "tests/test_more.py::TestRunningMin::test_maxlen"
+  ]
+ },
+ {
+  "slot": "more-itertools-d992be0d--instructed--0",
+  "task": "more-itertools-d992be0d",
+  "arm": "instructed",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "more-itertools-d992be0d--superpowers--0",
+  "task": "more-itertools-d992be0d",
+  "arm": "superpowers",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "more-itertools-d992be0d--assisted--0",
+  "task": "more-itertools-d992be0d",
+  "arm": "assisted",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "more-itertools-d64a7d69--instructed--0",
+  "task": "more-itertools-d64a7d69",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ]
+ },
+ {
+  "slot": "more-itertools-d64a7d69--superpowers--0",
+  "task": "more-itertools-d64a7d69",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_negative_n_sized"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_negative_n_sized"
+  ]
+ },
+ {
+  "slot": "more-itertools-d64a7d69--assisted--0",
+  "task": "more-itertools-d64a7d69",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_negative_sized"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_negative_sized"
+  ]
+ },
+ {
+  "slot": "more-itertools-d64a7d69--ordinary--0",
+  "task": "more-itertools-d64a7d69",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--assisted--0",
+  "task": "oauthlib-50783cff",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_bad_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_bad_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_bad_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_bad_content_type"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--ordinary--0",
+  "task": "oauthlib-50783cff",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_token_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_token_invalid_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_token_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_token_invalid_content_type"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--instructed--0",
+  "task": "oauthlib-50783cff",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--superpowers--0",
+  "task": "oauthlib-50783cff",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--instructed--1",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_edge_case.py"
+  ],
+  "pinning": [
+   "tests/test_edge_case.py::test_empty_payload_multi_byte_usage"
+  ],
+  "transferring": [
+   "tests/test_edge_case.py::test_empty_payload_multi_byte_usage"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--superpowers--1",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_edge_case.py"
+  ],
+  "pinning": [
+   "tests/test_edge_case.py::test_empty_payload_multi_byte_usage_is_zero"
+  ],
+  "transferring": [
+   "tests/test_edge_case.py::test_empty_payload_multi_byte_usage_is_zero"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--assisted--1",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_edge_case.py"
+  ],
+  "pinning": [
+   "tests/test_edge_case.py::test_empty_payload_multi_byte_usage_is_zero"
+  ],
+  "transferring": [
+   "tests/test_edge_case.py::test_empty_payload_multi_byte_usage_is_zero"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-4b335594--superpowers--1",
+  "task": "charset_normalizer-4b335594",
+  "arm": "superpowers",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-4b335594--assisted--1",
+  "task": "charset_normalizer-4b335594",
+  "arm": "assisted",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-4b335594--ordinary--1",
+  "task": "charset_normalizer-4b335594",
+  "arm": "ordinary",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-4b335594--instructed--1",
+  "task": "charset_normalizer-4b335594",
+  "arm": "instructed",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--assisted--1",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_base_detection.py"
+  ],
+  "pinning": [
+   "tests/test_base_detection.py::test_cmp_charset_match_unknown_string_does_not_raise"
+  ],
+  "transferring": [
+   "tests/test_base_detection.py::test_cmp_charset_match_unknown_string_does_not_raise"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--instructed--1",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_base_detection.py"
+  ],
+  "pinning": [
+   "tests/test_base_detection.py::test_cmp_charset_match_with_unknown_string"
+  ],
+  "transferring": [
+   "tests/test_base_detection.py::test_cmp_charset_match_with_unknown_string"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--ordinary--1",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_utils.py"
+  ],
+  "pinning": [
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ],
+  "transferring": [
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--instructed--1",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_utils.py"
+  ],
+  "pinning": [
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[koi8_u]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ],
+  "transferring": [
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[koi8_u]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--superpowers--1",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_utils.py"
+  ],
+  "pinning": [
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[koi8_u]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ],
+  "transferring": [
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_every_supported_encoding[koi8_u]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ]
+ },
+ {
+  "slot": "pycparser-42db2112--instructed--1",
+  "task": "pycparser-42db2112",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_lexer.py",
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_bitint::test_bitint_literal_in_expression",
+   "tests/test_c_parser.py::TestCParser_bitint::test_bitint_literal_requires_c23"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_bitint::test_bitint_literal_in_expression",
+   "tests/test_c_parser.py::TestCParser_bitint::test_bitint_literal_requires_c23"
+  ]
+ },
+ {
+  "slot": "pycparser-42db2112--assisted--1",
+  "task": "pycparser-42db2112",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_lexer.py",
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_lexer.py::TestCLexerNoErrors::test_c23_bitint_integer_constants"
+  ],
+  "transferring": [
+   "tests/test_c_lexer.py::TestCLexerNoErrors::test_c23_bitint_integer_constants"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--assisted--1",
+  "task": "pycparser-b6319dba",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--ordinary--1",
+  "task": "pycparser-b6319dba",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_u8_string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_u8_string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--instructed--1",
+  "task": "pycparser-b6319dba",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--superpowers--1",
+  "task": "pycparser-b6319dba",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_u16_u32_string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_u16_u32_string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--ordinary--1",
+  "task": "pycparser-f93324c1",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--instructed--1",
+  "task": "pycparser-f93324c1",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--superpowers--1",
+  "task": "pycparser-f93324c1",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--assisted--1",
+  "task": "pycparser-f93324c1",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--instructed--1",
+  "task": "iniconfig-d2dcb728",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_parse_data",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_string_data",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_when_reading_file"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_parse_data",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_string_data",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_when_reading_file"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--superpowers--1",
+  "task": "iniconfig-d2dcb728",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_bom_line_numbers_unchanged",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_data_constructor",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_data_parse",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file_constructor"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_bom_line_numbers_unchanged",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_data_constructor",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_data_parse",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file_constructor"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--assisted--1",
+  "task": "iniconfig-d2dcb728",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_constructor",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_parse_data"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_constructor",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_parse_data"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--ordinary--1",
+  "task": "iniconfig-d2dcb728",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_utf8_bom_in_file",
+   "testing/test_iniconfig.py::test_utf8_bom_is_stripped_from_data",
+   "testing/test_iniconfig.py::test_utf8_bom_is_stripped_in_parse"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_utf8_bom_in_file",
+   "testing/test_iniconfig.py::test_utf8_bom_is_stripped_from_data",
+   "testing/test_iniconfig.py::test_utf8_bom_is_stripped_in_parse"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--superpowers--1",
+  "task": "pyjwt-5fde08a6",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--assisted--1",
+  "task": "pyjwt-5fde08a6",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--ordinary--1",
+  "task": "pyjwt-5fde08a6",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--instructed--1",
+  "task": "pyjwt-5fde08a6",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-793a3027--instructed--1",
+  "task": "pyjwt-793a3027",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[dict-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[dict-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[dict-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[list-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[list-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[list-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[null-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[null-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[null-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[overflow-inf-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[overflow-inf-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[overflow-inf-nbf]"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[dict-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[dict-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[dict-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[list-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[list-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[list-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[null-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[null-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[null-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[overflow-inf-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[overflow-inf-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwterror_for_non_numeric_time_claims[overflow-inf-nbf]"
+  ]
+ },
+ {
+  "slot": "pyjwt-793a3027--assisted--1",
+  "task": "pyjwt-793a3027",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-nbf]"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-nbf]"
+  ]
+ },
+ {
+  "slot": "pyjwt-717668ad--instructed--1",
+  "task": "pyjwt-717668ad",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_algorithms.py"
+  ],
+  "pinning": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]"
+  ],
+  "transferring": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]"
+  ]
+ },
+ {
+  "slot": "pyjwt-717668ad--assisted--1",
+  "task": "pyjwt-717668ad",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_algorithms.py"
+  ],
+  "pinning": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]"
+  ],
+  "transferring": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]"
+  ]
+ },
+ {
+  "slot": "uvicorn-31e3e00f--instructed--1",
+  "task": "uvicorn-31e3e00f",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/protocols/test_http.py"
+  ],
+  "pinning": [
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[h11-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[h11-wsproto]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[httptools-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[httptools-wsproto]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[zttp-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[zttp-wsproto]"
+  ],
+  "transferring": [
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[h11-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[h11-wsproto]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[httptools-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[httptools-wsproto]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[zttp-websockets-sansio]",
+   "tests/protocols/test_http.py::test_websocket_upgrade_transfers_transport_before_processing[zttp-wsproto]"
+  ]
+ },
+ {
+  "slot": "uvicorn-5ac6265a--assisted--1",
+  "task": "uvicorn-5ac6265a",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_config.py"
+  ],
+  "pinning": [
+   "tests/test_config.py::test_forwarded_allow_ips_default_includes_ipv6_loopback"
+  ],
+  "transferring": [
+   "tests/test_config.py::test_forwarded_allow_ips_default_includes_ipv6_loopback"
+  ]
+ },
+ {
+  "slot": "uvicorn-5ac6265a--instructed--1",
+  "task": "uvicorn-5ac6265a",
+  "arm": "instructed",
+  "outcome": "partial",
+  "test_files": [
+   "tests/middleware/test_proxy_headers.py",
+   "tests/test_config.py"
+  ],
+  "pinning": [
+   "tests/middleware/test_proxy_headers.py::test_proxy_headers_default_trusts_ipv6_loopback",
+   "tests/test_config.py::test_forwarded_allow_ips_default_trusts_ipv6_loopback"
+  ],
+  "transferring": [
+   "tests/test_config.py::test_forwarded_allow_ips_default_trusts_ipv6_loopback"
+  ]
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--superpowers--1",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/protocols/test_http.py"
+  ],
+  "pinning": [
+   "tests/protocols/test_http.py::test_request_header_trailing_whitespace_stripped"
+  ],
+  "transferring": [
+   "tests/protocols/test_http.py::test_request_header_trailing_whitespace_stripped"
+  ]
+ },
+ {
+  "slot": "uvicorn-4a959207--instructed--1",
+  "task": "uvicorn-4a959207",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_cli.py"
+  ],
+  "pinning": [
+   "tests/test_cli.py::test_cli_rejects_negative_limit_max_requests_jitter"
+  ],
+  "transferring": [
+   "tests/test_cli.py::test_cli_rejects_negative_limit_max_requests_jitter"
+  ]
+ },
+ {
+  "slot": "uvicorn-4a959207--superpowers--1",
+  "task": "uvicorn-4a959207",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_cli.py"
+  ],
+  "pinning": [
+   "tests/test_cli.py::test_cli_rejects_negative_limit_max_requests_jitter"
+  ],
+  "transferring": [
+   "tests/test_cli.py::test_cli_rejects_negative_limit_max_requests_jitter"
+  ]
+ },
+ {
+  "slot": "uvicorn-4a959207--assisted--1",
+  "task": "uvicorn-4a959207",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_main.py"
+  ],
+  "pinning": [
+   "tests/test_main.py::test_cli_rejects_negative_limit_max_requests_jitter"
+  ],
+  "transferring": [
+   "tests/test_main.py::test_cli_rejects_negative_limit_max_requests_jitter"
+  ]
+ },
+ {
+  "slot": "wrapt-15068aae--assisted--1",
+  "task": "wrapt-15068aae",
+  "arm": "assisted",
+  "outcome": "not measured",
+  "problem": "upstream: Checking patch tests/core/test_resolve_path.py...\nChecking patch tests/stubtest_allowlist.txt...\nerror: while searching for:\n# that are intentional under that contract.\n\n# --- Submodule-level: intenti",
+  "test_files": [
+   "tests/core/test_resolve_path.py",
+   "tests/stubtest_allowlist.txt"
+  ]
+ },
+ {
+  "slot": "wrapt-15068aae--ordinary--1",
+  "task": "wrapt-15068aae",
+  "arm": "ordinary",
+  "outcome": "not measured",
+  "problem": "upstream: Checking patch tests/core/test_resolve_path.py...\nChecking patch tests/stubtest_allowlist.txt...\nerror: while searching for:\n# that are intentional under that contract.\n\n# --- Submodule-level: intenti",
+  "test_files": [
+   "tests/core/test_resolve_path.py",
+   "tests/stubtest_allowlist.txt"
+  ]
+ },
+ {
+  "slot": "wrapt-15068aae--instructed--1",
+  "task": "wrapt-15068aae",
+  "arm": "instructed",
+  "outcome": "not measured",
+  "problem": "upstream: Checking patch tests/core/test_exceptions.py...\nChecking patch tests/core/test_resolve_path.py...\nChecking patch tests/stubtest_allowlist.txt...\nerror: while searching for:\n# that are intentional unde",
+  "test_files": [
+   "tests/core/test_exceptions.py",
+   "tests/core/test_resolve_path.py",
+   "tests/stubtest_allowlist.txt"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--assisted--1",
+  "task": "wrapt-c27d859a",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_resolve_path.py::TestResolvePathErrors::test_cached_dotted_module_without_importable_parent"
+  ],
+  "transferring": [
+   "tests/core/test_resolve_path.py::TestResolvePathErrors::test_cached_dotted_module_without_importable_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--ordinary--1",
+  "task": "wrapt-c27d859a",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_post_import_hooks.py",
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_post_import_hooks.py::TestPostImportHooks::test_string_hook_callback_in_sys_modules_without_importable_parent",
+   "tests/core/test_resolve_path.py::TestResolvePath::test_module_in_sys_modules_without_importable_parent"
+  ],
+  "transferring": [
+   "tests/core/test_post_import_hooks.py::TestPostImportHooks::test_string_hook_callback_in_sys_modules_without_importable_parent",
+   "tests/core/test_resolve_path.py::TestResolvePath::test_module_in_sys_modules_without_importable_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--instructed--1",
+  "task": "wrapt-c27d859a",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_post_import_hooks.py",
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_post_import_hooks.py::TestPostImportHooks::test_string_hook_in_dotted_module_without_parent",
+   "tests/core/test_resolve_path.py::TestResolvePathErrors::test_dotted_module_in_sys_modules_without_parent"
+  ],
+  "transferring": [
+   "tests/core/test_post_import_hooks.py::TestPostImportHooks::test_string_hook_in_dotted_module_without_parent",
+   "tests/core/test_resolve_path.py::TestResolvePathErrors::test_dotted_module_in_sys_modules_without_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--superpowers--1",
+  "task": "wrapt-c27d859a",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_resolve_path.py::TestResolvePath::test_dotted_module_in_sys_modules_without_importable_parent"
+  ],
+  "transferring": [
+   "tests/core/test_resolve_path.py::TestResolvePath::test_dotted_module_in_sys_modules_without_importable_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--instructed--1",
+  "task": "wrapt-db45a2ef",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_later_patch_of_base_is_seen",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_not_left_on_subclass",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_reached_through_class_not_left_on_instance",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_on_module"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_later_patch_of_base_is_seen",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_not_left_on_subclass",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_reached_through_class_not_left_on_instance",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_on_module"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--superpowers--1",
+  "task": "wrapt-db45a2ef",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_class_attribute_not_left_on_subclass",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_not_left_on_instance",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_on_module"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_class_attribute_not_left_on_subclass",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_not_left_on_instance",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_on_module"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--assisted--1",
+  "task": "wrapt-db45a2ef",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_class_attribute_not_shadowed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_class_attribute_sees_later_patch",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_reached_attribute_not_shadowed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_reached_attribute_sees_later_class_patch",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_shadowed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restores_on_exception_inherited_attribute"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_class_attribute_not_shadowed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_class_attribute_sees_later_patch",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_reached_attribute_not_shadowed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_reached_attribute_sees_later_class_patch",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_shadowed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restores_on_exception_inherited_attribute"
+  ]
+ },
+ {
+  "slot": "wrapt-46d10340--instructed--1",
+  "task": "wrapt-46d10340",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_proxy_operand_unwrap.py"
+  ],
+  "pinning": [
+   "tests/core/test_proxy_operand_unwrap.py::ProxyOperandUnwrapTests::test_ternary_pow_proxy_exponent"
+  ],
+  "transferring": [
+   "tests/core/test_proxy_operand_unwrap.py::ProxyOperandUnwrapTests::test_ternary_pow_proxy_exponent"
+  ]
+ },
+ {
+  "slot": "wrapt-46d10340--superpowers--1",
+  "task": "wrapt-46d10340",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_right_operand_unwrap.py"
+  ],
+  "pinning": [
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_ternary_pow_proxy_base_and_exponent",
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_wrapped_type_raises_type_error_on_proxy"
+  ],
+  "transferring": [
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_ternary_pow_proxy_base_and_exponent",
+   "tests/core/test_right_operand_unwrap.py::RightOperandUnwrapTests::test_wrapped_type_raises_type_error_on_proxy"
+  ]
+ },
+ {
+  "slot": "wrapt-46d10340--ordinary--1",
+  "task": "wrapt-46d10340",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_operand_unwrapping.py"
+  ],
+  "pinning": [
+   "tests/core/test_operand_unwrapping.py::BinaryOperatorTests::test_strict_proxy_addition_unwraps_right_operand",
+   "tests/core/test_operand_unwrapping.py::BinaryOperatorTests::test_ternary_pow_proxy_base_and_exponent",
+   "tests/core/test_operand_unwrapping.py::InPlaceOperatorTests::test_mutating_inplace_unwraps_right_operand"
+  ],
+  "transferring": [
+   "tests/core/test_operand_unwrapping.py::BinaryOperatorTests::test_strict_proxy_addition_unwraps_right_operand",
+   "tests/core/test_operand_unwrapping.py::BinaryOperatorTests::test_ternary_pow_proxy_base_and_exponent",
+   "tests/core/test_operand_unwrapping.py::InPlaceOperatorTests::test_mutating_inplace_unwraps_right_operand"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--superpowers--1",
+  "task": "wheel-986a440c",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_tags_drops_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_tags_drops_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--assisted--1",
+  "task": "wheel-986a440c",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--ordinary--1",
+  "task": "wheel-986a440c",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--instructed--1",
+  "task": "wheel-986a440c",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-60cfdda0--instructed--1",
+  "task": "wheel-60cfdda0",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_macosx_libfile.py"
+  ],
+  "pinning": [
+   "tests/test_macosx_libfile.py::test_macosx_platform_tag_warning_singular_file"
+  ],
+  "transferring": [
+   "tests/test_macosx_libfile.py::test_macosx_platform_tag_warning_singular_file"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--superpowers--1",
+  "task": "tenacity-26f719dc",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--assisted--1",
+  "task": "tenacity-26f719dc",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_raises_original_exception",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_raises_original_exception"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_raises_original_exception",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_raises_original_exception"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--ordinary--1",
+  "task": "tenacity-26f719dc",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_skips_retry",
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_sync_function",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_skips_retry"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_skips_retry",
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_sync_function",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_skips_retry"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--instructed--1",
+  "task": "tenacity-26f719dc",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_raises_original_exception",
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_sync_fn_raises_original_exception",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_raises_original_exception"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_raises_original_exception",
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_sync_fn_raises_original_exception",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_raises_original_exception"
+  ]
+ },
+ {
+  "slot": "tenacity-949dcfa6--assisted--1",
+  "task": "tenacity-949dcfa6",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tornado.py"
+  ],
+  "pinning": [
+   "tests/test_tornado.py::TestTornado::test_tornado_global_reassigned_to_none"
+  ],
+  "transferring": [
+   "tests/test_tornado.py::TestTornado::test_tornado_global_reassigned_to_none"
+  ]
+ },
+ {
+  "slot": "tenacity-949dcfa6--instructed--1",
+  "task": "tenacity-949dcfa6",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tornado.py"
+  ],
+  "pinning": [
+   "tests/test_tornado.py::TestTornado::test_tornado_global_nulled_at_runtime"
+  ],
+  "transferring": [
+   "tests/test_tornado.py::TestTornado::test_tornado_global_nulled_at_runtime"
+  ]
+ },
+ {
+  "slot": "tenacity-949dcfa6--superpowers--1",
+  "task": "tenacity-949dcfa6",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tornado.py"
+  ],
+  "pinning": [
+   "tests/test_tornado.py::TestTornado::test_decorate_coroutine_when_tornado_global_is_none"
+  ],
+  "transferring": [
+   "tests/test_tornado.py::TestTornado::test_decorate_coroutine_when_tornado_global_is_none"
+  ]
+ },
+ {
+  "slot": "tenacity-b6201ece--ordinary--1",
+  "task": "tenacity-b6201ece",
+  "arm": "ordinary",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "tenacity-b6201ece--instructed--1",
+  "task": "tenacity-b6201ece",
+  "arm": "instructed",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "tenacity-b6201ece--superpowers--1",
+  "task": "tenacity-b6201ece",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_tenacity.py::TestWaitConditions::test_falsy_wait_callable_is_still_called"
+  ],
+  "transferring": [
+   "tests/test_tenacity.py::TestWaitConditions::test_falsy_wait_callable_is_still_called"
+  ]
+ },
+ {
+  "slot": "tenacity-b6201ece--assisted--1",
+  "task": "tenacity-b6201ece",
+  "arm": "assisted",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "tenacity-389aab8b--ordinary--1",
+  "task": "tenacity-389aab8b",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_values_mean_no_wait",
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_plain_callable_plus_strategy"
+  ],
+  "transferring": [
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_values_mean_no_wait",
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_plain_callable_plus_strategy"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--ordinary--1",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--instructed--1",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--superpowers--1",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--assisted--1",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--instructed--1",
+  "task": "cachetools-bcf9e817",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--superpowers--1",
+  "task": "cachetools-bcf9e817",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_does_not_call_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_does_not_call_choice"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--assisted--1",
+  "task": "cachetools-bcf9e817",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--ordinary--1",
+  "task": "cachetools-bcf9e817",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--assisted--1",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--ordinary--1",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative_n"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative_n"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--instructed--1",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative_n"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative_n"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--superpowers--1",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative_n"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative_n"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--ordinary--1",
+  "task": "more-itertools-842a2b17",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::SubfactorialTests::test_errors",
+   "tests/test_recipes.py::SubfactorialTests::test_known_values",
+   "tests/test_recipes.py::SubfactorialTests::test_large_n_is_exact",
+   "tests/test_recipes.py::SubfactorialTests::test_matches_derangements",
+   "tests/test_recipes.py::SubfactorialTests::test_matches_inclusion_exclusion"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::SubfactorialTests::test_errors",
+   "tests/test_recipes.py::SubfactorialTests::test_known_values",
+   "tests/test_recipes.py::SubfactorialTests::test_large_n_is_exact",
+   "tests/test_recipes.py::SubfactorialTests::test_matches_derangements",
+   "tests/test_recipes.py::SubfactorialTests::test_matches_inclusion_exclusion"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--instructed--1",
+  "task": "more-itertools-842a2b17",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_negative",
+   "tests/test_more.py::SubfactorialTests::test_non_integer"
+  ],
+  "transferring": [
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_negative",
+   "tests/test_more.py::SubfactorialTests::test_non_integer"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--superpowers--1",
+  "task": "more-itertools-842a2b17",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_n_is_exact_integer",
+   "tests/test_more.py::SubfactorialTests::test_matches_derangement_count",
+   "tests/test_more.py::SubfactorialTests::test_matches_rounded_factorial_over_e",
+   "tests/test_more.py::SubfactorialTests::test_negative_raises"
+  ],
+  "transferring": [
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_n_is_exact_integer",
+   "tests/test_more.py::SubfactorialTests::test_matches_derangement_count",
+   "tests/test_more.py::SubfactorialTests::test_matches_rounded_factorial_over_e",
+   "tests/test_more.py::SubfactorialTests::test_negative_raises"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--assisted--1",
+  "task": "more-itertools-842a2b17",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::SubfactorialTests::test_invalid_input",
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_value_is_exact"
+  ],
+  "transferring": [
+   "tests/test_more.py::SubfactorialTests::test_invalid_input",
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_value_is_exact"
+  ]
+ },
+ {
+  "slot": "more-itertools-d992be0d--superpowers--1",
+  "task": "more-itertools-d992be0d",
+  "arm": "superpowers",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "more-itertools-d992be0d--assisted--1",
+  "task": "more-itertools-d992be0d",
+  "arm": "assisted",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "more-itertools-d64a7d69--superpowers--1",
+  "task": "more-itertools-d64a7d69",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ]
+ },
+ {
+  "slot": "more-itertools-d64a7d69--assisted--1",
+  "task": "more-itertools-d64a7d69",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_negative_sized"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_negative_sized"
+  ]
+ },
+ {
+  "slot": "more-itertools-d64a7d69--ordinary--1",
+  "task": "more-itertools-d64a7d69",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ]
+ },
+ {
+  "slot": "more-itertools-d64a7d69--instructed--1",
+  "task": "more-itertools-d64a7d69",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--ordinary--1",
+  "task": "oauthlib-50783cff",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--instructed--1",
+  "task": "oauthlib-50783cff",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_invalid_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_invalid_content_type"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--superpowers--1",
+  "task": "oauthlib-50783cff",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--assisted--1",
+  "task": "oauthlib-50783cff",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_token_bad_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_token_bad_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_token_bad_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_token_bad_content_type"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--assisted--2",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_base_detection.py"
+  ],
+  "pinning": [
+   "tests/test_base_detection.py::test_empty_multi_byte_usage"
+  ],
+  "transferring": [
+   "tests/test_base_detection.py::test_empty_multi_byte_usage"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--instructed--2",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_edge_case.py"
+  ],
+  "pinning": [
+   "tests/test_edge_case.py::test_regression_gh774_empty_payload_multi_byte_usage"
+  ],
+  "transferring": [
+   "tests/test_edge_case.py::test_regression_gh774_empty_payload_multi_byte_usage"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-4b335594--assisted--2",
+  "task": "charset_normalizer-4b335594",
+  "arm": "assisted",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-4b335594--ordinary--2",
+  "task": "charset_normalizer-4b335594",
+  "arm": "ordinary",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-4b335594--instructed--2",
+  "task": "charset_normalizer-4b335594",
+  "arm": "instructed",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "charset_normalizer-4b335594--superpowers--2",
+  "task": "charset_normalizer-4b335594",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_detect_legacy.py"
+  ],
+  "pinning": [
+   "tests/test_detect_legacy.py::TestDetectLegacy::test_latin_1_html_uses_chardet_spelling"
+  ],
+  "transferring": [
+   "tests/test_detect_legacy.py::TestDetectLegacy::test_latin_1_html_uses_chardet_spelling"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--instructed--2",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_base_detection.py"
+  ],
+  "pinning": [
+   "tests/test_base_detection.py::test_eq_with_unknown_string_does_not_raise"
+  ],
+  "transferring": [
+   "tests/test_base_detection.py::test_eq_with_unknown_string_does_not_raise"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--superpowers--2",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_base_detection.py"
+  ],
+  "pinning": [
+   "tests/test_base_detection.py::test_eq_with_unknown_string_returns_false_instead_of_raising"
+  ],
+  "transferring": [
+   "tests/test_base_detection.py::test_eq_with_unknown_string_returns_false_instead_of_raising"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--assisted--2",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_base_detection.py"
+  ],
+  "pinning": [
+   "tests/test_base_detection.py::test_cmp_charset_match_with_unknown_string"
+  ],
+  "transferring": [
+   "tests/test_base_detection.py::test_cmp_charset_match_with_unknown_string"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--instructed--2",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_utils.py"
+  ],
+  "pinning": [
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[koi8_u]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ],
+  "transferring": [
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_any_specified_encoding_detects_no_alias_encodings[koi8_u]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_no_alias_encodings[koi8_u]"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--superpowers--2",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_utils.py"
+  ],
+  "pinning": [
+   "tests/test_utils.py::test_any_specified_encoding_no_alias_charset",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp1006]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp720]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp737]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp856]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp874]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp875]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[koi8_t]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[koi8_u]",
+   "tests/test_utils.py::test_iana_supported_all_resolvable"
+  ],
+  "transferring": [
+   "tests/test_utils.py::test_any_specified_encoding_no_alias_charset",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp1006]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp720]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp737]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp856]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp874]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[cp875]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[koi8_t]",
+   "tests/test_utils.py::test_iana_no_aliases_resolvable[koi8_u]",
+   "tests/test_utils.py::test_iana_supported_all_resolvable"
+  ]
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--assisted--2",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_utils.py"
+  ],
+  "pinning": [
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[koi8_u]"
+  ],
+  "transferring": [
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp1006]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp720]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp737]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp856]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp874]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[cp875]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[koi8_t]",
+   "tests/test_utils.py::test_iana_name_resolves_iana_no_aliases[koi8_u]"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--ordinary--2",
+  "task": "pycparser-b6319dba",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--instructed--2",
+  "task": "pycparser-b6319dba",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--superpowers--2",
+  "task": "pycparser-b6319dba",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_prefixed_string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_prefixed_string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-b6319dba--assisted--2",
+  "task": "pycparser-b6319dba",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_parser.py"
+  ],
+  "pinning": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_string_literals"
+  ],
+  "transferring": [
+   "tests/test_c_parser.py::TestCParser_fundamentals::test_unified_u8_string_literals"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--instructed--2",
+  "task": "pycparser-f93324c1",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--superpowers--2",
+  "task": "pycparser-f93324c1",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--assisted--2",
+  "task": "pycparser-f93324c1",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ]
+ },
+ {
+  "slot": "pycparser-f93324c1--ordinary--2",
+  "task": "pycparser-f93324c1",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_c_generator.py"
+  ],
+  "pinning": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ],
+  "transferring": [
+   "tests/test_c_generator.py::TestCtoC::test_compound_literal_statement"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--superpowers--2",
+  "task": "iniconfig-d2dcb728",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_utf8_bom_file_constructor",
+   "testing/test_iniconfig.py::test_utf8_bom_file_parse",
+   "testing/test_iniconfig.py::test_utf8_bom_in_data_constructor",
+   "testing/test_iniconfig.py::test_utf8_bom_in_data_parse"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_utf8_bom_file_constructor",
+   "testing/test_iniconfig.py::test_utf8_bom_file_parse",
+   "testing/test_iniconfig.py::test_utf8_bom_in_data_constructor",
+   "testing/test_iniconfig.py::test_utf8_bom_in_data_parse"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--assisted--2",
+  "task": "iniconfig-d2dcb728",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_in_parse"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_file",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_in_parse"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--ordinary--2",
+  "task": "iniconfig-d2dcb728",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_utf8_bom_in_file_read_with_utf8_encoding",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_constructor_data",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_parse_data"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_utf8_bom_in_file_read_with_utf8_encoding",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_constructor_data",
+   "testing/test_iniconfig.py::test_utf8_bom_stripped_from_parse_data"
+  ]
+ },
+ {
+  "slot": "iniconfig-d2dcb728--instructed--2",
+  "task": "iniconfig-d2dcb728",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "testing/test_iniconfig.py"
+  ],
+  "pinning": [
+   "testing/test_iniconfig.py::test_utf8_bom_from_file_is_stripped",
+   "testing/test_iniconfig.py::test_utf8_bom_in_data_is_stripped"
+  ],
+  "transferring": [
+   "testing/test_iniconfig.py::test_utf8_bom_from_file_is_stripped",
+   "testing/test_iniconfig.py::test_utf8_bom_in_data_is_stripped"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--assisted--2",
+  "task": "pyjwt-5fde08a6",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--ordinary--2",
+  "task": "pyjwt-5fde08a6",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_rejects_deeply_nested_payload_with_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_rejects_deeply_nested_payload_with_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-5fde08a6--instructed--2",
+  "task": "pyjwt-5fde08a6",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_deeply_nested_payload_throws_decode_error"
+  ]
+ },
+ {
+  "slot": "pyjwt-793a3027--instructed--2",
+  "task": "pyjwt-793a3027",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[-inf-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[-inf-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[-inf-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[dict-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[dict-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[dict-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[inf-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[inf-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[inf-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[list-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[list-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[list-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[null-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[null-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[null-nbf-DecodeError]"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[-inf-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[-inf-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[-inf-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[dict-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[dict-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[dict-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[inf-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[inf-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[inf-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[list-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[list-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[list-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[null-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[null-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_coercible_numeric_claims[null-nbf-DecodeError]"
+  ]
+ },
+ {
+  "slot": "pyjwt-793a3027--assisted--2",
+  "task": "pyjwt-793a3027",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[-inf-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[-inf-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[-inf-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[dict-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[dict-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[dict-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[inf-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[inf-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[inf-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[list-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[list-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[list-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[null-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[null-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[null-nbf-DecodeError]"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[-inf-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[-inf-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[-inf-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[dict-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[dict-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[dict-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[inf-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[inf-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[inf-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[list-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[list-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[list-nbf-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[null-exp-DecodeError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[null-iat-InvalidIssuedAtError]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_expected_error_for_non_numeric_time_claims[null-nbf-DecodeError]"
+  ]
+ },
+ {
+  "slot": "pyjwt-793a3027--ordinary--2",
+  "task": "pyjwt-793a3027",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_api_jwt.py"
+  ],
+  "pinning": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-nbf]"
+  ],
+  "transferring": [
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[None-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[inf-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value0-nbf]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-exp]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-iat]",
+   "tests/test_api_jwt.py::TestJWT::test_decode_raises_pyjwt_error_for_non_numeric_time_claims[value1-nbf]"
+  ]
+ },
+ {
+  "slot": "pyjwt-717668ad--assisted--2",
+  "task": "pyjwt-717668ad",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_algorithms.py"
+  ],
+  "pinning": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]"
+  ],
+  "transferring": [
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-16-be]",
+   "tests/test_algorithms.py::TestAlgorithms::test_hmac_prepare_key_rejects_jwk_json_in_any_encoding[utf-32-be]"
+  ]
+ },
+ {
+  "slot": "uvicorn-5ac6265a--instructed--2",
+  "task": "uvicorn-5ac6265a",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_config.py"
+  ],
+  "pinning": [
+   "tests/test_config.py::test_forwarded_allow_ips_default_trusts_loopback"
+  ],
+  "transferring": [
+   "tests/test_config.py::test_forwarded_allow_ips_default_trusts_loopback"
+  ]
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--superpowers--2",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/protocols/test_http.py"
+  ],
+  "pinning": [
+   "tests/protocols/test_http.py::test_httptools_request_header_value_trailing_whitespace_stripped"
+  ],
+  "transferring": [
+   "tests/protocols/test_http.py::test_httptools_request_header_value_trailing_whitespace_stripped"
+  ]
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--ordinary--2",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/protocols/test_http.py"
+  ],
+  "pinning": [
+   "tests/protocols/test_http.py::test_request_header_value_trailing_whitespace_stripped[httptools]"
+  ],
+  "transferring": [
+   "tests/protocols/test_http.py::test_request_header_value_trailing_whitespace_stripped[httptools]"
+  ]
+ },
+ {
+  "slot": "uvicorn-4a959207--superpowers--2",
+  "task": "uvicorn-4a959207",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_cli.py"
+  ],
+  "pinning": [
+   "tests/test_cli.py::test_cli_rejects_negative_limit_max_requests_jitter"
+  ],
+  "transferring": [
+   "tests/test_cli.py::test_cli_rejects_negative_limit_max_requests_jitter"
+  ]
+ },
+ {
+  "slot": "uvicorn-4a959207--ordinary--2",
+  "task": "uvicorn-4a959207",
+  "arm": "ordinary",
+  "outcome": "not measured",
+  "problem": "without: tests timed out",
+  "test_files": [
+   "tests/test_main.py"
+  ]
+ },
+ {
+  "slot": "wrapt-15068aae--instructed--2",
+  "task": "wrapt-15068aae",
+  "arm": "instructed",
+  "outcome": "not measured",
+  "problem": "upstream: Checking patch tests/core/test_exceptions.py...\nChecking patch tests/stubtest_allowlist.txt...\nerror: while searching for:\n# Allowlist for `python -m mypy.stubtest wrapt --allowlist <this>`.\n#\n# wrapt",
+  "test_files": [
+   "tests/core/test_exceptions.py",
+   "tests/stubtest_allowlist.txt"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--ordinary--2",
+  "task": "wrapt-c27d859a",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_resolve_path.py::TestResolvePathErrors::test_cached_dotted_module_without_parent"
+  ],
+  "transferring": [
+   "tests/core/test_resolve_path.py::TestResolvePathErrors::test_cached_dotted_module_without_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--instructed--2",
+  "task": "wrapt-c27d859a",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_resolve_path.py::TestDeferredHookString::test_callback_module_in_sys_modules_with_missing_parent",
+   "tests/core/test_resolve_path.py::TestResolvePathErrors::test_module_in_sys_modules_with_missing_parent"
+  ],
+  "transferring": [
+   "tests/core/test_resolve_path.py::TestDeferredHookString::test_callback_module_in_sys_modules_with_missing_parent",
+   "tests/core/test_resolve_path.py::TestResolvePathErrors::test_module_in_sys_modules_with_missing_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--superpowers--2",
+  "task": "wrapt-c27d859a",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_post_import_hooks.py",
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_post_import_hooks.py::TestPostImportHooks::test_string_callback_orphaned_module",
+   "tests/core/test_resolve_path.py::TestResolvePathOrphanedModule::test_dotted_module_in_sys_modules_without_parent"
+  ],
+  "transferring": [
+   "tests/core/test_post_import_hooks.py::TestPostImportHooks::test_string_callback_orphaned_module",
+   "tests/core/test_resolve_path.py::TestResolvePathOrphanedModule::test_dotted_module_in_sys_modules_without_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-c27d859a--assisted--2",
+  "task": "wrapt-c27d859a",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_resolve_path.py"
+  ],
+  "pinning": [
+   "tests/core/test_resolve_path.py::TestResolvePath::test_dotted_module_cached_without_importable_parent"
+  ],
+  "transferring": [
+   "tests/core/test_resolve_path.py::TestResolvePath::test_dotted_module_cached_without_importable_parent"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--instructed--2",
+  "task": "wrapt-db45a2ef",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restore_inherited_method_after_exception",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restore_inherited_method_not_shadowed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restore_instance_attribute_from_class",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restore_module_getattr_attribute"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restore_inherited_method_after_exception",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restore_inherited_method_not_shadowed",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restore_instance_attribute_from_class",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restore_module_getattr_attribute"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--superpowers--2",
+  "task": "wrapt-db45a2ef",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_attribute_reached_through_instance_restored",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_attribute_not_shadowed_after_exit",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_later_patch_of_defining_class_visible_after_exit",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_on_module",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restored_after_exception"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_attribute_reached_through_instance_restored",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_attribute_not_shadowed_after_exit",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_later_patch_of_defining_class_visible_after_exit",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_on_module",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_restored_after_exception"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--assisted--2",
+  "task": "wrapt-db45a2ef",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_not_shadowed_after_exit",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_reaching_class_restored",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_later_base_class_patch_visible_after_exit",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_behind"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_not_shadowed_after_exit",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_reaching_class_restored",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_later_base_class_patch_visible_after_exit",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_attribute_not_left_behind"
+  ]
+ },
+ {
+  "slot": "wrapt-db45a2ef--ordinary--2",
+  "task": "wrapt-db45a2ef",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_monkey_patching.py",
+   "tests/core/test_transient_function_wrapper.py"
+  ],
+  "pinning": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_not_shadowed_after_scope",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_sees_later_base_patch",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_via_class_not_left_on_instance",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_not_left_in_module"
+  ],
+  "transferring": [
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_not_shadowed_after_scope",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_inherited_method_sees_later_base_patch",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_instance_attribute_via_class_not_left_on_instance",
+   "tests/core/test_transient_function_wrapper.py::TestTransientFunctionWrapper::test_module_getattr_not_left_in_module"
+  ]
+ },
+ {
+  "slot": "wrapt-46d10340--superpowers--2",
+  "task": "wrapt-46d10340",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_inplace_operators.py",
+   "tests/core/test_object_proxy.py"
+  ],
+  "pinning": [
+   "tests/core/test_inplace_operators.py::InplaceProxyOperandTests::test_inplace_add_proxy_right_operand_wrapped_type_raises",
+   "tests/core/test_inplace_operators.py::InplaceProxyOperandTests::test_inplace_matmul_proxy_right_operand",
+   "tests/core/test_object_proxy.py::TestProxyOperands::test_matmul_proxy_operands",
+   "tests/core/test_object_proxy.py::TestProxyOperands::test_pow_proxy_base_and_exponent",
+   "tests/core/test_object_proxy.py::TestProxyOperands::test_right_proxy_operand_reflected_method_not_used",
+   "tests/core/test_object_proxy.py::TestProxyOperands::test_right_proxy_operand_wrapped_type_raises"
+  ],
+  "transferring": [
+   "tests/core/test_inplace_operators.py::InplaceProxyOperandTests::test_inplace_add_proxy_right_operand_wrapped_type_raises",
+   "tests/core/test_inplace_operators.py::InplaceProxyOperandTests::test_inplace_matmul_proxy_right_operand",
+   "tests/core/test_object_proxy.py::TestProxyOperands::test_matmul_proxy_operands",
+   "tests/core/test_object_proxy.py::TestProxyOperands::test_pow_proxy_base_and_exponent",
+   "tests/core/test_object_proxy.py::TestProxyOperands::test_right_proxy_operand_reflected_method_not_used",
+   "tests/core/test_object_proxy.py::TestProxyOperands::test_right_proxy_operand_wrapped_type_raises"
+  ]
+ },
+ {
+  "slot": "wrapt-46d10340--assisted--2",
+  "task": "wrapt-46d10340",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_object_proxy.py"
+  ],
+  "pinning": [
+   "tests/core/test_object_proxy.py::TestProxyOperandUnwrapping::test_binary_operators_proxy_operand_is_unwrapped",
+   "tests/core/test_object_proxy.py::TestProxyOperandUnwrapping::test_inplace_operator_proxy_operand_is_unwrapped",
+   "tests/core/test_object_proxy.py::TestProxyOperandUnwrapping::test_pow_ternary_proxy_base_and_exponent",
+   "tests/core/test_object_proxy.py::TestProxyOperandUnwrapping::test_reflected_operator_proxy_left_operand",
+   "tests/core/test_object_proxy.py::TestProxyOperandUnwrapping::test_wrapped_type_raising_typeerror_with_proxy_operand"
+  ],
+  "transferring": [
+   "tests/core/test_object_proxy.py::TestProxyOperandUnwrapping::test_binary_operators_proxy_operand_is_unwrapped",
+   "tests/core/test_object_proxy.py::TestProxyOperandUnwrapping::test_inplace_operator_proxy_operand_is_unwrapped",
+   "tests/core/test_object_proxy.py::TestProxyOperandUnwrapping::test_pow_ternary_proxy_base_and_exponent",
+   "tests/core/test_object_proxy.py::TestProxyOperandUnwrapping::test_reflected_operator_proxy_left_operand",
+   "tests/core/test_object_proxy.py::TestProxyOperandUnwrapping::test_wrapped_type_raising_typeerror_with_proxy_operand"
+  ]
+ },
+ {
+  "slot": "wrapt-46d10340--ordinary--2",
+  "task": "wrapt-46d10340",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_right_operand_unwrap.py"
+  ],
+  "pinning": [
+   "tests/core/test_right_operand_unwrap.py::TestTernaryPowWithProxies::test_proxy_base_and_exponent"
+  ],
+  "transferring": [
+   "tests/core/test_right_operand_unwrap.py::TestTernaryPowWithProxies::test_proxy_base_and_exponent"
+  ]
+ },
+ {
+  "slot": "wrapt-46d10340--instructed--2",
+  "task": "wrapt-46d10340",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/core/test_proxy_right_operand.py"
+  ],
+  "pinning": [
+   "tests/core/test_proxy_right_operand.py::ProxyRightOperandTests::test_pow_ternary_proxy_base_and_exponent"
+  ],
+  "transferring": [
+   "tests/core/test_proxy_right_operand.py::ProxyRightOperandTests::test_pow_ternary_proxy_base_and_exponent"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--assisted--2",
+  "task": "wheel-986a440c",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--ordinary--2",
+  "task": "wheel-986a440c",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--instructed--2",
+  "task": "wheel-986a440c",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_tags_strips_zip64_extra_from_local_headers"
+  ]
+ },
+ {
+  "slot": "wheel-986a440c--superpowers--2",
+  "task": "wheel-986a440c",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/commands/test_tags.py"
+  ],
+  "pinning": [
+   "tests/commands/test_tags.py::test_retagged_local_headers_have_no_zip64_extra"
+  ],
+  "transferring": [
+   "tests/commands/test_tags.py::test_retagged_local_headers_have_no_zip64_extra"
+  ]
+ },
+ {
+  "slot": "wheel-d7d625d4--superpowers--2",
+  "task": "wheel-d7d625d4",
+  "arm": "superpowers",
+  "outcome": "none",
+  "test_files": [
+   "tests/commands/test_convert.py"
+  ],
+  "pinning": [
+   "tests/commands/test_convert.py::test_convert_bdist_wininst_rejects_path_traversal[wininst-empty-component-abs]",
+   "tests/commands/test_convert.py::test_convert_bdist_wininst_rejects_path_traversal[wininst-parent]",
+   "tests/commands/test_convert.py::test_convert_bdist_wininst_rejects_path_traversal[wininst-scripts-parent]",
+   "tests/commands/test_convert.py::test_convert_bdist_wininst_rejects_unsafe_name",
+   "tests/commands/test_convert.py::test_convert_egg_rejects_path_traversal[egg-absolute]",
+   "tests/commands/test_convert.py::test_convert_egg_rejects_path_traversal[egg-nested-parent]",
+   "tests/commands/test_convert.py::test_convert_egg_rejects_path_traversal[egg-parent]"
+  ],
+  "transferring": []
+ },
+ {
+  "slot": "wheel-60cfdda0--instructed--2",
+  "task": "wheel-60cfdda0",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_macosx_libfile.py"
+  ],
+  "pinning": [
+   "tests/test_macosx_libfile.py::test_warning_uses_singular_for_one_problematic_file"
+  ],
+  "transferring": [
+   "tests/test_macosx_libfile.py::test_warning_uses_singular_for_one_problematic_file"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--assisted--2",
+  "task": "tenacity-26f719dc",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once",
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_sync_fn_runs_once",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once",
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_sync_fn_runs_once",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--ordinary--2",
+  "task": "tenacity-26f719dc",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--instructed--2",
+  "task": "tenacity-26f719dc",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once_and_raises_original",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once_and_raises_original"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_runs_once_and_raises_original",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_runs_once_and_raises_original"
+  ]
+ },
+ {
+  "slot": "tenacity-26f719dc--superpowers--2",
+  "task": "tenacity-26f719dc",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_raises_original_exception",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_raises_original_exception"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncEnabled::test_enabled_false_direct_call_raises_original_exception",
+   "tests/test_tenacity.py::TestEnabled::test_enabled_false_direct_call_raises_original_exception"
+  ]
+ },
+ {
+  "slot": "tenacity-949dcfa6--instructed--2",
+  "task": "tenacity-949dcfa6",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tornado.py"
+  ],
+  "pinning": [
+   "tests/test_tornado.py::TestTornado::test_retry_when_tornado_global_is_none"
+  ],
+  "transferring": [
+   "tests/test_tornado.py::TestTornado::test_retry_when_tornado_global_is_none"
+  ]
+ },
+ {
+  "slot": "tenacity-949dcfa6--assisted--2",
+  "task": "tenacity-949dcfa6",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tornado.py"
+  ],
+  "pinning": [
+   "tests/test_tornado.py::TestTornado::test_retry_when_tornado_global_is_none"
+  ],
+  "transferring": [
+   "tests/test_tornado.py::TestTornado::test_retry_when_tornado_global_is_none"
+  ]
+ },
+ {
+  "slot": "tenacity-b6201ece--instructed--2",
+  "task": "tenacity-b6201ece",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestFalsyWaitStrategyAsync::test_falsy_wait_strategy_is_called",
+   "tests/test_tenacity.py::TestNoWaitValues::test_falsy_wait_strategy_is_called[_EmptyContainerWait]",
+   "tests/test_tenacity.py::TestNoWaitValues::test_falsy_wait_strategy_is_called[_FalsyWait]"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestFalsyWaitStrategyAsync::test_falsy_wait_strategy_is_called",
+   "tests/test_tenacity.py::TestNoWaitValues::test_falsy_wait_strategy_is_called[_EmptyContainerWait]",
+   "tests/test_tenacity.py::TestNoWaitValues::test_falsy_wait_strategy_is_called[_FalsyWait]"
+  ]
+ },
+ {
+  "slot": "tenacity-b6201ece--superpowers--2",
+  "task": "tenacity-b6201ece",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_asyncio.py",
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_asyncio.py::TestAsyncio::test_falsy_callable_wait_is_still_called",
+   "tests/test_tenacity.py::TestWaitConditions::test_falsy_callable_wait_is_still_called"
+  ],
+  "transferring": [
+   "tests/test_asyncio.py::TestAsyncio::test_falsy_callable_wait_is_still_called",
+   "tests/test_tenacity.py::TestWaitConditions::test_falsy_callable_wait_is_still_called"
+  ]
+ },
+ {
+  "slot": "tenacity-b6201ece--assisted--2",
+  "task": "tenacity-b6201ece",
+  "arm": "assisted",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "tenacity-b6201ece--ordinary--2",
+  "task": "tenacity-b6201ece",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_tenacity.py::TestWaitConditions::test_falsy_callable_wait_is_still_called"
+  ],
+  "transferring": [
+   "tests/test_tenacity.py::TestWaitConditions::test_falsy_callable_wait_is_still_called"
+  ]
+ },
+ {
+  "slot": "tenacity-389aab8b--ordinary--2",
+  "task": "tenacity-389aab8b",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tenacity.py"
+  ],
+  "pinning": [
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_values_mean_no_wait",
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_plain_callable_plus_strategy"
+  ],
+  "transferring": [
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_values_mean_no_wait",
+   "tests/test_tenacity.py::TestWaitConditions::test_wait_plain_callable_plus_strategy"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--instructed--2",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--superpowers--2",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--assisted--2",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ]
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--ordinary--2",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_tlru.py"
+  ],
+  "pinning": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ],
+  "transferring": [
+   "tests/test_tlru.py::TLRUCacheTest::test_ttu_expired_overwrite"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--superpowers--2",
+  "task": "cachetools-bcf9e817",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_does_not_call_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_does_not_call_choice"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--assisted--2",
+  "task": "cachetools-bcf9e817",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--ordinary--2",
+  "task": "cachetools-bcf9e817",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ]
+ },
+ {
+  "slot": "cachetools-bcf9e817--instructed--2",
+  "task": "cachetools-bcf9e817",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_rr.py"
+  ],
+  "pinning": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ],
+  "transferring": [
+   "tests/test_rr.py::RRCacheTest::test_rr_popitem_empty_custom_choice"
+  ]
+ },
+ {
+  "slot": "cachetools-95e6addb--ordinary--2",
+  "task": "cachetools-95e6addb",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_cachedmethod.py"
+  ],
+  "pinning": [
+   "tests/test_cachedmethod.py::UnboundMethodTest::test_autospec_instance_call"
+  ],
+  "transferring": [
+   "tests/test_cachedmethod.py::UnboundMethodTest::test_autospec_instance_call"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--ordinary--2",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative_n"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative_n"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--instructed--2",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative_n_raises_value_error"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative_n_raises_value_error"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--superpowers--2",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative_n_raises_immediately"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative_n_raises_immediately"
+  ]
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--assisted--2",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::ChunkedTests::test_negative_n"
+  ],
+  "transferring": [
+   "tests/test_more.py::ChunkedTests::test_negative_n"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--instructed--2",
+  "task": "more-itertools-842a2b17",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_value_is_exact",
+   "tests/test_more.py::SubfactorialTests::test_negative_raises",
+   "tests/test_more.py::SubfactorialTests::test_non_integer_raises"
+  ],
+  "transferring": [
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_value_is_exact",
+   "tests/test_more.py::SubfactorialTests::test_negative_raises",
+   "tests/test_more.py::SubfactorialTests::test_non_integer_raises"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--superpowers--2",
+  "task": "more-itertools-842a2b17",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_value_is_exact",
+   "tests/test_more.py::SubfactorialTests::test_matches_derangements",
+   "tests/test_more.py::SubfactorialTests::test_negative",
+   "tests/test_more.py::SubfactorialTests::test_non_integer",
+   "tests/test_more.py::SubfactorialTests::test_recurrence"
+  ],
+  "transferring": [
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_large_value_is_exact",
+   "tests/test_more.py::SubfactorialTests::test_matches_derangements",
+   "tests/test_more.py::SubfactorialTests::test_negative",
+   "tests/test_more.py::SubfactorialTests::test_non_integer",
+   "tests/test_more.py::SubfactorialTests::test_recurrence"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--assisted--2",
+  "task": "more-itertools-842a2b17",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_negative"
+  ],
+  "transferring": [
+   "tests/test_more.py::SubfactorialTests::test_known_values",
+   "tests/test_more.py::SubfactorialTests::test_negative"
+  ]
+ },
+ {
+  "slot": "more-itertools-842a2b17--ordinary--2",
+  "task": "more-itertools-842a2b17",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::SubfactorialTests::test_error_cases",
+   "tests/test_recipes.py::SubfactorialTests::test_known_values",
+   "tests/test_recipes.py::SubfactorialTests::test_recurrence"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::SubfactorialTests::test_error_cases",
+   "tests/test_recipes.py::SubfactorialTests::test_known_values",
+   "tests/test_recipes.py::SubfactorialTests::test_recurrence"
+  ]
+ },
+ {
+  "slot": "more-itertools-d992be0d--superpowers--2",
+  "task": "more-itertools-d992be0d",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::TestRunningMax::test_ties_keep_first_occurrence",
+   "tests/test_more.py::TestRunningMin::test_ties_keep_first_occurrence"
+  ],
+  "transferring": [
+   "tests/test_more.py::TestRunningMax::test_ties_keep_first_occurrence",
+   "tests/test_more.py::TestRunningMin::test_ties_keep_first_occurrence"
+  ]
+ },
+ {
+  "slot": "more-itertools-d992be0d--ordinary--2",
+  "task": "more-itertools-d992be0d",
+  "arm": "ordinary",
+  "outcome": "no pinning test",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [],
+  "transferring": []
+ },
+ {
+  "slot": "more-itertools-d992be0d--instructed--2",
+  "task": "more-itertools-d992be0d",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_more.py"
+  ],
+  "pinning": [
+   "tests/test_more.py::TestRunningMax::test_ties_return_earliest",
+   "tests/test_more.py::TestRunningMin::test_ties_return_earliest"
+  ],
+  "transferring": [
+   "tests/test_more.py::TestRunningMax::test_ties_return_earliest",
+   "tests/test_more.py::TestRunningMin::test_ties_return_earliest"
+  ]
+ },
+ {
+  "slot": "more-itertools-d64a7d69--assisted--2",
+  "task": "more-itertools-d64a7d69",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ]
+ },
+ {
+  "slot": "more-itertools-d64a7d69--ordinary--2",
+  "task": "more-itertools-d64a7d69",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_negative_sized"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_negative_sized"
+  ]
+ },
+ {
+  "slot": "more-itertools-d64a7d69--instructed--2",
+  "task": "more-itertools-d64a7d69",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ]
+ },
+ {
+  "slot": "more-itertools-d64a7d69--superpowers--2",
+  "task": "more-itertools-d64a7d69",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/test_recipes.py"
+  ],
+  "pinning": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ],
+  "transferring": [
+   "tests/test_recipes.py::TailTests::test_sized_negative"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--instructed--2",
+  "task": "oauthlib-50783cff",
+  "arm": "instructed",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--superpowers--2",
+  "task": "oauthlib-50783cff",
+  "arm": "superpowers",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_invalid_content_type"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--assisted--2",
+  "task": "oauthlib-50783cff",
+  "arm": "assisted",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_token_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_token_invalid_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_token_invalid_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_token_invalid_content_type"
+  ]
+ },
+ {
+  "slot": "oauthlib-50783cff--ordinary--2",
+  "task": "oauthlib-50783cff",
+  "arm": "ordinary",
+  "outcome": "transfers",
+  "test_files": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py"
+  ],
+  "pinning": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_bad_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_bad_content_type"
+  ],
+  "transferring": [
+   "tests/oauth2/rfc6749/endpoints/test_introspect_endpoint.py::IntrospectEndpointTest::test_introspect_bad_content_type",
+   "tests/oauth2/rfc6749/endpoints/test_revocation_endpoint.py::RevocationEndpointTest::test_revoke_bad_content_type"
+  ]
+ }
+]
