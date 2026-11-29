@@ -5,7 +5,50 @@ The four-arm study repeated on a second model, everything else unchanged:
 Harness: `../sweep-2026-11-26-four/harness/` (driver and delivery probe, the probe now
 taking the model).
 
-**Status: running.**
+**Status: done, 480 of 480 launched, 453 graded.** Transfer, mutation and the T4 re-grade
+are running.
+
+## Result (pre-registered analysis, `analysis.json`)
+
+| | ordinary | instructed | superpowers | assisted |
+|---|---|---|---|---|
+| graded of 120 | 112 | 116 | 112 | 113 |
+| closed-book breach (excluded) | 8 | 3 | 8 | 5 |
+| timeout (excluded) | 0 | 1 | 0 | 2 |
+| resolved | 82 | 87 | 80 | 83 |
+| **VACUOUS among resolved** | 18 (22%) | **0 (0%)** | 13 (16%) | 7 (8%) |
+| resolved patches changing a test file | 63 | 87 | 67 | 75 |
+| mean model seconds | 73.1 | 77.0 | 62.2 | 132.2 |
+
+| pair (first - second) | tasks differing | tied / dropped | p | Holm p |
+|---|---|---|---|---|
+| ordinary - instructed | 9 | 21 / 10 | 0.0079 | **0.040** |
+| ordinary - superpowers | 7 | 21 / 12 | 0.197 | 0.20 |
+| instructed - assisted | 4 | 27 / 9 | 0.100 | 0.20 |
+| superpowers - assisted | 7 | 22 / 11 | 0.049 | 0.15 |
+| ordinary - assisted | 6 | 23 / 11 | 0.034 | 0.13 |
+
+Resolve did not differ in any pair (sign tests, p 0.51 to 1.0). $6.42 for all 480 runs.
+
+By the reading fixed in advance: the instruction is significant against nothing, as on
+Sonnet, and nothing else is. **The baseline is the difference between the models.** With
+nothing added, Haiku left 22% of its resolved patches VACUOUS against Sonnet's 79%,
+because it wrote a test unasked in 63 of 82 resolved runs (Sonnet: 18 of 91). The
+instruction still took VACUOUS to 0, on 87 of 87; with so little left to remove, the
+skill system and ElevenPowers could not be told apart from nothing.
+
+## Added afterwards (`effects.json`, by the validity plan's designs)
+
+- **Intervals** (task-clustered bootstrap): ordinary - instructed +0.22 [+0.09, +0.36];
+  ordinary - superpowers +0.06 [-0.02, +0.13]; instructed - assisted -0.08 [-0.18, -0.01];
+  superpowers - assisted +0.08 [+0.00, +0.17]; ordinary - assisted +0.14 [+0.02, +0.27].
+- **Breaches counted as graded:** the 24 breach runs (an agent ran `pip install`) were
+  graded like the rest; counted in, ordinary - instructed has Holm p 0.026 and no other
+  pair is below 0.08. Excluding them does not make the result.
+- **Fix size:** ordinary 0.24 and 0.19 VACUOUS on smaller and larger fixes, instructed 0
+  on both; ordinary - instructed +0.24 [+0.07, +0.44] and +0.19 [0.00, +0.40].
+- **Matching upstream:** ordinary 15, instructed 7, superpowers 17, assisted 14 resolved
+  patches reproduce the upstream change; 1, 0, 0 and 2 of them VACUOUS.
 
 ## Before sealing
 
