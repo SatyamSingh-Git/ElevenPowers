@@ -183,6 +183,23 @@ the revert does.**
 
 ## 6. Threats to validity
 
+Each threat and what was done about it is listed in [validity-plan.md](validity-plan.md),
+fixed before the checks below were computed. These checks were added after the
+pre-registration and are reported as such.
+
+- **Effect sizes.** Task-clustered bootstrap (10,000 resamples), vacuous share among
+  resolved runs: nothing minus instruction **+0.79 [0.65, 0.91]**; instruction minus
+  runtime check **−0.49 [−0.65, −0.33]**; nothing minus skill system −0.02 [−0.10, 0.07];
+  nothing minus runtime check +0.30 [0.15, 0.47].
+- **Fix size.** Split at the median upstream change (10.5 lines), the effect holds in
+  both halves: nothing minus instruction +0.85 [0.69, 0.98] on smaller fixes, +0.70
+  [0.44, 0.92] on larger; instruction minus runtime check −0.50 and −0.47, both intervals
+  excluding zero.
+- **Contamination.** The upstream fixes are dated 2026-06-09 to 2026-10-19. 69 of 360
+  resolved patches reproduce the upstream source change exactly (ignoring whitespace),
+  all on the smaller fixes, where the change has one obvious form. Among them the
+  instruction's are 0 of 7 vacuous and nothing's 16 of 20, so memorisation, which every
+  setup would share, does not produce the difference.
 - One model (Sonnet 5.5), one host (Claude Code), Python, 12 repositories, small fixes
   (the upstream fixes change a median 10.5 source lines, 1 to 143). One wording of the
   instruction.
