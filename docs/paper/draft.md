@@ -207,6 +207,11 @@ pre-registration and are reported as such.
 - One model (Sonnet 5.5), one host (Claude Code), Python, 12 repositories, small fixes
   (the upstream fixes change a median 10.5 source lines, 1 to 143). One wording of the
   instruction.
+- **Repeatability.** Every resolved run was graded a second time on a fresh base tree:
+  the verdict agreed in 97% of four-arm runs (Cohen's kappa 0.95) and 94% of October's
+  (0.89), and in all but one outside uvicorn, whose timing-sensitive suites put its 4
+  tasks near chance. Without them every primary keeps its reading (largest Holm p among
+  the significant pairs 0.004).
 - VACUOUS and transfer say the tests notice the change and agree with upstream; they do
   not grade test quality beyond that. Equivalent mutants make mutation scores lower bounds.
 - The four setups were run by the project that builds one of them. The protocol, the

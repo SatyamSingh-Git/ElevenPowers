@@ -7,13 +7,14 @@
 | # | threat | what is done | cost | status |
 |---|---|---|---|---|
 | T1 | one model | the whole design on Haiku 5.5 ([addendum](../superpowers/specs/2026-11-29-heldout-four-arms-haiku-design.md)) | ~$3 | running |
-| T2 | one wording of the instruction | two more wordings plus the original, fresh, same tasks ([design](../superpowers/specs/2026-11-29-heldout-wording-design.md)) | ~$30 | after T1 |
+| T2 | one wording of the instruction | two more wordings plus the original, fresh, same tasks ([design](../superpowers/specs/2026-11-29-heldout-wording-design.md)) | ~$30 | sealed, starts after T1 |
 | T3 | p-values without effect sizes | task-clustered bootstrap 95% intervals for every pair's vacuity difference (*added*) | $0 | done (Sonnet), below |
 | T4 | the revert probe skips a fix placed in a new file (one task) | re-grade every resolved run with new files included; report both (*added*, [design](../superpowers/specs/2026-11-29-vacuity-new-files-design.md)) | $0 | done (Sonnet, October), below; Haiku after T1 |
 | T5 | the model may have seen the fixes | each task's commit date; the share of agent patches identical to the upstream change, per arm (*added*) | $0 | done (Sonnet), below |
 | T6 | small fixes only | the vacuity differences split at the median upstream fix size (*added*) | $0 | done (Sonnet), below |
 | T7 | the authors built one of the setups | sealed protocols and analysis pushed before runs (done); one fresh-context review of the analysis code against the records, told nothing of the conclusions | review only | done (Sonnet records), below |
-| T8 | one host, Python only | not addressable on this machine (no Codex install); stated as a limit | — | stated |
+| T8 | one host, Python only | a second model family and host: Gemini 4 Hydrogen in Antigravity CLI, instruction against nothing ([design](../superpowers/specs/2026-11-29-heldout-gemini-design.md)); still Python only | quota only | running |
+| T9 | the VACUOUS verdict may not be repeatable | the T4 re-grade is a second grading of every resolved run: agreement and Cohen's kappa, and the primaries without the least reliable tasks (*added*) | $0 | done (Sonnet, October), below |
 
 ## T2 design (fixed now)
 
@@ -130,3 +131,24 @@ folders. Everything matched except:
   at most 0.0006); kept.
 
 The same review is due on the Haiku records once they are analysed.
+
+**T9.** With `new_files` set the probe acts exactly as sealed unless a patch creates a
+source file (10 runs, none of which moved), so the T4 re-grade is a test-retest of the
+verdict on every resolved run, on a fresh base tree. Sealed against re-graded:
+
+| sweep | runs | agreement | Cohen's kappa | outside uvicorn | uvicorn |
+|---|---|---|---|---|---|
+| four-arm | 360 | 97.2% | 0.95 | 312 of 312 (kappa 1.00) | 38 of 48 (kappa 0.60) |
+| October | 177 | 94.4% | 0.89 | 152 of 153 (kappa 0.99) | 15 of 24 (kappa -0.05) |
+
+The verdict is repeatable everywhere but uvicorn, whose suites are timing-sensitive under
+load; there it is close to chance. Without the four uvicorn tasks (*added* sensitivity),
+the four-arm primaries keep their reading, Holm p: ordinary - instructed 0.00003,
+ordinary - superpowers 1.0, instructed - assisted 0.003, superpowers - assisted 0.004,
+ordinary - assisted 0.004; October 0.00017. The noise is the same in every arm, so it
+blurs differences rather than making them.
+
+Also found by T4: the four-arm `runs/` copies and both replication packages had every
+line ending rewritten (a text-mode scrubber). They were rebuilt with `eval/keep_runs.py`,
+and all 719 patches now match their batch originals byte for byte. No published figure
+depended on the broken copies.
