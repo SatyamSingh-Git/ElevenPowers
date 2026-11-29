@@ -6,8 +6,8 @@
 
 | # | threat | what is done | cost | status |
 |---|---|---|---|---|
-| T1 | one model | the whole design on Haiku 5.5 ([addendum](../superpowers/specs/2026-11-29-heldout-four-arms-haiku-design.md)) | ~$3 | running |
-| T2 | one wording of the instruction | two more wordings plus the original, fresh, same tasks ([design](../superpowers/specs/2026-11-29-heldout-wording-design.md)) | ~$30 | sealed, starts after T1 |
+| T1 | one model | the whole design on Haiku 5.5 ([addendum](../superpowers/specs/2026-11-29-heldout-four-arms-haiku-design.md)) | $7.47 | done: the instruction again 0%, from a 22% baseline ([result](../../results/heldout/sweep-2026-11-29-haiku/README.md)) |
+| T2 | one wording of the instruction | two more wordings plus the original, fresh, same tasks ([design](../superpowers/specs/2026-11-29-heldout-wording-design.md)) | $32.99 | done: any of the three wordings takes VACUOUS to 0 or 1 of ~80 ([result](../../results/heldout/sweep-2026-11-29-wording/README.md)) |
 | T3 | p-values without effect sizes | task-clustered bootstrap 95% intervals for every pair's vacuity difference (*added*) | $0 | done (Sonnet), below |
 | T4 | the revert probe skips a fix placed in a new file (one task) | re-grade every resolved run with new files included; report both (*added*, [design](../superpowers/specs/2026-11-29-vacuity-new-files-design.md)) | $0 | done (Sonnet, October), below; Haiku after T1 |
 | T5 | the model may have seen the fixes | each task's commit date; the share of agent patches identical to the upstream change, per arm (*added*) | $0 | done (Sonnet), below |

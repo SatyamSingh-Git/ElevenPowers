@@ -228,8 +228,12 @@ pre-registration and are reported as such.
   setup would share, does not produce the difference.
 - Two models of one family (Sonnet 5.5, Haiku 5.5; a third family, Gemini 4 Hydrogen on
   Antigravity CLI, is running), one host for the four-arm design, Python, 12 repositories, small fixes
-  (the upstream fixes change a median 10.5 source lines, 1 to 143). One wording of the
-  instruction.
+  (the upstream fixes change a median 10.5 source lines, 1 to 143).
+- **Wording.** In a separate sealed batch (Sonnet 5.5, 355 of 360 graded), "Write tests
+  for your changes." and "Use test-driven development: write a failing test before you
+  change the code." each did what the original sentence did: 0 of 85 and 1 of 82 resolved
+  patches VACUOUS against 0 of 77 (Holm p = 1.0 for both pairs), resolve unchanged. Any
+  sentence asking for a test closed the gap; the precise wording did not matter.
 - **Repeatability.** Every resolved run was graded a second time on a fresh base tree:
   the verdict agreed in 97% of four-arm runs (Cohen's kappa 0.95) and 94% of October's
   (0.89), and in all but one outside uvicorn, whose timing-sensitive suites put its 4
