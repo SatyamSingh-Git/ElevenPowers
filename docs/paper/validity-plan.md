@@ -9,7 +9,7 @@
 | T1 | one model | the whole design on Haiku 5.5 ([addendum](../superpowers/specs/2026-11-29-heldout-four-arms-haiku-design.md)) | ~$3 | running |
 | T2 | one wording of the instruction | two more wordings plus the original, fresh, same tasks ([design](../superpowers/specs/2026-11-29-heldout-wording-design.md)) | ~$30 | after T1 |
 | T3 | p-values without effect sizes | task-clustered bootstrap 95% intervals for every pair's vacuity difference (*added*) | $0 | done (Sonnet), below |
-| T4 | the revert probe skips a fix placed in a new file (one task) | re-grade every resolved run with new files included; report both (*added*, [design](../superpowers/specs/2026-11-29-vacuity-new-files-design.md)) | $0 | after T1 (the probe is in the sealed harness) |
+| T4 | the revert probe skips a fix placed in a new file (one task) | re-grade every resolved run with new files included; report both (*added*, [design](../superpowers/specs/2026-11-29-vacuity-new-files-design.md)) | $0 | done (Sonnet, October), below; Haiku after T1 |
 | T5 | the model may have seen the fixes | each task's commit date; the share of agent patches identical to the upstream change, per arm (*added*) | $0 | done (Sonnet), below |
 | T6 | small fixes only | the vacuity differences split at the median upstream fix size (*added*) | $0 | done (Sonnet), below |
 | T7 | the authors built one of the setups | sealed protocols and analysis pushed before runs (done); one fresh-context review of the analysis code against the records, told nothing of the conclusions | review only | done (Sonnet records), below |
@@ -65,6 +65,40 @@ Four-arm Sonnet sweep, `results/heldout/sweep-2026-11-26-four/effects.json`, com
 
 The intervals agree with the Holm-adjusted tests: the four significant pairs exclude zero,
 ordinary against superpowers straddles it.
+
+**T4.** `eval/heldout_regrade.py` reran the probe with `new_files=True` on every graded,
+resolved run, on a fresh base tree (`regrade-new-files.json`, with `-analysis.json` and
+`-control.json`, in each sweep's folder). Patches creating a non-test source file: 7 of
+360 four-arm (ordinary 3, instructed 2, superpowers 1, assisted 1) and 3 of 177 October,
+every one `wrapt-15068aae`'s new `exceptions.py`. **None changed verdict:** each patch
+also edits existing files, and once those are reverted nothing imports the new module.
+
+Ten runs in each sweep did change, none of them creating a file, so `new_files` left
+their changed set as it was: 19 are `uvicorn` (10 of 48 four-arm uvicorn runs, 9 of 24
+October) and one `wrapt-c27d859a`; of the other runs, 0 of 312 and 1 of 153 moved. Rerun
+with the sealed probe itself (`new_files` off), 11 of those 20 again differed from their
+sealed verdict. They come from the uvicorn suites' timing on a machine running other
+sweeps at the time, not from new files. They are left in the re-graded verdicts:
+
+| pair (first - second) | sealed p | sealed Holm p | re-graded p | re-graded Holm p |
+|---|---|---|---|---|
+| ordinary - instructed | < 0.00001 | 0.00001 | < 0.00001 | 0.00001 |
+| ordinary - superpowers | 1.0 | 1.0 | 0.61 | 0.61 |
+| instructed - assisted | 0.00012 | 0.0005 | 0.00014 | 0.0006 |
+| superpowers - assisted | 0.0020 | 0.0047 | 0.0065 | 0.013 |
+| ordinary - assisted | 0.0016 | 0.0047 | 0.0015 | 0.0044 |
+| October ordinary - assisted | 0.00016 | | 0.00015 | |
+
+Every conclusion stands. VACUOUS among resolved moves by noise only: four-arm 72/0/72/44
+sealed against 71/0/68/43 re-graded, October 74/33 against 70/29. The sealed uvicorn
+verdicts carry the same noise, which this check measured only where a verdict moved.
+
+Two things found on the way. The four-arm `runs/` copies in the repository's folder have
+every line ending rewritten to CRLF (all 360; 119 had real carriage returns that can no
+longer be told apart); read as bytes, two tried did not apply. The re-grade read the
+batch folder's own `patch.diff`, byte for byte what the sweep graded. And a uvicorn test sends `CTRL_C_EVENT` with `os.kill`, which on
+Windows reaches every process on the console: run from a PowerShell console it killed
+the re-grade, so it was run from Git Bash, as the sweeps are.
 
 **T5.** Upstream fixes are dated 2026-06-09 to 2026-10-19. "Non-test source change" was
 implemented as every non-test file, so a match must also reproduce upstream's changelog

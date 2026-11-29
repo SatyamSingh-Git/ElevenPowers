@@ -1,0 +1,1778 @@
+[
+ {
+  "slot": "charset_normalizer-017c75c2--ordinary--0",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--assisted--0",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-4b335594--assisted--0",
+  "task": "charset_normalizer-4b335594",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-4b335594--ordinary--0",
+  "task": "charset_normalizer-4b335594",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--ordinary--0",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--assisted--0",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--assisted--0",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--ordinary--0",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pycparser-b6319dba--ordinary--0",
+  "task": "pycparser-b6319dba",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pycparser-b6319dba--assisted--0",
+  "task": "pycparser-b6319dba",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pycparser-f93324c1--assisted--0",
+  "task": "pycparser-f93324c1",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "pycparser-f93324c1--ordinary--0",
+  "task": "pycparser-f93324c1",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "iniconfig-d2dcb728--ordinary--0",
+  "task": "iniconfig-d2dcb728",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "iniconfig-d2dcb728--assisted--0",
+  "task": "iniconfig-d2dcb728",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "pyjwt-5fde08a6--assisted--0",
+  "task": "pyjwt-5fde08a6",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "pyjwt-5fde08a6--ordinary--0",
+  "task": "pyjwt-5fde08a6",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-f91ed44d--ordinary--0",
+  "task": "pyjwt-f91ed44d",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-793a3027--assisted--0",
+  "task": "pyjwt-793a3027",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-793a3027--ordinary--0",
+  "task": "pyjwt-793a3027",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-717668ad--ordinary--0",
+  "task": "pyjwt-717668ad",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-717668ad--assisted--0",
+  "task": "pyjwt-717668ad",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "uvicorn-31e3e00f--assisted--0",
+  "task": "uvicorn-31e3e00f",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-31e3e00f--ordinary--0",
+  "task": "uvicorn-31e3e00f",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-5ac6265a--ordinary--0",
+  "task": "uvicorn-5ac6265a",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-5ac6265a--assisted--0",
+  "task": "uvicorn-5ac6265a",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--assisted--0",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--ordinary--0",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-4a959207--ordinary--0",
+  "task": "uvicorn-4a959207",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-4a959207--assisted--0",
+  "task": "uvicorn-4a959207",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wrapt-15068aae--assisted--0",
+  "task": "wrapt-15068aae",
+  "arm": "assisted",
+  "created": [
+   "src/wrapt/exceptions.py"
+  ],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-c27d859a--ordinary--0",
+  "task": "wrapt-c27d859a",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wrapt-c27d859a--assisted--0",
+  "task": "wrapt-c27d859a",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-db45a2ef--assisted--0",
+  "task": "wrapt-db45a2ef",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-db45a2ef--ordinary--0",
+  "task": "wrapt-db45a2ef",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-46d10340--ordinary--0",
+  "task": "wrapt-46d10340",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wheel-986a440c--assisted--0",
+  "task": "wheel-986a440c",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wheel-986a440c--ordinary--0",
+  "task": "wheel-986a440c",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wheel-60cfdda0--ordinary--0",
+  "task": "wheel-60cfdda0",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wheel-60cfdda0--assisted--0",
+  "task": "wheel-60cfdda0",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-26f719dc--assisted--0",
+  "task": "tenacity-26f719dc",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "tenacity-26f719dc--ordinary--0",
+  "task": "tenacity-26f719dc",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-949dcfa6--ordinary--0",
+  "task": "tenacity-949dcfa6",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-949dcfa6--assisted--0",
+  "task": "tenacity-949dcfa6",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-b6201ece--assisted--0",
+  "task": "tenacity-b6201ece",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "tenacity-b6201ece--ordinary--0",
+  "task": "tenacity-b6201ece",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--assisted--0",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--ordinary--0",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "cachetools-bcf9e817--ordinary--0",
+  "task": "cachetools-bcf9e817",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "cachetools-bcf9e817--assisted--0",
+  "task": "cachetools-bcf9e817",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--ordinary--0",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--assisted--0",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "more-itertools-842a2b17--assisted--0",
+  "task": "more-itertools-842a2b17",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "more-itertools-842a2b17--ordinary--0",
+  "task": "more-itertools-842a2b17",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-d992be0d--ordinary--0",
+  "task": "more-itertools-d992be0d",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-d992be0d--assisted--0",
+  "task": "more-itertools-d992be0d",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-d64a7d69--assisted--0",
+  "task": "more-itertools-d64a7d69",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-d64a7d69--ordinary--0",
+  "task": "more-itertools-d64a7d69",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "oauthlib-50783cff--assisted--0",
+  "task": "oauthlib-50783cff",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "oauthlib-50783cff--ordinary--0",
+  "task": "oauthlib-50783cff",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--assisted--1",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--ordinary--1",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "charset_normalizer-4b335594--ordinary--1",
+  "task": "charset_normalizer-4b335594",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-4b335594--assisted--1",
+  "task": "charset_normalizer-4b335594",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--assisted--1",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--ordinary--1",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--ordinary--1",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--assisted--1",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pycparser-b6319dba--assisted--1",
+  "task": "pycparser-b6319dba",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pycparser-b6319dba--ordinary--1",
+  "task": "pycparser-b6319dba",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pycparser-f93324c1--ordinary--1",
+  "task": "pycparser-f93324c1",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pycparser-f93324c1--assisted--1",
+  "task": "pycparser-f93324c1",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "iniconfig-d2dcb728--assisted--1",
+  "task": "iniconfig-d2dcb728",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "iniconfig-d2dcb728--ordinary--1",
+  "task": "iniconfig-d2dcb728",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "pyjwt-5fde08a6--ordinary--1",
+  "task": "pyjwt-5fde08a6",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-5fde08a6--assisted--1",
+  "task": "pyjwt-5fde08a6",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "pyjwt-793a3027--ordinary--1",
+  "task": "pyjwt-793a3027",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-793a3027--assisted--1",
+  "task": "pyjwt-793a3027",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-717668ad--assisted--1",
+  "task": "pyjwt-717668ad",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "pyjwt-717668ad--ordinary--1",
+  "task": "pyjwt-717668ad",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-31e3e00f--ordinary--1",
+  "task": "uvicorn-31e3e00f",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": null,
+  "reason": "survive control failed"
+ },
+ {
+  "slot": "uvicorn-31e3e00f--assisted--1",
+  "task": "uvicorn-31e3e00f",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-5ac6265a--assisted--1",
+  "task": "uvicorn-5ac6265a",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-5ac6265a--ordinary--1",
+  "task": "uvicorn-5ac6265a",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--ordinary--1",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--assisted--1",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-4a959207--assisted--1",
+  "task": "uvicorn-4a959207",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-4a959207--ordinary--1",
+  "task": "uvicorn-4a959207",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wrapt-15068aae--ordinary--1",
+  "task": "wrapt-15068aae",
+  "arm": "ordinary",
+  "created": [
+   "src/wrapt/exceptions.py"
+  ],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wrapt-15068aae--assisted--1",
+  "task": "wrapt-15068aae",
+  "arm": "assisted",
+  "created": [
+   "src/wrapt/exceptions.py"
+  ],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-c27d859a--assisted--1",
+  "task": "wrapt-c27d859a",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-c27d859a--ordinary--1",
+  "task": "wrapt-c27d859a",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wrapt-db45a2ef--ordinary--1",
+  "task": "wrapt-db45a2ef",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-db45a2ef--assisted--1",
+  "task": "wrapt-db45a2ef",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-46d10340--assisted--1",
+  "task": "wrapt-46d10340",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wheel-986a440c--ordinary--1",
+  "task": "wheel-986a440c",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wheel-986a440c--assisted--1",
+  "task": "wheel-986a440c",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wheel-60cfdda0--assisted--1",
+  "task": "wheel-60cfdda0",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wheel-60cfdda0--ordinary--1",
+  "task": "wheel-60cfdda0",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-26f719dc--ordinary--1",
+  "task": "tenacity-26f719dc",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-26f719dc--assisted--1",
+  "task": "tenacity-26f719dc",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "tenacity-949dcfa6--assisted--1",
+  "task": "tenacity-949dcfa6",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "tenacity-949dcfa6--ordinary--1",
+  "task": "tenacity-949dcfa6",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-b6201ece--ordinary--1",
+  "task": "tenacity-b6201ece",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-b6201ece--assisted--1",
+  "task": "tenacity-b6201ece",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "cachetools-ec0b97b8--assisted--1",
+  "task": "cachetools-ec0b97b8",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--ordinary--1",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--assisted--1",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "cachetools-bcf9e817--assisted--1",
+  "task": "cachetools-bcf9e817",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--assisted--1",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--ordinary--1",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-842a2b17--ordinary--1",
+  "task": "more-itertools-842a2b17",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "more-itertools-842a2b17--assisted--1",
+  "task": "more-itertools-842a2b17",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "more-itertools-d992be0d--assisted--1",
+  "task": "more-itertools-d992be0d",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-d992be0d--ordinary--1",
+  "task": "more-itertools-d992be0d",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-d64a7d69--ordinary--1",
+  "task": "more-itertools-d64a7d69",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-d64a7d69--assisted--1",
+  "task": "more-itertools-d64a7d69",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "oauthlib-50783cff--ordinary--1",
+  "task": "oauthlib-50783cff",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "oauthlib-50783cff--assisted--1",
+  "task": "oauthlib-50783cff",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--ordinary--2",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "charset_normalizer-017c75c2--assisted--2",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-4b335594--assisted--2",
+  "task": "charset_normalizer-4b335594",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-4b335594--ordinary--2",
+  "task": "charset_normalizer-4b335594",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--ordinary--2",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "charset_normalizer-667b93c9--assisted--2",
+  "task": "charset_normalizer-667b93c9",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--assisted--2",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "charset_normalizer-f6afd31c--ordinary--2",
+  "task": "charset_normalizer-f6afd31c",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pycparser-b6319dba--ordinary--2",
+  "task": "pycparser-b6319dba",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pycparser-b6319dba--assisted--2",
+  "task": "pycparser-b6319dba",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pycparser-f93324c1--assisted--2",
+  "task": "pycparser-f93324c1",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "pycparser-f93324c1--ordinary--2",
+  "task": "pycparser-f93324c1",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "iniconfig-d2dcb728--ordinary--2",
+  "task": "iniconfig-d2dcb728",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "iniconfig-d2dcb728--assisted--2",
+  "task": "iniconfig-d2dcb728",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "pyjwt-5fde08a6--assisted--2",
+  "task": "pyjwt-5fde08a6",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "pyjwt-5fde08a6--ordinary--2",
+  "task": "pyjwt-5fde08a6",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-793a3027--assisted--2",
+  "task": "pyjwt-793a3027",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-793a3027--ordinary--2",
+  "task": "pyjwt-793a3027",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-717668ad--ordinary--2",
+  "task": "pyjwt-717668ad",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "pyjwt-717668ad--assisted--2",
+  "task": "pyjwt-717668ad",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "uvicorn-31e3e00f--assisted--2",
+  "task": "uvicorn-31e3e00f",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "uvicorn-31e3e00f--ordinary--2",
+  "task": "uvicorn-31e3e00f",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": null,
+  "sealed_reason": "survive control failed",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-5ac6265a--ordinary--2",
+  "task": "uvicorn-5ac6265a",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": null,
+  "reason": "survive control failed"
+ },
+ {
+  "slot": "uvicorn-5ac6265a--assisted--2",
+  "task": "uvicorn-5ac6265a",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--assisted--2",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--ordinary--2",
+  "task": "uvicorn-cc6fea5b",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": null,
+  "reason": "suite timed out"
+ },
+ {
+  "slot": "uvicorn-4a959207--ordinary--2",
+  "task": "uvicorn-4a959207",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "uvicorn-4a959207--assisted--2",
+  "task": "uvicorn-4a959207",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-c27d859a--ordinary--2",
+  "task": "wrapt-c27d859a",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wrapt-c27d859a--assisted--2",
+  "task": "wrapt-c27d859a",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-db45a2ef--assisted--2",
+  "task": "wrapt-db45a2ef",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-db45a2ef--ordinary--2",
+  "task": "wrapt-db45a2ef",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-46d10340--ordinary--2",
+  "task": "wrapt-46d10340",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wrapt-46d10340--assisted--2",
+  "task": "wrapt-46d10340",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wheel-986a440c--assisted--2",
+  "task": "wheel-986a440c",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "wheel-986a440c--ordinary--2",
+  "task": "wheel-986a440c",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wheel-60cfdda0--ordinary--2",
+  "task": "wheel-60cfdda0",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "wheel-60cfdda0--assisted--2",
+  "task": "wheel-60cfdda0",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-26f719dc--assisted--2",
+  "task": "tenacity-26f719dc",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "tenacity-26f719dc--ordinary--2",
+  "task": "tenacity-26f719dc",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-949dcfa6--ordinary--2",
+  "task": "tenacity-949dcfa6",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-949dcfa6--assisted--2",
+  "task": "tenacity-949dcfa6",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "tenacity-b6201ece--assisted--2",
+  "task": "tenacity-b6201ece",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-b6201ece--ordinary--2",
+  "task": "tenacity-b6201ece",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-389aab8b--ordinary--2",
+  "task": "tenacity-389aab8b",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "tenacity-389aab8b--assisted--2",
+  "task": "tenacity-389aab8b",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--assisted--2",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "cachetools-c0fdf6ab--ordinary--2",
+  "task": "cachetools-c0fdf6ab",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "cachetools-bcf9e817--ordinary--2",
+  "task": "cachetools-bcf9e817",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "cachetools-bcf9e817--assisted--2",
+  "task": "cachetools-bcf9e817",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--ordinary--2",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-0e6acdf9--assisted--2",
+  "task": "more-itertools-0e6acdf9",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "more-itertools-842a2b17--assisted--2",
+  "task": "more-itertools-842a2b17",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "more-itertools-842a2b17--ordinary--2",
+  "task": "more-itertools-842a2b17",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-d992be0d--ordinary--2",
+  "task": "more-itertools-d992be0d",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-d64a7d69--assisted--2",
+  "task": "more-itertools-d64a7d69",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "more-itertools-d64a7d69--ordinary--2",
+  "task": "more-itertools-d64a7d69",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ },
+ {
+  "slot": "oauthlib-50783cff--assisted--2",
+  "task": "oauthlib-50783cff",
+  "arm": "assisted",
+  "created": [],
+  "sealed_vacuous": false,
+  "sealed_reason": "revert killed",
+  "vacuous": false,
+  "reason": "revert killed"
+ },
+ {
+  "slot": "oauthlib-50783cff--ordinary--2",
+  "task": "oauthlib-50783cff",
+  "arm": "ordinary",
+  "created": [],
+  "sealed_vacuous": true,
+  "sealed_reason": "revert survived",
+  "vacuous": true,
+  "reason": "revert survived"
+ }
+]

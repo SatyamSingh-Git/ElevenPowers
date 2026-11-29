@@ -1,0 +1,72 @@
+[
+ {
+  "slot": "uvicorn-31e3e00f--ordinary--1",
+  "sealed_reason": "revert survived",
+  "new_files_reason": "survive control failed",
+  "sealed_probe_again": "survive control failed",
+  "vacuous": null
+ },
+ {
+  "slot": "uvicorn-5ac6265a--ordinary--1",
+  "sealed_reason": "revert survived",
+  "new_files_reason": "revert killed",
+  "sealed_probe_again": "survive control failed",
+  "vacuous": null
+ },
+ {
+  "slot": "uvicorn-31e3e00f--assisted--2",
+  "sealed_reason": "revert survived",
+  "new_files_reason": "revert killed",
+  "sealed_probe_again": "survive control failed",
+  "vacuous": null
+ },
+ {
+  "slot": "uvicorn-31e3e00f--ordinary--2",
+  "sealed_reason": "survive control failed",
+  "new_files_reason": "revert survived",
+  "sealed_probe_again": "revert survived",
+  "vacuous": true
+ },
+ {
+  "slot": "uvicorn-5ac6265a--ordinary--2",
+  "sealed_reason": "revert survived",
+  "new_files_reason": "survive control failed",
+  "sealed_probe_again": "revert survived",
+  "vacuous": true
+ },
+ {
+  "slot": "uvicorn-5ac6265a--assisted--2",
+  "sealed_reason": "revert survived",
+  "new_files_reason": "revert killed",
+  "sealed_probe_again": "revert killed",
+  "vacuous": false
+ },
+ {
+  "slot": "uvicorn-cc6fea5b--ordinary--2",
+  "sealed_reason": "revert survived",
+  "new_files_reason": "suite timed out",
+  "sealed_probe_again": "revert survived",
+  "vacuous": true
+ },
+ {
+  "slot": "uvicorn-4a959207--ordinary--2",
+  "sealed_reason": "revert survived",
+  "new_files_reason": "revert killed",
+  "sealed_probe_again": "revert survived",
+  "vacuous": true
+ },
+ {
+  "slot": "uvicorn-4a959207--assisted--2",
+  "sealed_reason": "revert survived",
+  "new_files_reason": "revert killed",
+  "sealed_probe_again": "revert survived",
+  "vacuous": true
+ },
+ {
+  "slot": "wrapt-c27d859a--assisted--2",
+  "sealed_reason": "revert survived",
+  "new_files_reason": "revert killed",
+  "sealed_probe_again": "revert survived",
+  "vacuous": true
+ }
+]
