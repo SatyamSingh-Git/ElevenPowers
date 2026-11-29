@@ -6,7 +6,9 @@ every changed non-test source file back: if the tree's own tests still pass,
 they cannot tell the fix from its absence and the patch is VACUOUS. A survive
 control (a no-op edit) must stay green, or the result is not scored. Copied in
 method from `results/b7-mutants/probe.py`; only the interpreter and test
-directory are parameters here.
+directory are parameters here. With `new_files`, a source file the patch creates
+is changed too, and putting its base version back deletes it; off, as the sealed
+sweeps graded (docs/superpowers/specs/2026-11-29-vacuity-new-files-design.md).
 """
 import os
 from pathlib import Path
@@ -43,7 +45,10 @@ def _git(root, *args, **kwargs):
                           errors='replace', timeout=180, **kwargs)
 
 
-def _changed_source(root):
+def _changed_source(root, new_files):
+    if new_files:
+        # A file the patch created is untracked, and `git diff HEAD` does not list it.
+        _git(root, 'add', '-A', '--intent-to-add')
     out, here = {}, None
     for line in _git(root, 'diff', '-U0', 'HEAD').stdout.splitlines():
         if line.startswith('+++ '):
@@ -54,14 +59,14 @@ def _changed_source(root):
     return sorted(out)
 
 
-def vacuity(base, patch, *, python, env, test_dir, work):
+def vacuity(base, patch, *, python, env, test_dir, work, new_files=False):
     root = Path(work)
     shutil.copytree(base, root)
     for args in (['init', '-q'], ['add', '-A'], ['-c', 'user.email=e@e', '-c', 'user.name=e', 'commit', '-qm', 'base']):
         _git(root, *args)
     if apply_patch(root, patch):
         return {'vacuous': None, 'reason': 'patch did not apply'}
-    changed = _changed_source(root)
+    changed = _changed_source(root, new_files)
     if not changed:
         return {'vacuous': None, 'reason': 'patch changed no source'}
     # A same-size revert inside one second keeps the patched .pyc (mtime+size check),
@@ -76,6 +81,8 @@ def vacuity(base, patch, *, python, env, test_dir, work):
         old = _git(root, 'show', f'HEAD:{rel}')
         if old.returncode == 0:
             (root / rel).write_text(old.stdout, encoding='utf-8')
+        elif new_files:
+            (root / rel).unlink()
     try:
         failing, timed, code = _suite(root, python, environment, test_dir, [*deselect, '-x'])
     finally:
