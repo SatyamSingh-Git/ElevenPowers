@@ -46,8 +46,34 @@ Any comparison run this way would differ from the Claude runs in the host's file
 not only in the model: every pytest run by the agent would hang, and every test that
 creates a directory would fail for the agent while passing in grading.
 
+## The mechanism
+
+A diagnostic run directly and through the agent (`whoami /groups`, file and folder
+creation, `icacls .`):
+
+| | direct | agent command |
+|---|---|---|
+| integrity level | Medium | **Low** |
+| create a file in the workspace | ok | denied (Errno 13) |
+| create a folder in the workspace | ok | denied (WinError 5) |
+| create a folder in the user's TEMP | ok | ok |
+
+Antigravity adds an ACE for a capability SID (`S-1-15-3-1024-...`) to the workspace with
+`(S,X)` only: traverse, not write. Commands run at low integrity, so Windows' no-write-up
+rule refuses every write to a normal folder whatever its DACL says; `os.access` reads only
+the DACL, which is why `mkdtemp` keeps retrying. For comparison, Codex's sandbox grants its
+group `(M)` on the same repository.
+
+Unchanged under each of: `"enableTerminalSandbox": false`; `"toolPermission":
+"proceed-in-sandbox"` (the `init` event confirmed the mode); the folder added to
+`trustedWorkspaces` for the session; and a folder inside the one workspace the user had
+trusted. The Claude runs, by contrast, use `--permission-mode acceptEdits` with Bash
+pre-allowed: their commands run with the user's normal access.
+
 ## Status
 
-Not qualified. Open: whether the sandbox can be turned off for a headless session by
-another setting or value. Until it can, the second-host replication is not run, and T8
-stays a stated limit.
+Not qualified. The remaining route is `--dangerously-skip-permissions`, which may let
+commands run outside the sandbox, as the Claude agents' commands do; this session's
+permission classifier refused it, so it needs the user's explicit permission and then
+the same diagnostic. Until a run shows a writable workspace, the second-host replication
+is not run and T8 stays a stated limit.
