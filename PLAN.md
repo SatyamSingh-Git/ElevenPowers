@@ -2004,7 +2004,8 @@ which inputs.
   - **Four arms, 2026-11-26** (pre-registered, 480 sealed runs): VACUOUS
     among resolved, nothing 79%, a one-line instruction 0%, superpowers 81%,
     ElevenPowers 49%. The instruction beat ElevenPowers (Holm p = 0.0005);
-    October's effect replicates (Holm p = 0.0053); resolve unchanged in every
+    October's effect replicates (Holm p = 0.0047,
+    corrected from 0.0053 by the T7 audit: tied ranks); resolve unchanged in every
     pair ([results](results/heldout/sweep-2026-11-26-four/README.md)).
   - **On the multi-stage cases a superpowers user has nothing to reduce** (v3 snapshots,
     2026-11-01, $0, pre-registered). Superpowers alone left 1 VACUOUS

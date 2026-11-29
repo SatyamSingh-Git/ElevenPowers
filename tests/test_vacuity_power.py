@@ -45,3 +45,13 @@ def test_signed_rank_keeps_the_null_at_alpha_and_is_not_weaker_than_sign():
     null = power(**design, odds_ratio=1.0, seed=5, test="signed-rank")["rejection_rate"]
     sign, ranked = (power(**design, odds_ratio=0.31, seed=6, test=t)["rejection_rate"] for t in ("sign", "signed-rank"))
     assert null <= 0.06 and ranked >= sign
+
+
+def test_signed_rank_ties_differences_that_are_equal_but_for_float_error():
+    # 1/3 - 0 and 1 - 2/3 are both a third, but differ in the last bit as floats; a pair of
+    # per-task VACUOUS fractions produces exactly these.
+    from eval import vacuity_power
+    exact = [1 / 3, 1 / 3, 0.5, 1.0, -0.25, 0.75]
+    floated = [1 / 3 - 0, 1 - 2 / 3, 0.5, 1.0, -0.25, 0.75]
+    assert floated[0] != floated[1]
+    assert vacuity_power._signed_rank(floated) == vacuity_power._signed_rank(exact)

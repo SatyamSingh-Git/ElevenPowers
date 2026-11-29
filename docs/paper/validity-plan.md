@@ -12,7 +12,7 @@
 | T4 | the revert probe skips a fix placed in a new file (one task) | re-grade every resolved run with new files included; report both (*added*, [design](../superpowers/specs/2026-11-29-vacuity-new-files-design.md)) | $0 | after T1 (the probe is in the sealed harness) |
 | T5 | the model may have seen the fixes | each task's commit date; the share of agent patches identical to the upstream change, per arm (*added*) | $0 | done (Sonnet), below |
 | T6 | small fixes only | the vacuity differences split at the median upstream fix size (*added*) | $0 | done (Sonnet), below |
-| T7 | the authors built one of the setups | sealed protocols and analysis pushed before runs (done); one fresh-context review of the analysis code against the records, told nothing of the conclusions | review only | at the end |
+| T7 | the authors built one of the setups | sealed protocols and analysis pushed before runs (done); one fresh-context review of the analysis code against the records, told nothing of the conclusions | review only | done (Sonnet records), below |
 | T8 | one host, Python only | not addressable on this machine (no Codex install); stated as a limit | — | stated |
 
 ## T2 design (fixed now)
@@ -66,13 +66,33 @@ Four-arm Sonnet sweep, `results/heldout/sweep-2026-11-26-four/effects.json`, com
 The intervals agree with the Holm-adjusted tests: the four significant pairs exclude zero,
 ordinary against superpowers straddles it.
 
-**T5.** Upstream fixes are dated 2026-06-09 to 2026-10-19. Resolved patches reproducing
-the upstream source change exactly: ordinary 20/91, instructed 7/90, superpowers 21/89,
-assisted 21/90, every one on a task below the median fix size. Vacuous among them:
-16/20, 0/7, 17/21, 10/21, the same order as in all runs. Reproducing upstream does not
-explain the difference between arms.
+**T5.** Upstream fixes are dated 2026-06-09 to 2026-10-19. "Non-test source change" was
+implemented as every non-test file, so a match must also reproduce upstream's changelog
+lines (15 of 40 upstream fixes have some). Resolved patches matching: ordinary 20/91,
+instructed 7/90, superpowers 21/89, assisted 21/90, every one on a task below the median
+fix size; vacuous among them 16/20, 0/7, 17/21, 10/21. Counting `.py` files only (found
+by the T7 audit, recomputed here): 24, 9, 27, 27 match, 9 of them above that median;
+vacuous 20/24, 0/9, 23/27, 16/27. The order is the same under both readings, so
+reproducing upstream does not explain the difference between arms.
 
 **T6.** Twenty tasks in each half. Vacuous share, smaller fixes: ordinary 0.85,
 instructed 0.00, superpowers 0.87, assisted 0.50; larger: 0.70, 0.00, 0.71, 0.47.
 ordinary - instructed +0.85 [+0.69, +0.98] and +0.70 [+0.44, +0.92]; instructed - assisted
 -0.50 [-0.72, -0.28] and -0.47 [-0.70, -0.23]. The effect holds in both halves.
+
+**T7.** A fresh-context reviewer, given the designs, the code and the records but no
+conclusions, recomputed every figure in `analysis.json`, `transfer.json`, `mutation.json`
+and `effects.json` with its own code, and checked `collected.json` against all 480 run
+folders. Everything matched except:
+
+- tied per-task differences were ranked apart when float error left them unequal; fixed
+  (`eval/vacuity_power.py`, test watched failing first). Two Holm p-values move from
+  0.0053 to 0.0047, nothing else in the primary analysis, and the mutation analysis still
+  rounds to its published values;
+- the T5 definition question above, now stated with both readings;
+- the signed-rank test is a normal approximation, conservative here (exact p for
+  instructed - assisted 7.6e-6 against 1.2e-4 published); kept as sealed;
+- the bootstrap's percentile index rounds down rather than interpolating (bounds move by
+  at most 0.0006); kept.
+
+The same review is due on the Haiku records once they are analysed.

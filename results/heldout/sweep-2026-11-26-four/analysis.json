@@ -123,14 +123,14 @@
       },
       "tied": 14,
       "dropped_unresolved": 9,
-      "p": 0.0019373493259470169,
+      "p": 0.001992818413559929,
       "resolve": {
         "assisted_better": 2,
         "superpowers_better": 1,
         "tied": 37,
         "p": 1.0
       },
-      "holm_p": 0.005321208611096627
+      "holm_p": 0.004693605351023228
     },
     "ordinary - assisted": {
       "test": "two-sided Wilcoxon signed-rank over tasks, ordinary - assisted vacuous fraction",
@@ -152,14 +152,14 @@
       },
       "tied": 17,
       "dropped_unresolved": 9,
-      "p": 0.0017737362036988756,
+      "p": 0.0015645351170077426,
       "resolve": {
         "assisted_better": 2,
         "ordinary_better": 2,
         "tied": 36,
         "p": 1.0
       },
-      "holm_p": 0.005321208611096627
+      "holm_p": 0.004693605351023228
     }
   },
   "secondary": {

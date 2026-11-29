@@ -23,7 +23,8 @@ def _sign_test(wins, losses):
 
 def _signed_rank(differences):
     """Two-sided Wilcoxon signed-rank, normal approximation with tie correction."""
-    values = sorted((abs(d), d > 0) for d in differences)
+    # Rounded so that differences of fractions equal but for float error rank as ties.
+    values = sorted((round(abs(d), 12), d > 0) for d in differences)
     n = len(values)
     if n < 2:
         return 1.0

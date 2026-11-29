@@ -6,7 +6,7 @@
   change.", superpowers, ElevenPowers.
 - **Result:** VACUOUS among resolved 79%, **0%**, 81%, 49%. The instruction beat
   ElevenPowers on all 18 tasks that differ (Holm p = 0.0005); October's
-  ElevenPowers effect replicates (Holm p = 0.0053); superpowers did nothing to it
+  ElevenPowers effect replicates (Holm p = 0.0047); superpowers did nothing to it
   on single requests; resolve unchanged in every pair.
 - **Reading:** what ElevenPowers contributes here is the measurement (the revert
   probe found this), not the agent's behaviour. See

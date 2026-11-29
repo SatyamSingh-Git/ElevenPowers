@@ -107,7 +107,9 @@ agent with the file quoted it and one without answered `NONE`.
 480 slots (40 tasks × 4 setups × 3 replicates), sealed with the corpus, harness and
 runtime fingerprints before the first run, never retried. Arm order rotates with task
 and replicate. Primary analysis: five pairs, two-sided Wilcoxon signed-rank over tasks
-of the per-task vacuous fraction among resolved runs, Holm-adjusted together. The
+of the per-task vacuous fraction among resolved runs (zero differences dropped, normal
+approximation with tie and continuity corrections, which is conservative at these task
+counts), Holm-adjusted together. The
 design, the analysis code and the sealed protocol were pushed before the first run.
 
 ## 4. Results
@@ -129,8 +131,8 @@ in each of two setups).
 | nothing vs instruction | 26 | instruction lower on all 26 | 0.00001 |
 | nothing vs skill system | 5 | 3 vs 2 | 1.0 |
 | instruction vs runtime check | 18 | instruction lower on all 18 | 0.0005 |
-| skill system vs runtime check | 17 | runtime check lower on 14 | 0.0053 |
-| nothing vs runtime check | 14 | runtime check lower on 13 | 0.0053 |
+| skill system vs runtime check | 17 | runtime check lower on 14 | 0.0047 |
+| nothing vs runtime check | 14 | runtime check lower on 13 | 0.0047 |
 
 Resolve rates differed in no pair (sign tests, p ≥ 0.625). An earlier, separately
 sealed sweep of the same tasks (October 2026, 240 runs, without the unattended line or
@@ -196,9 +198,11 @@ pre-registration and are reported as such.
   [0.44, 0.92] on larger; instruction minus runtime check −0.50 and −0.47, both intervals
   excluding zero.
 - **Contamination.** The upstream fixes are dated 2026-06-09 to 2026-10-19. 69 of 360
-  resolved patches reproduce the upstream source change exactly (ignoring whitespace),
-  all on the smaller fixes, where the change has one obvious form. Among them the
-  instruction's are 0 of 7 vacuous and nothing's 16 of 20, so memorisation, which every
+  resolved patches reproduce the upstream change to every non-test file exactly
+  (ignoring whitespace; changelog lines included), all on the smaller fixes, where the
+  change has one obvious form. Among them the instruction's are 0 of 7 vacuous and
+  nothing's 16 of 20. Counting Python files only, 87 match, 9 of them on larger fixes,
+  and the instruction's are 0 of 9 against nothing's 20 of 24. Memorisation, which every
   setup would share, does not produce the difference.
 - One model (Sonnet 5.5), one host (Claude Code), Python, 12 repositories, small fixes
   (the upstream fixes change a median 10.5 source lines, 1 to 143). One wording of the

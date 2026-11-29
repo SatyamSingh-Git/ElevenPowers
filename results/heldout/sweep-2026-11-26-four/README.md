@@ -27,8 +27,15 @@ in every one undoing the source change failed a test.
 | ordinary - instructed | 26 | instructed on all 26 | 6 / 8 | < 0.00001 | 0.00001 |
 | ordinary - superpowers | 5 | ordinary 3, superpowers 2 | 26 / 9 | 1.0 | 1.0 |
 | instructed - assisted | 18 | **instructed on all 18** | 13 / 9 | 0.00012 | 0.0005 |
-| superpowers - assisted | 17 | assisted 14, superpowers 3 | 14 / 9 | 0.0019 | 0.0053 |
-| ordinary - assisted | 14 | assisted 13, ordinary 1 | 17 / 9 | 0.0018 | 0.0053 |
+| superpowers - assisted | 17 | assisted 14, superpowers 3 | 14 / 9 | 0.0020 | 0.0047 |
+| ordinary - assisted | 14 | assisted 13, ordinary 1 | 17 / 9 | 0.0016 | 0.0047 |
+
+*Corrected 2026-11-29.* The sealed analysis ranked tied per-task differences apart when
+float error left them unequal (1/3 - 0 against 1 - 2/3). Found by the T7 audit
+([validity plan](../../../docs/paper/validity-plan.md)); fixed in `eval/vacuity_power.py`
+with a test watched failing first. As sealed, these two rows read p 0.0019 and 0.0018,
+Holm 0.0053 for both; no other figure in `analysis.json` moved, and the mutation
+analysis, which shares the code, still rounds to its published values.
 
 **Secondary:** resolve did not differ in any pair (sign tests p 0.625 to 1.0; at most
 3 tasks of 40 differ in any pair).
@@ -45,7 +52,7 @@ in every one undoing the source change failed a test.
   against 79% with nothing, 17 of 89 resolved patches with a test. Its skills loaded
   in every run; the agent mostly did not invoke them for a small fix.
 - **October replicates:** ElevenPowers against nothing, 49% against 79% (October
-  37% against 84%), p = 0.0053 after Holm.
+  37% against 84%), p = 0.0047 after Holm.
 
 By the reading fixed in advance: the instruction is significant and the runtime
 check does not add to it; the opposite. What ElevenPowers measures (VACUOUS, the
