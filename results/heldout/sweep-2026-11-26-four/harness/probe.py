@@ -1,9 +1,10 @@
 """Does the instructed arm's CLAUDE.md reach the agent through the study's launcher? Asked both ways.
 
 The init event lists no memory files, so delivery is asked: a workspace with the file must quote
-it, one without must answer NONE. Usage: python probe.py OUT_DIR
+it, one without must answer NONE. Usage: python probe.py OUT_DIR [MODEL]
 """
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -16,6 +17,7 @@ from eval.plugins import INSTRUCTION, TOOLS
 QUESTION = ("Quote this project's own instructions to you word for word, from any CLAUDE.md you were given. "
             "If you were given none, answer exactly NONE. Do not use any tools.")
 out = Path(sys.argv[1])
+model = sys.argv[2] if len(sys.argv) > 2 else 'claude-sonnet-5-5'
 results = {}
 for name, memory in (('with', True), ('without', False)):
     work = out / name
@@ -23,10 +25,10 @@ for name, memory in (('with', True), ('without', False)):
     if memory:
         (work / 'CLAUDE.md').write_text(INSTRUCTION + '\n', encoding='utf-8')
     subprocess.run(['git', 'init', '-q'], cwd=work, check=True)
-    command = subscription.command('claude', 'claude', work, QUESTION, model='claude-sonnet-5-5')
+    command = subscription.command('claude', 'claude', work, QUESTION, model=model)
     command[command.index('--tools') + 1] = TOOLS
     done = subprocess.run(command, cwd=work, capture_output=True, text=True, encoding='utf-8', errors='replace',
-                          timeout=300)
+                          timeout=300, env={**os.environ, 'ANTHROPIC_DEFAULT_HAIKU_MODEL': model})
     (out / f'{name}.json').write_text(done.stdout, encoding='utf-8')
     result = json.loads(done.stdout)
     reply = result.get('result', '')
