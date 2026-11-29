@@ -1,0 +1,156 @@
+{
+  "runs": {
+    "scheduled": 480,
+    "graded": 453,
+    "incomplete": 27
+  },
+  "tasks": 40,
+  "primary": {
+    "ordinary - instructed": {
+      "test": "two-sided Wilcoxon signed-rank over tasks, ordinary - instructed vacuous fraction",
+      "differences": {
+        "charset_normalizer-017c75c2": 1.0,
+        "charset_normalizer-667b93c9": 1.0,
+        "charset_normalizer-f6afd31c": 0.3333333333333333,
+        "more-itertools-d992be0d": 0.3333333333333333,
+        "pyjwt-793a3027": 0.6666666666666666,
+        "tenacity-949dcfa6": 1.0,
+        "uvicorn-31e3e00f": 1.0,
+        "uvicorn-5ac6265a": 0.5,
+        "wheel-60cfdda0": 1.0
+      },
+      "tied": 21,
+      "dropped_unresolved": 10,
+      "p": 0.007914041622147485,
+      "resolve": {
+        "instructed_better": 4,
+        "ordinary_better": 5,
+        "tied": 30,
+        "p": 1.0
+      },
+      "holm_p": 0.03957020811073742
+    },
+    "ordinary - superpowers": {
+      "test": "two-sided Wilcoxon signed-rank over tasks, ordinary - superpowers vacuous fraction",
+      "differences": {
+        "charset_normalizer-017c75c2": 0.6666666666666667,
+        "charset_normalizer-667b93c9": 0.33333333333333337,
+        "charset_normalizer-f6afd31c": 0.3333333333333333,
+        "more-itertools-d992be0d": 0.3333333333333333,
+        "pyjwt-793a3027": 0.16666666666666663,
+        "tenacity-949dcfa6": 0.33333333333333337,
+        "uvicorn-5ac6265a": -0.5
+      },
+      "tied": 21,
+      "dropped_unresolved": 12,
+      "p": 0.19670560245894692,
+      "resolve": {
+        "superpowers_better": 3,
+        "ordinary_better": 5,
+        "tied": 31,
+        "p": 0.7265625
+      },
+      "holm_p": 0.20069649292458158
+    },
+    "instructed - assisted": {
+      "test": "two-sided Wilcoxon signed-rank over tasks, instructed - assisted vacuous fraction",
+      "differences": {
+        "charset_normalizer-f6afd31c": -0.3333333333333333,
+        "uvicorn-31e3e00f": -0.6666666666666666,
+        "uvicorn-5ac6265a": -0.5,
+        "wheel-60cfdda0": -1.0
+      },
+      "tied": 27,
+      "dropped_unresolved": 9,
+      "p": 0.10034824646229079,
+      "resolve": {
+        "assisted_better": 3,
+        "instructed_better": 3,
+        "tied": 34,
+        "p": 1.0
+      },
+      "holm_p": 0.20069649292458158
+    },
+    "superpowers - assisted": {
+      "test": "two-sided Wilcoxon signed-rank over tasks, superpowers - assisted vacuous fraction",
+      "differences": {
+        "charset_normalizer-017c75c2": 0.3333333333333333,
+        "charset_normalizer-667b93c9": 0.6666666666666666,
+        "charset_normalizer-f6afd31c": -0.3333333333333333,
+        "pyjwt-793a3027": 0.5,
+        "tenacity-949dcfa6": 0.6666666666666666,
+        "uvicorn-31e3e00f": 0.33333333333333337,
+        "uvicorn-5ac6265a": 0.5
+      },
+      "tied": 22,
+      "dropped_unresolved": 11,
+      "p": 0.0494116203902099,
+      "resolve": {
+        "assisted_better": 6,
+        "superpowers_better": 3,
+        "tied": 31,
+        "p": 0.5078125
+      },
+      "holm_p": 0.1482348611706297
+    },
+    "ordinary - assisted": {
+      "test": "two-sided Wilcoxon signed-rank over tasks, ordinary - assisted vacuous fraction",
+      "differences": {
+        "charset_normalizer-017c75c2": 1.0,
+        "charset_normalizer-667b93c9": 1.0,
+        "more-itertools-d992be0d": 0.3333333333333333,
+        "pyjwt-793a3027": 0.6666666666666666,
+        "tenacity-949dcfa6": 1.0,
+        "uvicorn-31e3e00f": 0.33333333333333337
+      },
+      "tied": 23,
+      "dropped_unresolved": 11,
+      "p": 0.03350525679082821,
+      "resolve": {
+        "assisted_better": 4,
+        "ordinary_better": 5,
+        "tied": 30,
+        "p": 1.0
+      },
+      "holm_p": 0.13402102716331285
+    }
+  },
+  "secondary": {
+    "resolved_changing_a_test": {
+      "ordinary": {
+        "resolved": 82,
+        "changing_a_test": 63
+      },
+      "instructed": {
+        "resolved": 87,
+        "changing_a_test": 87
+      },
+      "superpowers": {
+        "resolved": 80,
+        "changing_a_test": 67
+      },
+      "assisted": {
+        "resolved": 83,
+        "changing_a_test": 75
+      }
+    },
+    "mean_seconds": {
+      "ordinary": 73.05515178571429,
+      "instructed": 77.0133620689655,
+      "superpowers": 62.23741964285715,
+      "assisted": 132.2096814159292
+    },
+    "mean_requests": {
+      "ordinary": null,
+      "instructed": null,
+      "superpowers": null,
+      "assisted": null
+    },
+    "total_cost": {
+      "ordinary": 1.5265,
+      "instructed": 1.7046,
+      "superpowers": 1.6107,
+      "assisted": 1.5745
+    }
+  }
+}
