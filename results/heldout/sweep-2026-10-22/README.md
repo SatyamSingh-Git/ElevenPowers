@@ -128,3 +128,7 @@ results/heldout/sweep-2026-10-22 --corpus results/heldout/corpus.json --out <jou
 output), `runs/<slot>/` (each run's result, exported patch and host transcript),
 `sweep.log`, `harness/` (the driver and the quota guard that ran it), and the
 `oracle-gap*.txt` outputs above.
+
+*2026-11-29:* `analysis.json` regenerated after the tied-rank fix in `eval/vacuity_power.py`
+(found by the T7 audit, [validity plan](../../../docs/paper/validity-plan.md)): the primary
+p moves from 0.000165 to 0.000162, still 0.00016 as published; nothing else changed.
