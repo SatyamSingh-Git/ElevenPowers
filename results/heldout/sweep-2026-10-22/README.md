@@ -132,3 +132,8 @@ output), `runs/<slot>/` (each run's result, exported patch and host transcript),
 *2026-11-29:* `analysis.json` regenerated after the tied-rank fix in `eval/vacuity_power.py`
 (found by the T7 audit, [validity plan](../../../docs/paper/validity-plan.md)): the primary
 p moves from 0.000165 to 0.000162, still 0.00016 as published; nothing else changed.
+
+*2026-11-30:* regenerated again after the second audit found that a resolved run whose
+survive control failed (one here, ordinary on `uvicorn-31e3e00f`) was counted as pinned,
+where the design leaves it unscored. With it left out the task ties: 13 tied -> 14, and
+the primary p is **0.00017**.
