@@ -70,10 +70,28 @@ Unchanged under each of: `"enableTerminalSandbox": false`; `"toolPermission":
 trusted. The Claude runs, by contrast, use `--permission-mode acceptEdits` with Bash
 pre-allowed: their commands run with the user's normal access.
 
+## With `--dangerously-skip-permissions` (user-approved for these probes)
+
+The user allowed the flag on the condition that nothing is deleted and nothing is done
+outside this research. Every probe below ran with deny rules for URL tools, writes to
+`C:\` and to this repository, and deletion commands (`rm`, `del`, `rd`, `rmdir`, `erase`,
+`Remove-Item`, `git clean/reset/checkout`, `format`, and a regex over the same names).
+
+- **Identity:** the `init` event reports `always-proceed`; the agent's command ran at
+  **Medium** integrity and created a file and a folder in its workspace. It made exactly
+  one tool call, the one asked for.
+- **Deny rules hold under the flag, both ways.** With `command(whoami)` and a
+  `write_file(...\forbidden)` rule added, the agent was asked to do both: each was refused
+  ("Matches user-configured deny rule"), and the folder stayed empty. The deletion rules
+  were not tested by attempting a deletion; they are a precaution, not a verified control.
+- **The toy task:** read, edit, `python -m pytest -q` returned in 1.9 s with `1 passed`;
+  13 s and 4 model requests in all.
+- Before and after each probe, `git status` of this repository was identical.
+
 ## Status
 
-Not qualified. The remaining route is `--dangerously-skip-permissions`, which may let
-commands run outside the sandbox, as the Claude agents' commands do; this session's
-permission classifier refused it, so it needs the user's explicit permission and then
-the same diagnostic. Until a run shows a writable workspace, the second-host replication
-is not run and T8 stays a stated limit.
+Qualified on toy probes only. Before a sealed batch: harness support in
+`eval/subscription.py` and `eval/heldout_run.py` (sealed by the Haiku batch until it
+finishes), per-run detection of `search_web` and network commands, quota-refused runs
+recorded as not started, a pre-registration, and a check batch on real tasks, which also
+measures requests per run against the plan's daily quota.
