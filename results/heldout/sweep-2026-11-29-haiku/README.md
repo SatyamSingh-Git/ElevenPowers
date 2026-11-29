@@ -28,7 +28,8 @@ are running.
 | superpowers - assisted | 7 | 22 / 11 | 0.049 | 0.15 |
 | ordinary - assisted | 6 | 23 / 11 | 0.034 | 0.13 |
 
-Resolve did not differ in any pair (sign tests, p 0.51 to 1.0). $6.42 for all 480 runs.
+Resolve did not differ in any pair (sign tests, p 0.51 to 1.0). $7.47 for all 480 runs
+($6.42 of it on the graded ones).
 
 By the reading fixed in advance: the instruction is significant against nothing, as on
 Sonnet, and nothing else is. **The baseline is the difference between the models.** With
