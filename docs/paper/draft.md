@@ -48,12 +48,12 @@ runs.
 ## 2. Related work
 
 - **Weak benchmark tests.** UTBoost [1] found SWE-bench patches wrongly accepted by
-  insufficient tests; SWE-ABS [2] strengthens SWE-bench tests with generated mutant
-  patches. These concern the *benchmark's* tests; we study the tests the *agent* leaves
-  in the repository.
-- **Agent-written tests.** Chen et al. [3] find that how many tests agents write barely
-  changes task success. We agree on success, and show what it misses: whether the
-  change is pinned.
+  insufficient tests; SWE-ABS [2] strengthens SWE-bench tests by coverage-driven
+  augmentation and synthesised plausible-but-incorrect patches. These concern the
+  *benchmark's* tests; we study the tests the *agent* leaves in the repository.
+- **Agent-written tests.** Chen et al. [3] prompt agents to write or not write tests and
+  find resolved totals barely change. We agree on success, and show what it misses:
+  whether the change is pinned.
 - **Tests in agent pull requests.** Haque et al. [4] measure how often agentic pull
   requests include tests; Milanese et al. [5] compare testing in human-agent and
   human-only pull requests. Both measure presence or smells, not whether a test pins
@@ -219,14 +219,19 @@ analysis: `results/heldout/sweep-2026-11-26-four/`. Code: `eval/heldout_run.py`,
 
 ## References
 
-1. UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench. arXiv:2506.09289.
-2. SWE-ABS. arXiv:2603.00520.
-3. Chen et al. Rethinking the Value of Agent-Generated Tests for LLM-Based Software
-   Engineering Agents. arXiv:2602.07900.
-4. Haque, Ingale, Csallner. Test inclusion in agentic pull requests. MSR '26. arXiv:2601.03556.
-5. Milanese et al. Testing in human-agent pull requests. arXiv:2601.21194.
+1. Yu, Zhu, He, Kang. UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench. ACL 2025.
+   arXiv:2506.09289.
+2. Yu et al. SWE-ABS: Adversarial Benchmark Strengthening Exposes Inflated Success Rates on
+   Test-based Benchmark. arXiv:2603.00520.
+3. Chen, Sun, Shi, Peng, Gu, Lo, Jiang. Rethinking the Value of Agent-Generated Tests for
+   LLM-Based Software Engineering Agents. arXiv:2602.07900.
+4. Haque, Ingale, Csallner. Do Autonomous Agents Contribute Test Code? A Study of Tests in
+   Agentic Pull Requests. arXiv:2601.03556.
+5. Milanese et al. Human-Agent versus Human Pull Requests: A Testing-Focused
+   Characterization and Comparison. arXiv:2601.21194.
 6. Mündler, Müller, He, Vechev. SWT-Bench: Testing and Validating Real-World Bug-Fixes with
-   Code Agents. NeurIPS 2024. arXiv:2406.12952.
+   Code Agents. arXiv:2406.12952.
 
-*Reference details beyond titles and identifiers were read from abstracts and search
-summaries, not the full papers; check each before submission.*
+*Titles, authors and venues checked against the arXiv abstract pages on 2026-11-29; the
+SWT-bench fail-to-pass rule against its §3.1. Venues are given only where arXiv names
+one; [4] and [6] may have been published since and should be checked at submission.*
