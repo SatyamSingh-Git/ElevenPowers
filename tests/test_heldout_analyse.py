@@ -106,6 +106,16 @@ def test_the_gemini_primary_is_one_pair_and_the_wording_primaries_two_holm_adjus
     assert value["primary"]["generic - instructed"]["differences"] == {"a": 1.0, "b": 1.0}
 
 
+def test_a_resolved_run_the_probe_could_not_score_is_left_out_not_counted_pinned():
+    from eval.heldout_analyse import compare
+    # The design: a run whose no-op control fails is not scored. a's x has one scored run,
+    # VACUOUS, so its fraction is 1, not 1/2; b's x has no scored run, so b is dropped.
+    records = [run("a", "x", vacuous=True), dict(run("a", "x"), vacuous=None), run("a", "y"),
+               dict(run("b", "x"), vacuous=None), run("b", "y", vacuous=True)]
+    value = compare(records, "x", "y")
+    assert value["differences"] == {"a": 1.0} and value["dropped_unresolved"] == 1
+
+
 def test_mean_model_requests_are_reported_where_the_host_counts_them():
     from eval.heldout_analyse import four
     records = [dict(run("a", "ordinary"), observation={"requests": 10}),

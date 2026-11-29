@@ -17,6 +17,11 @@ def test_the_point_estimate_is_the_pooled_vacuous_share_difference():
     assert e.bootstrap(records, "x", "y", resamples=500) == value
 
 
+def test_a_resolved_run_the_probe_could_not_score_is_not_in_the_share():
+    records = [run("a", "x", True), dict(run("a", "x", False), vacuous=None), run("a", "y", False)]
+    assert e.bootstrap(records, "x", "y", resamples=50)["difference"] == 1.0
+
+
 def test_identical_tasks_give_an_interval_of_one_point():
     records = [run(task, arm, arm == "x") for task in "abcd" for arm in ("x", "y")]
     value = e.bootstrap(records, "x", "y", resamples=200)

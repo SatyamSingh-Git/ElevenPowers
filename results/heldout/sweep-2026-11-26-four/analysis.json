@@ -187,6 +187,12 @@
       "superpowers": 23.565310924369747,
       "assisted": 51.509655462184874
     },
+    "mean_requests": {
+      "ordinary": null,
+      "instructed": null,
+      "superpowers": null,
+      "assisted": null
+    },
     "total_cost": {
       "ordinary": 8.6976,
       "instructed": 10.7349,

@@ -22,8 +22,8 @@ SPLIT = (('ordinary', 'instructed'), ('instructed', 'assisted'))
 
 
 def _share(runs):
-    resolved = [r for r in runs if r['resolved']]
-    return sum(bool(r['vacuous']) for r in resolved) / len(resolved) if resolved else None
+    resolved = [r for r in runs if r['resolved'] and r['vacuous'] is not None]
+    return sum(r['vacuous'] for r in resolved) / len(resolved) if resolved else None
 
 
 def bootstrap(records, first, second, *, resamples=RESAMPLES, seed=SEED):

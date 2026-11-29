@@ -22,14 +22,13 @@
       "tenacity-389aab8b": 1.0,
       "tenacity-949dcfa6": 0.6666666666666667,
       "tenacity-b6201ece": 0.33333333333333337,
-      "uvicorn-31e3e00f": -0.33333333333333337,
       "wheel-986a440c": 0.6666666666666666,
       "wrapt-15068aae": 1.0,
       "wrapt-c27d859a": 0.6666666666666667
     },
-    "tied": 13,
+    "tied": 14,
     "dropped_unresolved": 9,
-    "p": 0.00016216223296075508
+    "p": 0.00017209295399359402
   },
   "secondary": {
     "resolve": {
@@ -41,6 +40,10 @@
     "mean_seconds": {
       "ordinary": 27.26928333333333,
       "assisted": 85.21246610169491
+    },
+    "mean_requests": {
+      "ordinary": null,
+      "assisted": null
     },
     "total_cost": {
       "ordinary": 7.7973,

@@ -133,7 +133,8 @@ def main():
     for index, record in enumerate(eligible):
         if index % args.workers != args.worker or record['slot'] in done:
             continue
-        patch = (args.runs / record['slot'] / 'patch.diff').read_text(encoding='utf-8')
+        # Bytes, as eval.heldout_regrade reads it: a text-mode read turns the patch's CRLF lines into LF.
+        patch = (args.runs / record['slot'] / 'patch.diff').read_bytes().decode('utf-8')
         value = score(load_task(corpus, record['task']), patch, args.work / record['slot'])
         rows.append({'slot': record['slot'], 'task': record['task'], 'arm': record['arm'], **value})
         args.out.write_text(json.dumps(rows, indent=1) + '\n', encoding='utf-8')

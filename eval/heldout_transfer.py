@@ -127,7 +127,8 @@ def main():
     for record in json.loads(args.records.read_text(encoding='utf-8')):
         if record['state'] != 'graded' or not record['resolved'] or record['slot'] in done:
             continue
-        patch = (args.runs / record['slot'] / 'patch.diff').read_text(encoding='utf-8')
+        # Bytes, as eval.heldout_regrade reads it: a text-mode read turns the patch's CRLF lines into LF.
+        patch = (args.runs / record['slot'] / 'patch.diff').read_bytes().decode('utf-8')
         if not split(patch)[1]:
             continue
         value = transfer(load_task(corpus, record['task']), patch, args.work / record['slot'])

@@ -44,7 +44,8 @@ def compare(records, first, second):
             key = (f'{second}_better' if rates[second] > rates[first] else
                    f'{first}_better' if rates[first] > rates[second] else 'tied')
             resolve_better[key] += 1
-        resolved = {arm: [r for r in runs if r['resolved']] for arm, runs in arms.items()}
+        # A resolved run whose survive control failed has no verdict, and the design does not score it.
+        resolved = {arm: [r for r in runs if r['resolved'] and r['vacuous'] is not None] for arm, runs in arms.items()}
         if not all(resolved.values()):
             dropped += 1
             continue
