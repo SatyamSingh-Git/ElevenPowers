@@ -1,0 +1,113 @@
+{
+ "intervals": {
+  "ordinary - instructed": {
+   "difference": 0.7912087912087912,
+   "low": 0.65,
+   "high": 0.9108910891089109,
+   "tasks": 40
+  },
+  "ordinary - superpowers": {
+   "difference": -0.017779972836152624,
+   "low": -0.09629629629629632,
+   "high": 0.07417475728155343,
+   "tasks": 40
+  },
+  "instructed - assisted": {
+   "difference": -0.4888888888888889,
+   "low": -0.6470588235294118,
+   "high": -0.3333333333333333,
+   "tasks": 40
+  },
+  "superpowers - assisted": {
+   "difference": 0.3200998751560549,
+   "low": 0.16523297491039424,
+   "high": 0.484352773826458,
+   "tasks": 40
+  },
+  "ordinary - assisted": {
+   "difference": 0.3023199023199023,
+   "low": 0.1490394546581285,
+   "high": 0.4656987295825771,
+   "tasks": 40
+  }
+ },
+ "fix_dates": {
+  "earliest": "2026-06-09",
+  "latest": "2026-10-19"
+ },
+ "matching_upstream": {
+  "ordinary": {
+   "resolved": 91,
+   "matching_upstream": 20,
+   "matching_vacuous": 16,
+   "matching_on_small_fixes": 20
+  },
+  "instructed": {
+   "resolved": 90,
+   "matching_upstream": 7,
+   "matching_vacuous": 0,
+   "matching_on_small_fixes": 7
+  },
+  "superpowers": {
+   "resolved": 89,
+   "matching_upstream": 21,
+   "matching_vacuous": 17,
+   "matching_on_small_fixes": 21
+  },
+  "assisted": {
+   "resolved": 90,
+   "matching_upstream": 21,
+   "matching_vacuous": 10,
+   "matching_on_small_fixes": 21
+  }
+ },
+ "size_median_lines": 10.5,
+ "by_size": {
+  "small": {
+   "tasks": 20,
+   "vacuous_share": {
+    "ordinary": 0.8518518518518519,
+    "instructed": 0.0,
+    "superpowers": 0.8703703703703703,
+    "assisted": 0.5
+   },
+   "intervals": {
+    "ordinary - instructed": {
+     "difference": 0.8518518518518519,
+     "low": 0.6862745098039216,
+     "high": 0.9814814814814815,
+     "tasks": 20
+    },
+    "instructed - assisted": {
+     "difference": -0.5,
+     "low": -0.7192982456140351,
+     "high": -0.2777777777777778,
+     "tasks": 20
+    }
+   }
+  },
+  "large": {
+   "tasks": 20,
+   "vacuous_share": {
+    "ordinary": 0.7027027027027027,
+    "instructed": 0.0,
+    "superpowers": 0.7142857142857143,
+    "assisted": 0.4722222222222222
+   },
+   "intervals": {
+    "ordinary - instructed": {
+     "difference": 0.7027027027027027,
+     "low": 0.44,
+     "high": 0.9166666666666666,
+     "tasks": 20
+    },
+    "instructed - assisted": {
+     "difference": -0.4722222222222222,
+     "low": -0.696969696969697,
+     "high": -0.23333333333333334,
+     "tasks": 20
+    }
+   }
+  }
+ }
+}

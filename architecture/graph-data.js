@@ -1718,6 +1718,8 @@ window.ELEVENPOWERS_GRAPH = {
         "tests/test_heldout_transfer.py",
         "eval/heldout_mutation.py",
         "tests/test_heldout_mutation.py",
+        "eval/heldout_effects.py",
+        "tests/test_heldout_effects.py",
         "eval/heldout_source.py",
         "eval/heldout_env.py",
         "eval/heldout_sample.py",
