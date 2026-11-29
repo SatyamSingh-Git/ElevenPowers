@@ -6,7 +6,9 @@ for one) is launched again on a later rerun, its first attempt kept beside it by
 Three host-side failures in a row stop launching, so a quota cut cannot spend the remaining slots.
 REQUESTS is this invocation's budget of model requests: launching stops once the runs it started have
 used that many, so a day's quota is not cut off in the middle of a run, which would lose the slot.
-Usage: python sweep.py BATCH AGY_EXECUTABLE REQUESTS [WORKERS]
+The wording sweep runs on it too, with claude as the executable: Claude Code records count no
+requests, so the budget never binds there.
+Usage: python sweep.py BATCH EXECUTABLE REQUESTS [WORKERS]
 """
 import json
 from pathlib import Path
@@ -17,7 +19,7 @@ import threading
 import time
 
 HOST_FAILURES = {'host_failed', 'host_incomplete', 'host_unavailable', 'authentication_or_host_unavailable',
-                 'model_unqualified', 'output_limit', 'canary_failed', 'host_refused', None}
+                 'model_unqualified', 'output_limit', 'canary_failed', 'plugins_unqualified', 'host_refused', None}
 ROOT = Path(__file__).resolve().parents[4]
 batch, executable, budget = Path(sys.argv[1]), sys.argv[2], int(sys.argv[3])
 workers = int(sys.argv[4]) if len(sys.argv) > 4 else 2
