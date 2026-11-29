@@ -21,7 +21,10 @@ upstream maintainers' fix, which the agent never saw. Mutation score on the chan
 lines, by contrast, barely separates the setups (73% to 88%, no pair significant): it
 killed 75% of mutants even on vacuous patches, because small mutations break behaviour
 the existing suite already checks. Undoing the whole change is the measure that sees
-whether the change itself is pinned.
+whether the change itself is pinned. On a second model (Haiku 5.5, 480 more sealed runs)
+the instruction again took vacuity to 0% (Holm p = 0.04), but the baseline was 22%, not
+79%: how much there is to fix depends on the model, and the instruction fixed all of it
+on both.
 
 ## 1. Introduction
 
@@ -170,6 +173,25 @@ checks; only undoing the whole change isolates the new behaviour. **On small fix
 mutation score on the changed lines barely separates pinned from unpinned changes;
 the revert does.**
 
+### 4.4 A second model: Haiku 5.5
+
+The whole design again, sealed separately, only the model changed
+([record](../../results/heldout/sweep-2026-11-29-haiku/README.md)). 453 of 480 runs were
+graded; 24 were excluded because the agent ran `pip install`, which the closed-book rule
+counts as reaching the network, and 3 timed out.
+
+| | nothing | instruction | skill system | runtime check |
+|---|---|---|---|---|
+| resolved | 82 / 112 | 87 / 116 | 80 / 112 | 83 / 113 |
+| **vacuous among resolved** | 18 (22%) | **0 (0%)** | 13 (16%) | 7 (8%) |
+| resolved patches changing a test file | 63 | 87 | 67 | 75 |
+
+Nothing against the instruction is the only significant pair (9 tasks differ, the
+instruction lower on all 9; Holm p = 0.040; bootstrap +0.22 [0.09, 0.36]); resolve rates
+again differ in no pair. Counting the breach runs as graded leaves the same reading
+(Holm p = 0.026). Haiku wrote a test unasked in 77% of its resolved runs, Sonnet in 20%,
+so the gap the instruction closes is a property of the model; on both, it closed it.
+
 ## 5. Discussion
 
 - **The cheapest intervention wins.** One sentence in `CLAUDE.md` took vacuity from 79%
@@ -204,7 +226,8 @@ pre-registration and are reported as such.
   nothing's 16 of 20. Counting Python files only, 87 match, 9 of them on larger fixes,
   and the instruction's are 0 of 9 against nothing's 20 of 24. Memorisation, which every
   setup would share, does not produce the difference.
-- One model (Sonnet 5.5), one host (Claude Code), Python, 12 repositories, small fixes
+- Two models of one family (Sonnet 5.5, Haiku 5.5; a third family, Gemini 4 Hydrogen on
+  Antigravity CLI, is running), one host for the four-arm design, Python, 12 repositories, small fixes
   (the upstream fixes change a median 10.5 source lines, 1 to 143). One wording of the
   instruction.
 - **Repeatability.** Every resolved run was graded a second time on a fresh base tree:
