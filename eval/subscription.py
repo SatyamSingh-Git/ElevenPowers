@@ -7,7 +7,7 @@ import re
 from core.process import run
 
 MODELS = {'codex': 'gpt-6.1-sol', 'claude': 'claude-sonnet-5-5'}
-SUPPORTED_MODELS = {'codex': ('gpt-6.1-sol',), 'claude': ('claude-sonnet-5-5','claude-sonnet-5')}
+SUPPORTED_MODELS = {'codex': ('gpt-6.1-sol',), 'claude': ('claude-sonnet-5-5', 'claude-sonnet-5', 'claude-haiku-5-5')}
 API_ENV = ('OPENAI_API_KEY', 'CODEX_API_KEY', 'ANTHROPIC_API_KEY', 'ANTHROPIC_AUTH_TOKEN',
            'OPENAI_BASE_URL', 'ANTHROPIC_BASE_URL', 'CLAUDE_CODE_USE_BEDROCK',
            'CLAUDE_CODE_USE_VERTEX', 'CLAUDE_CODE_USE_FOUNDRY')

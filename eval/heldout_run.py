@@ -284,6 +284,7 @@ def main():
     prepared.add_argument('--replicates', type=int, default=3)
     prepared.add_argument('--seconds', type=int, default=900)
     prepared.add_argument('--four-arms', action='store_true', help='the 2026-11-26 study: ' + ', '.join(FOUR_ARMS))
+    prepared.add_argument('--model', default='claude-sonnet-5-5', choices=subscription.SUPPORTED_MODELS['claude'])
     executed = commands.add_parser('execute')
     executed.add_argument('--batch', type=Path, required=True)
     executed.add_argument('--slot', required=True)
@@ -294,7 +295,7 @@ def main():
     args = parser.parse_args()
     if args.action == 'prepare':
         value = prepare(args.batch, args.corpus, replicates=args.replicates, seconds=args.seconds,
-                        arms=FOUR_ARMS if args.four_arms else ARMS)
+                        arms=FOUR_ARMS if args.four_arms else ARMS, model=args.model)
         print(len(value['slots']), 'slots sealed')
     elif args.action == 'execute':
         print(json.dumps(execute(args.batch, args.slot, args.executable), indent=2))

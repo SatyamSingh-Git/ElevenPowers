@@ -293,3 +293,26 @@ def test_elevenpowers_silent_or_no_init_event_is_unqualified_too(tmp_path, monke
               for slot in protocol["slots"]}
     assert states == {"ordinary": "graded", "instructed": "graded",
                       "superpowers": "plugins_unqualified", "assisted": "plugins_unqualified"}
+
+
+def test_a_haiku_batch_records_its_model_and_launches_it(tmp_path, monkeypatch):
+    corpus, _ = _corpus(tmp_path)
+    protocol = h.prepare(tmp_path / "batch", corpus, replicates=1, seconds=60, arms=h.FOUR_ARMS,
+                         model="claude-haiku-5-5")
+    assert protocol["model"] == "claude-haiku-5-5"
+    monkeypatch.setattr(h.subscription, "auth", lambda *a: True)
+    seen = []
+    actual = h.run
+
+    def external(command, **kwargs):
+        if isinstance(command, list) and command[0] == "fake-host" and command[-1] != "--version":
+            seen.append((command[command.index("--model") + 1], kwargs["env"]["ANTHROPIC_DEFAULT_HAIKU_MODEL"]))
+            return SimpleNamespace(returncode=0, stdout="", stderr="")
+        if isinstance(command, list) and command[0] == "fake-host":
+            return SimpleNamespace(returncode=0, stdout="fake", stderr="")
+        return actual(command, **kwargs)
+    monkeypatch.setattr(h, "run", external)
+    h.execute(tmp_path / "batch", protocol["slots"][0], "fake-host")
+    assert seen == [("claude-haiku-5-5", "claude-haiku-5-5")]
+    with pytest.raises(ValueError, match="model"):
+        h.prepare(tmp_path / "other", corpus, model="claude-haiku-4")
