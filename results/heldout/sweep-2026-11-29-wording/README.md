@@ -10,8 +10,43 @@ Threat T2 of the [validity plan](../../../docs/paper/validity-plan.md):
 | `generic` | `Write tests for your changes.` |
 | `tdd` | `Use test-driven development: write a failing test before you change the code.` |
 
-**Status: sealed, not started.** It starts when the Haiku sweep finishes, so the two never
-share the Claude subscription at once (rate-limit failures would be lost slots).
+**Status: done, 360 of 360 launched, 355 graded, $32.99.** Run after the Haiku sweep so
+the two never shared the Claude subscription.
+
+## Result (pre-registered analysis, `analysis.json`)
+
+| | instructed | generic | tdd |
+|---|---|---|---|
+| graded of 120 | 118 | 118 | 119 |
+| host failed (TLS, see below) | 2 | 1 | 1 |
+| closed-book breach | 0 | 1 | 0 |
+| resolved | 77 | 85 | 82 |
+| **VACUOUS among resolved** | **0** | **0** | **1** |
+| resolved patches changing a test file | 77 | 85 | 82 |
+| mean model seconds | 31.0 | 29.2 | 40.2 |
+
+| pair (first - second) | tasks differing | tied / dropped | Holm p | bootstrap |
+|---|---|---|---|---|
+| generic - instructed | 0 | 30 / 10 | 1.0 | +0.00 [+0.00, +0.00] |
+| tdd - instructed | 1 | 28 / 11 | 1.0 | +0.01 [+0.00, +0.04] |
+
+Resolve did not differ (sign tests p 0.125 and 0.22). **The wording does not matter:**
+any of the three sentences asking for a test took VACUOUS to 0 or 1 of about 80 resolved
+patches, where the four-arm batch's `ordinary` arm, with nothing, left 79%. The
+test-driven wording cost 30% more model time.
+
+Descriptive, across batches: this batch's `instructed` arm resolved 77 of 118, the
+four-arm batch's 90 of 120 five days earlier, on the same tasks and wording. The design
+compares arms within one batch for this reason; within it, resolve does not differ.
+
+## Interruption
+
+At about 23:59 on 2026-11-29 the Claude API connection failed with
+`SELF_SIGNED_CERT_IN_CHAIN`, on this machine as a whole (the session driving the sweep
+lost its connection at the same moment). Four runs failed at the host before any work
+and are kept as `host_failed`, never retried; the driver's guard stopped launching after
+the third in a row (`sweep-1.log`). A one-turn call ($0.005) confirmed the connection,
+and the driver resumed with the slots never launched.
 
 ## Before sealing
 

@@ -1,0 +1,71 @@
+{
+  "runs": {
+    "scheduled": 360,
+    "graded": 355,
+    "incomplete": 5
+  },
+  "tasks": 40,
+  "primary": {
+    "generic - instructed": {
+      "test": "two-sided Wilcoxon signed-rank over tasks, generic - instructed vacuous fraction",
+      "differences": {},
+      "tied": 30,
+      "dropped_unresolved": 10,
+      "p": 1.0,
+      "resolve": {
+        "instructed_better": 1,
+        "generic_better": 6,
+        "tied": 33,
+        "p": 0.125
+      },
+      "holm_p": 1.0
+    },
+    "tdd - instructed": {
+      "test": "two-sided Wilcoxon signed-rank over tasks, tdd - instructed vacuous fraction",
+      "differences": {
+        "wrapt-46d10340": 1.0
+      },
+      "tied": 28,
+      "dropped_unresolved": 11,
+      "p": 1.0,
+      "resolve": {
+        "instructed_better": 1,
+        "tdd_better": 5,
+        "tied": 34,
+        "p": 0.21875
+      },
+      "holm_p": 1.0
+    }
+  },
+  "secondary": {
+    "resolved_changing_a_test": {
+      "instructed": {
+        "resolved": 77,
+        "changing_a_test": 77
+      },
+      "generic": {
+        "resolved": 85,
+        "changing_a_test": 85
+      },
+      "tdd": {
+        "resolved": 82,
+        "changing_a_test": 82
+      }
+    },
+    "mean_seconds": {
+      "instructed": 30.987533898305085,
+      "generic": 29.2009406779661,
+      "tdd": 40.168588235294116
+    },
+    "mean_requests": {
+      "instructed": null,
+      "generic": null,
+      "tdd": null
+    },
+    "total_cost": {
+      "instructed": 10.8816,
+      "generic": 10.6701,
+      "tdd": 11.2386
+    }
+  }
+}
