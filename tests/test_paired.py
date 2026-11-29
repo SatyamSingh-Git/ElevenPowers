@@ -51,7 +51,7 @@ def test_setup_timeout_and_duplicate_records_cannot_complete(monkeypatch, tmp_pa
 
 
 def test_unsupported_resolved_records_are_rejected():
-    records = [{'host': host, 'arm': arm, 'replicate': rep, 'model': paired.subscription.MODELS[host],
+    records = [{'host': host, 'arm': arm, 'replicate': rep, 'model': paired.MODELS[host],
                 'effort': 'medium', 'identity': challenge.identity(), 'state': 'resolved'}
                for host, rep, arm in paired.schedule()]
     with pytest.raises(ValueError):
@@ -63,7 +63,7 @@ def test_recorded_protocol_can_reproduce_saved_outcomes_without_regrading(monkey
     record = paired.run_case('codex', 'baseline', tmp_path / 'saved', 'fake-host')
     archived_identity = {**record['identity'], 'grader': 'd' * 64}
     record['identity'] = archived_identity
-    protocol = {'schema_version': 1, 'identity': archived_identity, 'models': paired.subscription.MODELS,
+    protocol = {'schema_version': 1, 'identity': archived_identity, 'models': paired.MODELS,
                 'effort': 'medium', 'seconds_per_run': 240, 'schedule': paired.schedule(),
                 'runtime_fingerprint': record['runtime_fingerprint']}
     with pytest.raises(ValueError):

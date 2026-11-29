@@ -15,7 +15,7 @@ def fixture(tmp_path):
               'runtime_fingerprint': 'a'*64, 'elapsed_ms': None, 'exit_code': None,
               'observation': None, 'grade': None, 'mechanisms': {}, 'contract_unchanged': False,
               'error': 'ValueError'}
-    protocol = {'schema_version': 1, 'identity': record['identity'], 'models': paired.subscription.MODELS,
+    protocol = {'schema_version': 1, 'identity': record['identity'], 'models': paired.MODELS,
                 'effort': 'medium', 'seconds_per_run': 240, 'schedule': paired.schedule(),
                 'runtime_fingerprint': record['runtime_fingerprint']}
     report_path, protocol_path = tmp_path/'report.json', tmp_path/'protocol.json'

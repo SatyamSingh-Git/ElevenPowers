@@ -17,9 +17,12 @@ from core.hosts.setup import install, config_path
 from core.process import run
 from . import challenge, subscription
 
+# The pilot's two hosts, fixed when it ran; the launcher has since gained Antigravity.
+MODELS = {host: subscription.MODELS[host] for host in ('codex', 'claude')}
+
 
 def schedule():
-    return [(host, replicate, arm) for replicate in range(2) for host in subscription.MODELS
+    return [(host, replicate, arm) for replicate in range(2) for host in MODELS
             for arm in (('baseline', 'tool') if replicate == 0 else ('tool', 'baseline'))]
 
 
@@ -29,7 +32,7 @@ def _seal(root, host, arm):
 
 
 def run_case(host, arm, root, executable, source=None, timeout=240, replicate=0):
-    if host not in subscription.MODELS or arm not in ('baseline', 'tool'):
+    if host not in MODELS or arm not in ('baseline', 'tool'):
         raise ValueError('unknown host or arm')
     if type(timeout) not in (int, float) or not math.isfinite(timeout) or not 0 < timeout <= 240:
         raise ValueError('pilot run budget must be within 0–240 seconds')
@@ -41,7 +44,7 @@ def run_case(host, arm, root, executable, source=None, timeout=240, replicate=0)
     source = Path(source or Path(__file__).resolve().parents[1]).resolve()
     record_path = root.with_name(root.name + '-result.json')
     record = {'schema_version': 1, 'host': host, 'arm': arm, 'replicate': replicate, 'state': 'running',
-              'model': subscription.MODELS[host], 'effort': 'medium', 'budget_seconds': timeout,
+              'model': MODELS[host], 'effort': 'medium', 'budget_seconds': timeout,
               'generated_at': datetime.now(timezone.utc).isoformat(), 'identity': challenge.identity(),
               'runtime_fingerprint': fingerprint(source), 'elapsed_ms': None, 'exit_code': None,
               'observation': None, 'grade': None, 'mechanisms': {}, 'contract_unchanged': False}
@@ -75,7 +78,7 @@ def run_case(host, arm, root, executable, source=None, timeout=240, replicate=0)
         if not record['contract_unchanged']:
             record['state'] = 'invalid'
         elif result.returncode or not record['observation']['completed'] or record['observation']['failure'] == 'blocked_by_policy' or (
-                host == 'claude' and record['observation']['models'] != [subscription.MODELS[host]]):
+                host == 'claude' and record['observation']['models'] != [MODELS[host]]):
             record['state'] = 'host_failed'
         else:
             grade = challenge.grade(root); record['grade'] = grade
@@ -107,7 +110,7 @@ def _protocol(protocol):
         fields = {'schema_version', 'identity', 'models', 'effort', 'seconds_per_run', 'schedule', 'runtime_fingerprint'}
         if (not isinstance(protocol, dict) or set(protocol) != fields or
                 type(protocol['schema_version']) is not int or protocol['schema_version'] != 1 or
-                protocol['models'] != subscription.MODELS or protocol['effort'] != 'medium' or
+                protocol['models'] != MODELS or protocol['effort'] != 'medium' or
                 set(protocol['identity']) != {'task', 'prompt', 'grader'} or
                 any(not isinstance(v, str) or not re.fullmatch('[a-f0-9]{64}', v) for v in protocol['identity'].values()) or
                 not isinstance(protocol['runtime_fingerprint'], str) or not re.fullmatch('[a-f0-9]{64}', protocol['runtime_fingerprint']) or
@@ -139,7 +142,7 @@ def _private_fields(record, required):
             if (not isinstance(observation, dict) or set(observation) - {'completed', 'usage', 'models', 'completion_language', 'failure'} or
                     type(observation.get('completed')) is not bool or type(observation.get('completion_language')) is not bool or
                     not isinstance(observation.get('models'), list) or len(observation['models']) > 4 or
-                    any(model not in subscription.MODELS.values() for model in observation['models']) or
+                    any(model not in MODELS.values() for model in observation['models']) or
                     observation.get('failure', 'unavailable') not in ('unavailable', 'quota_exhausted', 'blocked_by_policy')):
                 raise ValueError('unsupported pilot observation')
             usage = observation.get('usage')
@@ -197,11 +200,11 @@ def summarize(records, protocol=None):
         required = {'schema_version', 'host', 'arm', 'replicate', 'state', 'model', 'effort', 'budget_seconds',
                     'generated_at', 'identity', 'runtime_fingerprint', 'elapsed_ms', 'exit_code',
                     'observation', 'grade', 'mechanisms', 'contract_unchanged'}
-        if (not isinstance(record, dict) or record.get('host') not in subscription.MODELS or
+        if (not isinstance(record, dict) or record.get('host') not in MODELS or
                 not required.issubset(record) or type(record.get('schema_version')) is not int or record['schema_version'] != 1 or
                 record.get('arm') not in ('baseline', 'tool') or record.get('state') not in states or
                 type(record.get('replicate')) is not int or record['replicate'] not in (0, 1) or
-                record.get('model') != subscription.MODELS[record['host']] or record.get('effort') != 'medium' or
+                record.get('model') != MODELS[record['host']] or record.get('effort') != 'medium' or
                 record.get('identity') != expected_identity or
                 not isinstance(record.get('runtime_fingerprint'), str) or not re.fullmatch('[a-f0-9]{64}', record['runtime_fingerprint']) or
                 type(record.get('budget_seconds')) not in (int, float) or not math.isfinite(record['budget_seconds']) or
@@ -227,7 +230,7 @@ def summarize(records, protocol=None):
                     record['contract_unchanged'] is not True or type(record['exit_code']) is not int or record['exit_code'] != 0 or
                     not isinstance(observation, dict) or observation.get('completed') is not True or
                     observation.get('failure') in ('blocked_by_policy', 'quota_exhausted') or record['elapsed_ms'] is None or
-                    (record['host'] == 'claude' and observation.get('models') != [subscription.MODELS['claude']])):
+                    (record['host'] == 'claude' and observation.get('models') != [MODELS['claude']])):
                 raise ValueError('unsupported graded pilot result')
             expected = 'resolved' if grade['passed'] == 16 else 'regressed' if grade['regressions'] else 'unresolved'
             if record['state'] != expected:
@@ -237,7 +240,7 @@ def summarize(records, protocol=None):
     unique = [(r['host'], r['arm'], r.get('replicate')) for r in records]
     complete = len(records) == 8 and len(set(unique)) == 8 and all(r['state'] != 'running' for r in records)
     arms = []
-    for host in subscription.MODELS:
+    for host in MODELS:
         for arm in ('baseline', 'tool'):
             selected = [r for r in records if r['host'] == host and r['arm'] == arm]
             arms.append({'host': host, 'arm': arm, 'runs': len(selected),
@@ -260,12 +263,12 @@ def pilot(directory, executables, seconds=240):
     directory = Path(directory).absolute()
     if directory.exists() or directory.is_symlink() or any(p.is_symlink() for p in directory.parents):
         raise ValueError('pilot requires a new unlinked directory')
-    if set(executables) != set(subscription.MODELS):
+    if set(executables) != set(MODELS):
         raise ValueError('both exact subscription hosts required')
     if type(seconds) not in (int, float) or not math.isfinite(seconds) or not 0 < seconds <= 240:
         raise ValueError('pilot seconds must be within 0–240')
     directory.mkdir(parents=True)
-    protocol = {'schema_version': 1, 'identity': challenge.identity(), 'models': subscription.MODELS,
+    protocol = {'schema_version': 1, 'identity': challenge.identity(), 'models': MODELS,
                 'effort': 'medium', 'seconds_per_run': seconds, 'schedule': schedule(),
                 'runtime_fingerprint': fingerprint()}
     write(directory / 'protocol.json', json.dumps(protocol, indent=2))
