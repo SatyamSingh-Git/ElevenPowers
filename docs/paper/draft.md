@@ -22,9 +22,10 @@ lines, by contrast, barely separates the setups (73% to 88%, no pair significant
 killed 75% of mutants even on vacuous patches, because small mutations break behaviour
 the existing suite already checks. Undoing the whole change is the measure that sees
 whether the change itself is pinned. On a second model (Haiku 5.5, 480 more sealed runs)
-the instruction again took vacuity to 0% (Holm p = 0.04), but the baseline was 22%, not
+the instruction again took vacuity to 0% (Holm p = 0.035), but the baseline was 22%, not
 79%: how much there is to fix depends on the model, and the instruction fixed all of it
-on both.
+on both. On Haiku the difference is small enough that it is no longer significant once
+the four least repeatable tasks are left out.
 
 ## 1. Introduction
 
@@ -127,7 +128,8 @@ in each of two setups).
 | resolved | 91 / 120 | 90 / 120 | 89 / 119 | 90 / 119 |
 | **vacuous among resolved** | 72 (79%) | **0 (0%)** | 72 (81%) | 44 (49%) |
 | resolved patches changing a test file | 18 | 90 | 17 | 46 |
-| mean model seconds | 22.0 | 30.8 | 23.6 | 51.5 |
+| mean model seconds | 16.9 | 22.3 | 18.5 | 20.7 |
+| mean seconds end to end | 22.0 | 30.8 | 23.6 | 51.5 |
 
 | pair | tasks differing | direction | Holm p |
 |---|---|---|---|
@@ -187,23 +189,29 @@ counts as reaching the network, and 3 timed out.
 | resolved patches changing a test file | 63 | 87 | 67 | 75 |
 
 Nothing against the instruction is the only significant pair (9 tasks differ, the
-instruction lower on all 9; Holm p = 0.040; bootstrap +0.22 [0.09, 0.36]); resolve rates
+instruction lower on all 9; Holm p = 0.035; bootstrap +0.22 [0.09, 0.37]); resolve rates
 again differ in no pair. Counting the breach runs as graded leaves the same reading
-(Holm p = 0.026). Haiku wrote a test unasked in 77% of its resolved runs, Sonnet in 20%,
-so the gap the instruction closes is a property of the model; on both, it closed it.
+(Holm p = 0.026). The result is fragile in one respect: two of the nine differing tasks
+are uvicorn's, whose verdicts are the least repeatable (Section 6), and without the four
+uvicorn tasks the pair has Holm p = 0.10 (exact permutation test 0.078). The direction
+does not change, since the instruction left no patch VACUOUS on any task; the power to
+show it does. Haiku wrote a test unasked in 77% of its resolved runs, Sonnet in 20%, so
+the gap the instruction closes is a property of the model; on both, it closed it.
 
 ## 5. Discussion
 
 - **The cheapest intervention wins.** One sentence in `CLAUDE.md` took vacuity from 79%
-  to 0%, at 40% more model time and no change in resolve rate, and its tests describe
-  behaviour the maintainers' fix shares.
+  to 0%, at 32% more model time (22.3 s against 16.9 s) and no change in resolve rate,
+  and its tests describe behaviour the maintainers' fix shares.
 - **A skill system that is loaded is not a skill system that is used.** Superpowers'
   skills loaded in every run; on small single requests the agent mostly did not invoke
   them, and vacuity matched having nothing.
 - **A runtime check surfaces less than it measures.** ElevenPowers' guide profile reports
   an untested change but does not ask for the test in so many words; half its resolved
-  patches came without one, at twice the instruction's model time. Its value here was
-  the measurement: the revert probe is what found all of the above.
+  patches came without one. It used no more model time than the instruction (20.7 s
+  against 22.3 s), but its own checks made each run take 1.7 times as long end to end
+  (51.5 s against 30.8 s). Its value here was the measurement: the revert probe is what
+  found all of the above.
 
 ## 6. Threats to validity
 

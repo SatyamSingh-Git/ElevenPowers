@@ -138,15 +138,19 @@ verdict on every resolved run, on a fresh base tree. Sealed against re-graded:
 
 | sweep | runs | agreement | Cohen's kappa | outside uvicorn | uvicorn |
 |---|---|---|---|---|---|
-| four-arm | 360 | 97.2% | 0.95 | 312 of 312 (kappa 1.00) | 38 of 48 (kappa 0.60) |
+| four-arm | 360 | 97.2% | 0.95 | 312 of 312 (kappa 1.00) | 38 of 48 (kappa 0.59) |
 | October | 177 | 94.4% | 0.89 | 152 of 153 (kappa 0.99) | 15 of 24 (kappa -0.05) |
+| Haiku | 332 | 98.8% | 0.94 | 300 of 300 (kappa 1.00) | 28 of 32 |
 
 The verdict is repeatable everywhere but uvicorn, whose suites are timing-sensitive under
 load; there it is close to chance. Without the four uvicorn tasks (*added* sensitivity),
 the four-arm primaries keep their reading, Holm p: ordinary - instructed 0.00003,
 ordinary - superpowers 1.0, instructed - assisted 0.003, superpowers - assisted 0.004,
 ordinary - assisted 0.004; October 0.00017. The noise is the same in every arm, so it
-blurs differences rather than making them.
+blurs differences rather than making them. **On Haiku the sensitivity does not hold:**
+without uvicorn, ordinary - instructed has Holm p 0.10 (exact permutation 0.078), against
+0.035 with it; the direction is unchanged (no instructed patch VACUOUS on any task), but
+the effect is small enough on that model that 36 tasks do not show it.
 
 Also found by T4: the four-arm `runs/` copies and both replication packages had every
 line ending rewritten (a text-mode scrubber). They were rebuilt with `eval/keep_runs.py`,

@@ -13,6 +13,7 @@ or ElevenPowers? Design and analysis were fixed before any run:
 | resolved | 91 | 90 | 89 | 90 |
 | **VACUOUS among resolved** | 72 (79%) | **0 (0%)** | 72 (81%) | 44 (49%) |
 | resolved patches changing a test file | 18 | 90 | 17 | 46 |
+| mean model seconds (`duration_api_ms`) | 16.9 | 22.3 | 18.5 | 20.7 |
 | mean model-process seconds | 22.0 | 30.8 | 23.6 | 51.5 |
 | total cost | $8.70 | $10.73 | $10.32 | $10.67 |
 
@@ -42,11 +43,12 @@ analysis, which shares the code, still rounds to its published values.
 
 ## What it means
 
-- **One line of instruction pinned every resolved change.** It took 40% more model
-  time than nothing and cost 23% more.
+- **One line of instruction pinned every resolved change.** It took 32% more model
+  time than nothing (22.3 s against 16.9 s) and cost 23% more.
 - **ElevenPowers did less than that line,** and significantly so: VACUOUS 49%
-  against 0%, lower for the instruction on all 18 tasks that differ, at twice the
-  instruction's model time. Its guide profile surfaces an untested change; it does
+  against 0%, lower for the instruction on all 18 tasks that differ. It used slightly
+  less model time than the instruction (20.7 s), but its own checks made a run take
+  1.7 times as long end to end. Its guide profile surfaces an untested change; it does
   not ask for the test in so many words, and half its resolved patches came without one.
 - **Superpowers, on single requests like these, did nothing to vacuity:** 81%
   against 79% with nothing, 17 of 89 resolved patches with a test. Its skills loaded
