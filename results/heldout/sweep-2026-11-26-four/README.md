@@ -98,26 +98,35 @@ be imported, which would have hidden the other files' tests;
 By a [design](../../../docs/superpowers/specs/2026-11-28-heldout-mutation-score-design.md)
 pushed before computing it (`eval/heldout_mutation.py`, [rows](mutation.json)): Cosmic
 Ray 8.7.0 mutants on each resolved patch's changed lines, at most 8, judged like the
-revert. All 360 resolved runs measured; 85 had no mutant on a changed line (string,
-data or one-line changes Cosmic Ray's operators do not reach) and are not scored.
+revert. 359 of 360 resolved runs measured (one uvicorn run's suite timed out, below); 85
+had no mutant on a changed line (string, data or one-line changes Cosmic Ray's operators
+do not reach) and are not scored.
 
 | | ordinary | instructed | superpowers | ElevenPowers |
 |---|---|---|---|---|
-| scored / no mutant | 70 / 21 | 69 / 21 | 67 / 22 | 69 / 21 |
-| **mutants killed** | 279 of 381 (73%) | 340 of 385 (88%) | 274 of 373 (73%) | 338 of 407 (83%) |
+| scored / no mutant | 69 / 21 | 69 / 21 | 67 / 22 | 69 / 21 |
+| **mutants killed** | 278 of 378 (74%) | 340 of 385 (88%) | 275 of 373 (74%) | 338 of 407 (83%) |
 
 | pair (first - second) | tasks differing | higher score | tied | p | Holm p |
 |---|---|---|---|---|---|
 | ordinary - instructed | 11 | instructed 9, ordinary 2 | 14 | 0.045 | 0.18 |
-| ordinary - superpowers | 6 | ordinary 5, superpowers 1 | 17 | 0.40 | 0.57 |
+| ordinary - superpowers | 7 | ordinary 6, superpowers 1 | 16 | 0.27 | 0.69 |
 | instructed - assisted | 9 | instructed 7, assisted 2 | 15 | 0.024 | 0.12 |
-| superpowers - assisted | 10 | assisted 7, superpowers 3 | 13 | 0.18 | 0.55 |
-| ordinary - assisted | 9 | assisted 6, ordinary 3 | 15 | 0.29 | 0.57 |
+| superpowers - assisted | 11 | assisted 7, superpowers 4 | 12 | 0.23 | 0.69 |
+| ordinary - assisted | 10 | assisted 6, ordinary 4 | 14 | 0.36 | 0.69 |
+
+*Recomputed 2026-11-30* with each patch read as bytes and a changed line counted by its
+content, not its ending (`eval/heldout_mutation.py` at df184b9). Three uvicorn rows moved
+(`uvicorn-4a959207--ordinary--0` 2/3 to 3/3, `--ordinary--1` 2/3 to not measured, its unmutated suite
+timing out, uvicorn being the least repeatable task family by T9,
+`--superpowers--1` 2/3 to 3/3); as first computed, ordinary was 279 of 381 and
+superpowers 274 of 373 (73% each), the three rows above them 0.57, 0.55 and 0.57 after
+Holm. No reading changes.
 
 **No pair differs after Holm.** The order matches vacuity (instruction, then
 ElevenPowers, then the other two), but the gaps are small, because most mutants of a
 changed line are killed whatever the agent wrote. Descriptive, not pre-registered:
-on **vacuous** patches 626 of 834 mutants (75%) were killed, on pinned ones 605 of 712
+on **vacuous** patches 626 of 831 mutants (75%) were killed, on pinned ones 605 of 712
 (85%). A small mutation of a changed line (a negated condition, a moved boundary)
 usually breaks behaviour the existing suite already checks; only undoing the whole
 change isolates the new behaviour. On these fixes, mutation score on the changed lines

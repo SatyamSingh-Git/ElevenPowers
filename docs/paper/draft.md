@@ -161,11 +161,12 @@ upstream fix both edit the same non-test data file.
 ### 4.3 RQ3: mutation score on the changed lines
 
 Cosmic Ray 8.7.0, at most 8 mutants on each resolved patch's changed lines; 85 of 360
-runs had none (string, data or one-line changes) and are not scored.
+runs had none (string, data or one-line changes) and are not scored, nor is one uvicorn
+run whose unmutated suite timed out.
 
 | | nothing | instruction | skill system | runtime check |
 |---|---|---|---|---|
-| mutants killed | 73% (279/381) | 88% (340/385) | 73% (274/373) | 83% (338/407) |
+| mutants killed | 74% (278/378) | 88% (340/385) | 74% (275/373) | 83% (338/407) |
 
 The order matches vacuity, but **no pair differs after Holm** (smallest adjusted
 p = 0.12). Most mutants of a changed line are killed whatever the agent wrote: on

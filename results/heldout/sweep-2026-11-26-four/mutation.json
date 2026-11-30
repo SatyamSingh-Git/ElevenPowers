@@ -10577,7 +10577,7 @@
   "arm": "ordinary",
   "outcome": "scored",
   "mutants": 3,
-  "killed": 2,
+  "killed": 3,
   "operators": [
    [
     "uvicorn/main.py",
@@ -10589,7 +10589,7 @@
     "uvicorn/main.py",
     284,
     "core/NumberReplacer",
-    false
+    true
    ],
    [
     "uvicorn/main.py",
@@ -10603,29 +10603,10 @@
   "slot": "uvicorn-4a959207--ordinary--1",
   "task": "uvicorn-4a959207",
   "arm": "ordinary",
-  "outcome": "scored",
-  "mutants": 3,
-  "killed": 2,
-  "operators": [
-   [
-    "uvicorn/main.py",
-    284,
-    "core/NumberReplacer",
-    true
-   ],
-   [
-    "uvicorn/main.py",
-    284,
-    "core/NumberReplacer",
-    false
-   ],
-   [
-    "uvicorn/main.py",
-    282,
-    "core/RemoveDecorator",
-    true
-   ]
-  ]
+  "outcome": "not measured",
+  "problem": "suite timed out",
+  "mutants": 0,
+  "killed": 0
  },
  {
   "slot": "uvicorn-4a959207--ordinary--2",
@@ -10689,7 +10670,7 @@
   "arm": "superpowers",
   "outcome": "scored",
   "mutants": 3,
-  "killed": 2,
+  "killed": 3,
   "operators": [
    [
     "uvicorn/main.py",
@@ -10701,7 +10682,7 @@
     "uvicorn/main.py",
     284,
     "core/NumberReplacer",
-    false
+    true
    ],
    [
     "uvicorn/main.py",

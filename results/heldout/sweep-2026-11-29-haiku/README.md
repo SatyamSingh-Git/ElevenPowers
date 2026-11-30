@@ -7,8 +7,6 @@ taking the model).
 
 **Status: done, 480 of 480 launched, 453 graded.** Every follow-up is done (below).
 Figures corrected 2026-11-30 after a second fresh-context audit ([below](#corrections-2026-11-30)).
-Transfer and mutation are being recomputed with patches read as bytes; the figures in
-their sections are the first computation.
 
 ## Mutation score (`mutation.json`, the four-arm mutation design unchanged)
 
@@ -16,6 +14,8 @@ Mutants killed on the changed lines: ordinary 82% (317/386), instructed 90% (375
 superpowers 86% (308/360), assisted 91% (346/381); 14 to 19 resolved runs per arm had no
 mutant. No pair differs after Holm (smallest adjusted p 0.71). As on Sonnet, mutation
 score on the changed lines barely separates the arms that VACUOUS separates.
+Recomputed 2026-11-30 with each patch read as bytes and a changed line counted by its
+content, not its ending: all 332 rows came out identical.
 
 ## The revert probe with new files, and its repeatability (`regrade-new-files*.json`)
 
@@ -113,7 +113,8 @@ A second fresh-context audit recomputed every figure here from the records. It f
   and excluding the 20 leaves every p exactly as it is. It is a gap in the rule, reported
   here, not a change to the sealed protocol.
 - **Transfer and mutation read each patch in text mode,** losing real carriage returns
-  in 118 of 332 resolved patches; both are being recomputed reading bytes.
+  in 118 of 332 resolved patches. Both recomputed reading bytes: transfer moved one row,
+  mutation none (on Sonnet, three uvicorn mutation rows; no reading changes).
 
 ## Before sealing
 
