@@ -31,9 +31,13 @@ same reading.
 | | ordinary | instructed | superpowers | assisted |
 |---|---|---|---|---|
 | resolved runs changing a test | 63 | 87 | 67 | 75 |
-| all pinning tests transfer | 53 | 76 | 61 | 64 |
+| all pinning tests transfer | 53 | 76 | 61 | 63 |
 | no pinning test | 5 | 6 | 5 | 8 |
-| pinning tests transferring | 114 / 115 | 212 / 218 | 151 / 158 | 151 / 151 |
+| pinning tests transferring | 114 / 115 | 212 / 218 | 151 / 158 | 150 / 150 |
+
+Recomputed 2026-11-30 with each patch read as bytes: one row moved
+(`uvicorn-4a959207--assisted--1`, from transfers 1/1 to not measured); the Sonnet and
+October transfer results came out identical.
 
 Primary (instructed - assisted, share of runs whose pinning tests all transfer): one task
 differs, p = 1.0. As on Sonnet, the tests that pin the change pass on the maintainers' fix.

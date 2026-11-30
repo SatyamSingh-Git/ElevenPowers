@@ -2475,15 +2475,10 @@
   "slot": "uvicorn-4a959207--assisted--1",
   "task": "uvicorn-4a959207",
   "arm": "assisted",
-  "outcome": "transfers",
+  "outcome": "not measured",
+  "problem": "without: tests timed out",
   "test_files": [
    "tests/test_main.py"
-  ],
-  "pinning": [
-   "tests/test_main.py::test_cli_rejects_negative_limit_max_requests_jitter"
-  ],
-  "transferring": [
-   "tests/test_main.py::test_cli_rejects_negative_limit_max_requests_jitter"
   ]
  },
  {
