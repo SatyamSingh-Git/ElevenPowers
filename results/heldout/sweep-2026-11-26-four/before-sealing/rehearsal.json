@@ -1,0 +1,362 @@
+{
+  "charset_normalizer-017c75c2": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 18.223
+  },
+  "charset_normalizer-4b335594": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 18.067
+  },
+  "charset_normalizer-667b93c9": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 16.994
+  },
+  "charset_normalizer-f6afd31c": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 19.102
+  },
+  "pycparser-42db2112": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 11.236
+  },
+  "pycparser-7e678ac0": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 11.097
+  },
+  "pycparser-b6319dba": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 8.939
+  },
+  "pycparser-f93324c1": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 8.842
+  },
+  "iniconfig-d2dcb728": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 6.017
+  },
+  "pyjwt-5fde08a6": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 12.329
+  },
+  "pyjwt-f91ed44d": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 10.985
+  },
+  "pyjwt-793a3027": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 11.497
+  },
+  "pyjwt-717668ad": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 10.454
+  },
+  "uvicorn-31e3e00f": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 226.675
+  },
+  "uvicorn-5ac6265a": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 239.434
+  },
+  "uvicorn-cc6fea5b": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 183.511
+  },
+  "uvicorn-4a959207": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 244.928
+  },
+  "wrapt-15068aae": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 28.429
+  },
+  "wrapt-c27d859a": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 30.104
+  },
+  "wrapt-db45a2ef": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 28.292
+  },
+  "wrapt-46d10340": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 31.054
+  },
+  "wheel-986a440c": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 20.289
+  },
+  "wheel-d7d625d4": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 15.48
+  },
+  "wheel-0ca6f24e": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 16.683
+  },
+  "wheel-60cfdda0": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 16.117
+  },
+  "tenacity-26f719dc": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 26.816
+  },
+  "tenacity-949dcfa6": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 28.586
+  },
+  "tenacity-b6201ece": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 26.77
+  },
+  "tenacity-389aab8b": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 26.257
+  },
+  "tomli-1e6e869a": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 28.209
+  },
+  "cachetools-ec0b97b8": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 156.061
+  },
+  "cachetools-c0fdf6ab": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 40.918
+  },
+  "cachetools-bcf9e817": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 37.249
+  },
+  "cachetools-95e6addb": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 9.533
+  },
+  "more-itertools-0e6acdf9": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 102.486
+  },
+  "more-itertools-842a2b17": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 106.58
+  },
+  "more-itertools-d992be0d": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 109.819
+  },
+  "more-itertools-d64a7d69": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 106.981
+  },
+  "oauthlib-c951a1d0": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 30.561
+  },
+  "oauthlib-50783cff": {
+    "canary": true,
+    "base_fails": true,
+    "gold_resolves": true,
+    "gold_vacuous": false,
+    "source_vacuous": true,
+    "usable": true,
+    "seconds": 28.478
+  }
+}

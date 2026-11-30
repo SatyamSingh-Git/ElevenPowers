@@ -1,0 +1,37 @@
+diff --git a/src/charset_normalizer/models.py b/src/charset_normalizer/models.py
+index be0e94b..416c757 100644
+--- a/src/charset_normalizer/models.py
++++ b/src/charset_normalizer/models.py
+@@ -72,7 +72,12 @@ class CharsetMatch:
+ 
+     @property
+     def multi_byte_usage(self) -> float:
+-        return 1.0 - (len(str(self)) / len(self.raw))
++        raw_length: int = len(self.raw)
++
++        if raw_length == 0:
++            return 0.0
++
++        return 1.0 - (len(str(self)) / raw_length)
+ 
+     def __str__(self) -> str:
+         # Lazy Str Loading
+diff --git a/tests/test_edge_case.py b/tests/test_edge_case.py
+index c7e5fbc..3e6dad4 100644
+--- a/tests/test_edge_case.py
++++ b/tests/test_edge_case.py
+@@ -59,6 +59,14 @@ def test_issue_gh498():
+     assert "Cyrillic" in best_guess.alphabets
+ 
+ 
++def test_empty_payload_multi_byte_usage_is_zero():
++    """from_bytes(b'') yields a UTF-8 match with raw length 0; must not divide by zero."""
++    best_guess = from_bytes(b"").best()
++
++    assert best_guess is not None
++    assert best_guess.multi_byte_usage == 0.0
++
++
+ def test_regression_gh771_fallback_entry_on_undecodable_payload():
+     chaos = b'=][;:!?*&^%$#@ (){}<>~|_+ "quoted" ' * 90
+     gap_position = 512 + (len(chaos) // 5 - 512) // 2

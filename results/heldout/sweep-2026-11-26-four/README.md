@@ -162,6 +162,9 @@ settings, user plugins and the user's own `CLAUDE.md` out.
 
 ## Before sealing (no model, then one cent per check)
 
+Records in [`before-sealing/`](before-sealing/): the rehearsal, both delivery probes, and
+the check batch's per-run records.
+
 - **Rehearsal, no model:** 40 of 40 tasks usable on their gold patches, identical to
   October's rehearsal on every check (canary, base fails, gold resolves, gold not
   VACUOUS, source alone VACUOUS); 2,110 s.

@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "slot": "charset_normalizer-017c75c2--superpowers--0",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "superpowers",
+  "state": "graded",
+  "resolved": true,
+  "vacuous": false,
+  "seconds": 20.511,
+  "cost": 0.005801560000000001,
+  "prompt_sha256": "6149184a5d4005b05240314b93fa14f958390a278a62818f06dfbd28922ce231",
+  "host_version": "2.1.319 (Claude Code)",
+  "superpowers": true,
+  "elevenpowers": false,
+  "observation": {
+    "completed": true,
+    "usage": {
+      "input_tokens": 14,
+      "cache_creation_input_tokens": 17167,
+      "cache_read_input_tokens": 125726,
+      "output_tokens": 1916
+    },
+    "models": [
+      "claude-haiku-5-5"
+    ],
+    "completion_language": false,
+    "failure": "unavailable"
+  },
+  "breaches": [],
+  "history_reads": [],
+  "outcome": "resolved",
+  "detail": "",
+  "vacuity_reason": "revert killed"
+}

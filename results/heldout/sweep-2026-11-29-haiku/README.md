@@ -118,6 +118,9 @@ A second fresh-context audit recomputed every figure here from the records. It f
 
 ## Before sealing
 
+Records in [`before-sealing/`](before-sealing/): both delivery probes and the check
+batch's per-run records.
+
 - Delivery probe on Haiku ($0.004): with the arm's `CLAUDE.md` the agent quoted it;
   without, it answered `NONE`.
 - Check batch, one task, one slot per arm (outside the study): all four graded on

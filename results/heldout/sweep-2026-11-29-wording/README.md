@@ -64,7 +64,8 @@ and the driver resumed with the slots never launched.
 
 Delivery, both ways, for each new wording (`harness/probe.py`, Sonnet 5.5, $0.09 in all):
 with the file the agent quoted it word for word; without, it answered `NONE`. The
-`instructed` wording passed the same probe for the four-arm study.
+`instructed` wording passed the same probe for the four-arm study. Records in
+[`before-sealing/probe/`](before-sealing/probe/).
 
 ## Running it
 

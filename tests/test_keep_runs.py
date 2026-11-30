@@ -24,6 +24,27 @@ def test_line_endings_and_every_other_byte_survive_and_only_the_name_changes(tmp
     assert sorted(p.name for p in kept.iterdir()) == ["native.jsonl", "patch.diff", "result.json"]
 
 
+def test_the_runtime_ledger_and_the_driver_log_are_kept_but_not_the_work_tree(tmp_path):
+    # Hook output never reaches native.jsonl, so the ledger is the only record of what the
+    # runtime told the agent; the driver log is the run's stdout and stderr.
+    _slot(tmp_path / "batch", "t--assisted--0", {"result.json": b"{}"})
+    runtime = tmp_path / "batch" / "t--assisted--0" / "work" / ".elevenpowers"
+    runtime.mkdir(parents=True)
+    (runtime / "ledger.json").write_bytes(b'{"briefed": "C:\\\\Users\\\\Pat"}\r\n')
+    (runtime / "verification.json").write_bytes(b"{}")
+    (runtime / "ledger.lock").write_bytes(b"")
+    (runtime.parent / "mod.py").write_bytes(b"x = 1\n")
+    (tmp_path / "batch" / "t--assisted--0.log").write_bytes(b"pat: graded\r\n")
+    keep_runs.keep(tmp_path / "batch", tmp_path / "kept", "pat")
+    kept = tmp_path / "kept"
+    assert (kept / "t--assisted--0.log").read_bytes() == b"user: graded\r\n"
+    assert (kept / "t--assisted--0" / "work" / ".elevenpowers" / "ledger.json").read_bytes() == \
+        b'{"briefed": "C:\\\\Users\\\\user"}\r\n'
+    assert sorted(p.relative_to(kept).as_posix() for p in kept.rglob("*") if p.is_file()) == [
+        "t--assisted--0.log", "t--assisted--0/result.json",
+        "t--assisted--0/work/.elevenpowers/ledger.json", "t--assisted--0/work/.elevenpowers/verification.json"]
+
+
 def test_a_name_that_is_part_of_a_longer_word_is_still_replaced_and_nothing_else_is(tmp_path):
     _slot(tmp_path / "batch", "s", {"patch.diff": b"Patrick and PATH\n"})
     keep_runs.keep(tmp_path / "batch", tmp_path / "kept", "pat")
