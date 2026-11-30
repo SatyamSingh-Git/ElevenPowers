@@ -27,5 +27,37 @@ Antigravity CLI 1.5.20, `gemini-4-hydrogen-medium`. Driver: `harness/sweep.py`.
 The batch was sealed from a separate checkout of this repository (`E:\ep-wt`), and runs
 from it, because the main checkout was serving the Haiku sweep. The seal covers the
 harness files' bytes, so that checkout's harness files stay unchanged until the sweep ends.
-The plan's daily quota is the limit (about 1,500 requests): each invocation of the
-driver is given a request budget and stops before the quota would cut a run off.
+The plan's quota is the limit: each invocation of the driver is given a request budget
+and stops before the quota would cut a run off. The quota is not daily, as first
+estimated, but per window: about 1,250 counted requests, the window resetting 5 hours
+after its first request (measured 2026-11-30, below). The budget is 1,100 per window
+from then on.
+
+| invocation | launched | budget | runs ended | requests | ended by |
+|---|---|---|---|---|---|
+| 1 | 2026-11-29 | 1,200 | 60 graded | 1,205 | the budget |
+| 2 | 2026-11-30 13:40 | 1,400 | 61 graded, 1 breach, 4 refused (below) | 1,250 | a quota refusal, 15:17 |
+
+Logs: `E:\ep-gemini\sweep.log`, `sweep-2.log`, and one per later invocation.
+
+## Quota refusals the harness recorded as `host_failed` (2026-11-30)
+
+At 15:17, with 1,248 requests counted in that window, Antigravity refused four runs:
+`RESOURCE_EXHAUSTED (code 429): Individual quota reached ... Resets in 3h23m24s`, 5
+hours after the window's first request. The driver stopped after the third in a row, as
+designed.
+
+- **Three never reached the model** (`wheel-d7d625d4--ordinary--1`,
+  `wheel-0ca6f24e--instructed--1`, `wheel-986a440c--ordinary--1`: no model response, no
+  tokens). The design defines exactly that as `host_refused`, to be launched again after
+  the quota resets with the refused attempt kept. The harness recorded them `host_failed`
+  instead: it tests for a refusal only when the host exits 0, and Antigravity exits non-zero
+  on a quota refusal; its test faked a refusal that exited 0. Following the design, each
+  attempt was kept beside its slot as `<slot>.refused-0` (folder and log, unchanged), the
+  name the harness itself gives a refused attempt, and the slot launches again. The sealed
+  harness is unchanged; the exit-code condition is fixed in the main checkout once this
+  sweep is collected.
+- **One had reached it:** `wrapt-46d10340--instructed--1` got 2 model responses before
+  the refusal cut it off. That is `host_failed` under the design, final, and not run again.
+  The budget of 1,400 was above the quota, which is what let a refusal reach a running
+  slot.
