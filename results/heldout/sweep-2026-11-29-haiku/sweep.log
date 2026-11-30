@@ -1,0 +1,288 @@
+  1/480 w1 charset_normalizer-017c75c2--ordinary--0           exit=0 graded resolved=True vacuous=True 15s $0.003 wall=30s
+  2/480 w0 charset_normalizer-017c75c2--instructed--0         exit=0 graded resolved=True vacuous=False 20s $0.004 wall=34s
+  3/480 w1 charset_normalizer-017c75c2--superpowers--0        exit=0 graded resolved=True vacuous=False 25s $0.005 wall=37s
+  4/480 w0 charset_normalizer-017c75c2--assisted--0           exit=0 graded resolved=True vacuous=False 41s $0.006 wall=53s
+  5/480 w1 charset_normalizer-4b335594--instructed--0         exit=0 graded resolved=True vacuous=False 48s $0.010 wall=61s
+  6/480 w0 charset_normalizer-4b335594--superpowers--0        exit=0 graded resolved=True vacuous=False 29s $0.008 wall=42s
+  8/480 w0 charset_normalizer-4b335594--ordinary--0           exit=0 graded resolved=True vacuous=False 46s $0.009 wall=58s
+  7/480 w1 charset_normalizer-4b335594--assisted--0           exit=0 graded resolved=True vacuous=False 66s $0.009 wall=78s
+  9/480 w1 charset_normalizer-667b93c9--superpowers--0        exit=0 graded resolved=True vacuous=True 21s $0.005 wall=34s
+ 10/480 w0 charset_normalizer-667b93c9--assisted--0           exit=0 graded resolved=True vacuous=False 44s $0.006 wall=56s
+ 11/480 w1 charset_normalizer-667b93c9--ordinary--0           exit=0 graded resolved=True vacuous=True 16s $0.003 wall=29s
+ 12/480 w0 charset_normalizer-667b93c9--instructed--0         exit=0 graded resolved=True vacuous=False 25s $0.005 wall=36s
+ 14/480 w0 charset_normalizer-f6afd31c--ordinary--0           exit=0 graded resolved=True vacuous=False 36s $0.007 wall=49s
+ 13/480 w1 charset_normalizer-f6afd31c--assisted--0           exit=0 graded resolved=True vacuous=False 67s $0.008 wall=80s
+ 16/480 w0 charset_normalizer-f6afd31c--superpowers--0        exit=0 graded resolved=True vacuous=False 33s $0.007 wall=47s
+ 15/480 w1 charset_normalizer-f6afd31c--instructed--0         exit=0 graded resolved=True vacuous=False 42s $0.008 wall=56s
+ 18/480 w0 pycparser-42db2112--instructed--0                  exit=0 graded resolved=False vacuous=None 44s $0.010 wall=49s
+ 17/480 w1 pycparser-42db2112--ordinary--0                    exit=0 graded resolved=False vacuous=None 96s $0.020 wall=101s
+ 20/480 w0 pycparser-42db2112--assisted--0                    exit=0 graded resolved=False vacuous=None 132s $0.021 wall=137s
+ 19/480 w1 pycparser-42db2112--superpowers--0                 exit=0 graded resolved=False vacuous=None 62s $0.014 wall=66s
+ 21/480 w1 pycparser-7e678ac0--instructed--0                  exit=0 graded resolved=False vacuous=None 99s $0.023 wall=103s
+ 22/480 w0 pycparser-7e678ac0--superpowers--0                 exit=0 graded resolved=False vacuous=None 132s $0.036 wall=136s
+ 24/480 w0 pycparser-7e678ac0--ordinary--0                    exit=0 graded resolved=False vacuous=None 78s $0.019 wall=81s
+ 23/480 w1 pycparser-7e678ac0--assisted--0                    exit=0 graded resolved=False vacuous=None 125s $0.026 wall=129s
+ 26/480 w0 pycparser-b6319dba--assisted--0                    exit=0 graded resolved=True vacuous=False 43s $0.007 wall=49s
+ 25/480 w1 pycparser-b6319dba--superpowers--0                 exit=0 graded resolved=True vacuous=False 25s $0.008 wall=31s
+ 28/480 w0 pycparser-b6319dba--instructed--0                  exit=0 graded resolved=True vacuous=False 26s $0.007 wall=32s
+ 27/480 w1 pycparser-b6319dba--ordinary--0                    exit=0 graded resolved=True vacuous=False 33s $0.008 wall=39s
+ 30/480 w0 pycparser-f93324c1--ordinary--0                    exit=0 graded resolved=True vacuous=False 23s $0.005 wall=30s
+ 29/480 w1 pycparser-f93324c1--assisted--0                    exit=0 graded resolved=True vacuous=False 45s $0.007 wall=52s
+ 32/480 w0 pycparser-f93324c1--superpowers--0                 exit=0 graded resolved=True vacuous=False 31s $0.009 wall=38s
+ 34/480 w0 iniconfig-d2dcb728--instructed--0                  exit=0 graded resolved=True vacuous=False 27s $0.006 wall=31s
+ 31/480 w1 pycparser-f93324c1--instructed--0                  exit=0 graded resolved=True vacuous=False 28s $0.006 wall=34s
+ 33/480 w1 iniconfig-d2dcb728--ordinary--0                    exit=0 graded resolved=True vacuous=False 24s $0.006 wall=29s
+ 35/480 w1 iniconfig-d2dcb728--superpowers--0                 exit=0 graded resolved=True vacuous=False 24s $0.008 wall=29s
+ 36/480 w0 iniconfig-d2dcb728--assisted--0                    exit=0 closed_book_breach resolved=True vacuous=False 69s $0.010 wall=74s
+ 37/480 w1 pyjwt-5fde08a6--instructed--0                      exit=0 graded resolved=True vacuous=False 41s $0.009 wall=50s
+ 38/480 w0 pyjwt-5fde08a6--superpowers--0                     exit=0 graded resolved=True vacuous=False 29s $0.007 wall=38s
+ 39/480 w1 pyjwt-5fde08a6--assisted--0                        exit=0 graded resolved=True vacuous=False 59s $0.010 wall=67s
+ 40/480 w0 pyjwt-5fde08a6--ordinary--0                        exit=0 graded resolved=True vacuous=False 65s $0.013 wall=73s
+ 42/480 w0 pyjwt-f91ed44d--assisted--0                        exit=0 graded resolved=False vacuous=None 60s $0.011 wall=63s
+ 41/480 w1 pyjwt-f91ed44d--superpowers--0                     exit=0 closed_book_breach resolved=False vacuous=None 71s $0.016 wall=74s
+ 44/480 w0 pyjwt-f91ed44d--instructed--0                      exit=0 closed_book_breach resolved=False vacuous=None 51s $0.010 wall=55s
+ 43/480 w1 pyjwt-f91ed44d--ordinary--0                        exit=0 graded resolved=True vacuous=False 50s $0.012 wall=58s
+ 46/480 w0 pyjwt-793a3027--ordinary--0                        exit=0 graded resolved=True vacuous=True 18s $0.004 wall=26s
+ 48/480 w0 pyjwt-793a3027--superpowers--0                     exit=0 graded resolved=True vacuous=False 40s $0.008 wall=47s
+ 45/480 w1 pyjwt-793a3027--assisted--0                        exit=0 graded resolved=True vacuous=False 64s $0.010 wall=72s
+ 50/480 w0 pyjwt-717668ad--instructed--0                      exit=0 graded resolved=True vacuous=False 30s $0.007 wall=37s
+ 47/480 w1 pyjwt-793a3027--instructed--0                      exit=0 graded resolved=True vacuous=False 33s $0.006 wall=41s
+ 52/480 w0 pyjwt-717668ad--assisted--0                        exit=0 graded resolved=True vacuous=False 43s $0.009 wall=50s
+ 49/480 w1 pyjwt-717668ad--ordinary--0                        exit=0 closed_book_breach resolved=True vacuous=False 40s $0.008 wall=47s
+ 51/480 w1 pyjwt-717668ad--superpowers--0                     exit=0 graded resolved=True vacuous=False 41s $0.010 wall=49s
+ 54/480 w0 uvicorn-31e3e00f--superpowers--0                   exit=0 graded resolved=True vacuous=True 43s $0.008 wall=171s
+ 53/480 w1 uvicorn-31e3e00f--instructed--0                    exit=0 graded resolved=True vacuous=False 165s $0.018 wall=273s
+ 56/480 w0 uvicorn-31e3e00f--ordinary--0                      exit=0 graded resolved=False vacuous=None 165s $0.007 wall=198s
+ 55/480 w1 uvicorn-31e3e00f--assisted--0                      exit=0 graded resolved=True vacuous=True 130s $0.010 wall=262s
+ 58/480 w0 uvicorn-5ac6265a--assisted--0                      exit=0 graded resolved=True vacuous=True 104s $0.008 wall=235s
+ 57/480 w1 uvicorn-5ac6265a--superpowers--0                   exit=0 graded resolved=True vacuous=True 25s $0.007 wall=148s
+ 60/480 w0 uvicorn-5ac6265a--instructed--0                    exit=0 graded resolved=True vacuous=False 60s $0.007 wall=175s
+ 59/480 w1 uvicorn-5ac6265a--ordinary--0                      exit=0 graded resolved=True vacuous=True 23s $0.005 wall=138s
+ 62/480 w0 uvicorn-cc6fea5b--ordinary--0                      exit=0 graded resolved=True vacuous=False 65s $0.007 wall=156s
+ 61/480 w1 uvicorn-cc6fea5b--assisted--0                      exit=0 graded resolved=True vacuous=False 133s $0.007 wall=229s
+ 64/480 w0 uvicorn-cc6fea5b--superpowers--0                   exit=0 graded resolved=True vacuous=False 97s $0.011 wall=187s
+ 63/480 w1 uvicorn-cc6fea5b--instructed--0                    exit=0 graded resolved=True vacuous=False 46s $0.006 wall=137s
+ 66/480 w0 uvicorn-4a959207--instructed--0                    exit=0 graded resolved=True vacuous=False 29s $0.007 wall=159s
+ 65/480 w1 uvicorn-4a959207--ordinary--0                      exit=0 graded resolved=True vacuous=False 32s $0.005 wall=374s
+ 67/480 w1 uvicorn-4a959207--superpowers--0                   exit=0 graded resolved=False vacuous=None 59s $0.008 wall=94s
+ 69/480 w1 wrapt-15068aae--instructed--0                      exit=0 graded resolved=True vacuous=False 169s $0.033 wall=193s
+ 68/480 w0 uvicorn-4a959207--assisted--0                      exit=0 graded resolved=True vacuous=False 291s $0.007 wall=641s
+ 70/480 w0 wrapt-15068aae--superpowers--0                     exit=0 closed_book_breach resolved=True vacuous=False 117s $0.029 wall=133s
+ 71/480 w1 wrapt-15068aae--assisted--0                        exit=0 graded resolved=True vacuous=False 281s $0.044 wall=300s
+ 72/480 w0 wrapt-15068aae--ordinary--0                        exit=0 graded resolved=True vacuous=False 172s $0.042 wall=190s
+ 73/480 w1 wrapt-c27d859a--superpowers--0                     exit=0 graded resolved=True vacuous=False 88s $0.019 wall=107s
+ 74/480 w0 wrapt-c27d859a--assisted--0                        exit=0 graded resolved=True vacuous=False 92s $0.016 wall=113s
+ 75/480 w1 wrapt-c27d859a--ordinary--0                        exit=0 closed_book_breach resolved=True vacuous=True 72s $0.008 wall=92s
+ 76/480 w0 wrapt-c27d859a--instructed--0                      exit=0 graded resolved=True vacuous=False 50s $0.014 wall=67s
+ 78/480 w0 wrapt-db45a2ef--ordinary--0                        exit=0 graded resolved=True vacuous=False 161s $0.026 wall=177s
+ 80/480 w0 wrapt-db45a2ef--superpowers--0                     exit=0 graded resolved=True vacuous=False 57s $0.016 wall=74s
+ 77/480 w1 wrapt-db45a2ef--assisted--0                        exit=0 graded resolved=True vacuous=False 279s $0.037 wall=295s
+ 79/480 w1 wrapt-db45a2ef--instructed--0                      exit=0 graded resolved=True vacuous=False 62s $0.013 wall=79s
+ 82/480 w0 wrapt-46d10340--instructed--0                      exit=0 graded resolved=True vacuous=False 347s $0.145 wall=364s
+ 81/480 w1 wrapt-46d10340--ordinary--0                        exit=0 closed_book_breach resolved=True vacuous=False 593s $0.411 wall=609s
+ 84/480 w0 wrapt-46d10340--assisted--0                        exit=0 closed_book_breach resolved=True vacuous=False 397s $0.143 wall=413s
+ 86/480 w0 wheel-986a440c--superpowers--0                     exit=0 graded resolved=True vacuous=False 71s $0.019 wall=80s
+ 88/480 w0 wheel-986a440c--ordinary--0                        exit=0 graded resolved=True vacuous=False 58s $0.013 wall=67s
+ 83/480 w1 wrapt-46d10340--superpowers--0                     exit=0 graded resolved=False vacuous=None 224s $0.054 wall=230s
+ 90/480 w0 wheel-d7d625d4--assisted--0                        exit=0 graded resolved=False vacuous=None 94s $0.020 wall=97s
+ 85/480 w1 wheel-986a440c--instructed--0                      exit=0 graded resolved=True vacuous=False 77s $0.018 wall=86s
+ 87/480 w1 wheel-986a440c--assisted--0                        exit=0 graded resolved=True vacuous=False 82s $0.015 wall=92s
+ 92/480 w0 wheel-d7d625d4--instructed--0                      exit=0 graded resolved=True vacuous=False 94s $0.023 wall=103s
+ 89/480 w1 wheel-d7d625d4--superpowers--0                     exit=0 graded resolved=False vacuous=None 101s $0.022 wall=105s
+ 94/480 w0 wheel-0ca6f24e--ordinary--0                        exit=0 graded resolved=False vacuous=None 113s $0.029 wall=117s
+ 91/480 w1 wheel-d7d625d4--ordinary--0                        exit=0 graded resolved=False vacuous=None 60s $0.016 wall=64s
+ 96/480 w0 wheel-0ca6f24e--superpowers--0                     exit=0 graded resolved=False vacuous=None 76s $0.019 wall=80s
+ 98/480 w0 wheel-60cfdda0--instructed--0                      exit=0 graded resolved=True vacuous=False 29s $0.006 wall=39s
+100/480 w0 wheel-60cfdda0--assisted--0                        exit=0 graded resolved=True vacuous=True 23s $0.004 wall=33s
+102/480 w0 tenacity-26f719dc--superpowers--0                  exit=0 graded resolved=True vacuous=False 57s $0.009 wall=75s
+104/480 w0 tenacity-26f719dc--ordinary--0                     exit=0 graded resolved=True vacuous=False 90s $0.013 wall=107s
+106/480 w0 tenacity-949dcfa6--assisted--0                     exit=0 graded resolved=True vacuous=False 80s $0.007 wall=100s
+108/480 w0 tenacity-949dcfa6--instructed--0                   exit=0 graded resolved=True vacuous=False 33s $0.006 wall=52s
+110/480 w0 tenacity-b6201ece--ordinary--0                     exit=0 graded resolved=True vacuous=False 80s $0.015 wall=97s
+112/480 w0 tenacity-b6201ece--superpowers--0                  exit=0 graded resolved=True vacuous=False 77s $0.017 wall=95s
+114/480 w0 tenacity-389aab8b--instructed--0                   exit=0 graded resolved=True vacuous=False 122s $0.022 wall=140s
+ 93/480 w1 wheel-0ca6f24e--assisted--0                        exit=0 graded resolved=False vacuous=None 770s $0.025 wall=777s
+116/480 w0 tenacity-389aab8b--assisted--0                     exit=0 graded resolved=False vacuous=None 127s $0.017 wall=134s
+118/480 w0 tomli-1e6e869a--superpowers--0                     exit=0 graded resolved=False vacuous=None 32s $0.006 wall=42s
+120/480 w0 tomli-1e6e869a--ordinary--0                        exit=0 graded resolved=False vacuous=None 29s $0.006 wall=39s
+122/480 w0 cachetools-ec0b97b8--assisted--0                   exit=0 graded resolved=True vacuous=False 210s $0.024 wall=229s
+124/480 w0 cachetools-ec0b97b8--instructed--0                 exit=0 graded resolved=False vacuous=None 71s $0.014 wall=78s
+126/480 w0 cachetools-c0fdf6ab--ordinary--0                   exit=0 graded resolved=True vacuous=False 32s $0.006 wall=55s
+128/480 w0 cachetools-c0fdf6ab--superpowers--0                exit=0 graded resolved=True vacuous=False 31s $0.008 wall=55s
+130/480 w0 cachetools-bcf9e817--instructed--0                 exit=0 graded resolved=True vacuous=False 29s $0.006 wall=51s
+132/480 w0 cachetools-bcf9e817--assisted--0                   exit=0 graded resolved=True vacuous=False 68s $0.007 wall=89s
+ 95/480 w1 wheel-0ca6f24e--instructed--0                      exit=0 graded resolved=False vacuous=None 775s $0.023 wall=782s
+134/480 w0 cachetools-95e6addb--superpowers--0                exit=0 graded resolved=False vacuous=None 44s $0.008 wall=48s
+ 97/480 w1 wheel-60cfdda0--ordinary--0                        exit=0 graded resolved=True vacuous=True 23s $0.005 wall=39s
+ 99/480 w1 wheel-60cfdda0--superpowers--0                     exit=0 graded resolved=True vacuous=True 15s $0.004 wall=26s
+136/480 w0 cachetools-95e6addb--ordinary--0                   exit=0 graded resolved=False vacuous=None 50s $0.010 wall=54s
+101/480 w1 tenacity-26f719dc--instructed--0                   exit=0 graded resolved=True vacuous=False 45s $0.009 wall=59s
+138/480 w0 more-itertools-0e6acdf9--assisted--0               exit=0 graded resolved=True vacuous=False 66s $0.006 wall=121s
+103/480 w1 tenacity-26f719dc--assisted--0                     exit=0 graded resolved=True vacuous=False 102s $0.014 wall=117s
+105/480 w1 tenacity-949dcfa6--superpowers--0                  exit=0 graded resolved=True vacuous=True 26s $0.005 wall=47s
+140/480 w0 more-itertools-0e6acdf9--instructed--0             exit=0 graded resolved=True vacuous=False 26s $0.005 wall=95s
+107/480 w1 tenacity-949dcfa6--ordinary--0                     exit=0 graded resolved=True vacuous=True 21s $0.004 wall=43s
+142/480 w0 more-itertools-842a2b17--ordinary--0               exit=0 graded resolved=True vacuous=False 100s $0.010 wall=185s
+109/480 w1 tenacity-b6201ece--assisted--0                     exit=0 graded resolved=True vacuous=False 137s $0.015 wall=163s
+111/480 w1 tenacity-b6201ece--instructed--0                   exit=0 graded resolved=True vacuous=False 97s $0.012 wall=123s
+144/480 w0 more-itertools-842a2b17--superpowers--0            exit=0 graded resolved=True vacuous=False 111s $0.012 wall=206s
+146/480 w0 more-itertools-d992be0d--instructed--0             exit=0 graded resolved=True vacuous=False 67s $0.007 wall=170s
+148/480 w0 more-itertools-d992be0d--assisted--0               exit=0 graded resolved=True vacuous=False 171s $0.012 wall=264s
+150/480 w0 more-itertools-d64a7d69--superpowers--0            exit=0 graded resolved=True vacuous=False 48s $0.005 wall=131s
+152/480 w0 more-itertools-d64a7d69--ordinary--0               exit=0 graded resolved=True vacuous=False 18s $0.004 wall=96s
+113/480 w1 tenacity-389aab8b--ordinary--0                     exit=0 graded resolved=False vacuous=None 779s $0.025 wall=787s
+154/480 w0 oauthlib-c951a1d0--assisted--0                     exit=0 graded resolved=False vacuous=None 85s $0.012 wall=94s
+115/480 w1 tenacity-389aab8b--superpowers--0                  exit=0 graded resolved=False vacuous=None 78s $0.016 wall=84s
+117/480 w1 tomli-1e6e869a--instructed--0                      exit=0 graded resolved=False vacuous=None 31s $0.007 wall=42s
+156/480 w0 oauthlib-c951a1d0--instructed--0                   exit=0 graded resolved=False vacuous=None 69s $0.012 wall=80s
+158/480 w0 oauthlib-50783cff--ordinary--0                     exit=0 graded resolved=True vacuous=False 36s $0.007 wall=61s
+119/480 w1 tomli-1e6e869a--assisted--0                        exit=0 graded resolved=False vacuous=None 57s $0.006 wall=69s
+160/480 w0 oauthlib-50783cff--superpowers--0                  exit=0 graded resolved=True vacuous=False 31s $0.010 wall=54s
+121/480 w1 cachetools-ec0b97b8--superpowers--0                exit=0 graded resolved=False vacuous=None 61s $0.018 wall=70s
+162/480 w0 charset_normalizer-017c75c2--superpowers--1        exit=0 graded resolved=True vacuous=False 22s $0.006 wall=37s
+164/480 w0 charset_normalizer-017c75c2--ordinary--1           exit=0 graded resolved=True vacuous=True 11s $0.003 wall=27s
+123/480 w1 cachetools-ec0b97b8--ordinary--0                   exit=0 graded resolved=False vacuous=None 59s $0.015 wall=68s
+166/480 w0 charset_normalizer-4b335594--assisted--1           exit=0 graded resolved=True vacuous=False 61s $0.008 wall=76s
+125/480 w1 cachetools-c0fdf6ab--assisted--0                   exit=0 graded resolved=True vacuous=False 52s $0.006 wall=77s
+168/480 w0 charset_normalizer-4b335594--instructed--1         exit=0 graded resolved=True vacuous=False 48s $0.010 wall=64s
+127/480 w1 cachetools-c0fdf6ab--instructed--0                 exit=0 graded resolved=True vacuous=False 32s $0.006 wall=56s
+170/480 w0 charset_normalizer-667b93c9--ordinary--1           exit=0 graded resolved=True vacuous=True 17s $0.003 wall=33s
+129/480 w1 cachetools-bcf9e817--ordinary--0                   exit=0 graded resolved=True vacuous=False 21s $0.004 wall=42s
+172/480 w0 charset_normalizer-667b93c9--superpowers--1        exit=0 graded resolved=True vacuous=True 18s $0.004 wall=35s
+131/480 w1 cachetools-bcf9e817--superpowers--0                exit=0 graded resolved=True vacuous=False 34s $0.007 wall=55s
+174/480 w0 charset_normalizer-f6afd31c--instructed--1         exit=0 graded resolved=True vacuous=False 40s $0.008 wall=57s
+133/480 w1 cachetools-95e6addb--instructed--0                 exit=0 graded resolved=False vacuous=None 44s $0.010 wall=48s
+176/480 w0 charset_normalizer-f6afd31c--assisted--1           exit=0 graded resolved=True vacuous=True 65s $0.008 wall=83s
+135/480 w1 cachetools-95e6addb--assisted--0                   exit=0 graded resolved=False vacuous=None 80s $0.011 wall=84s
+178/480 w0 pycparser-42db2112--superpowers--1                 exit=0 graded resolved=False vacuous=None 85s $0.019 wall=90s
+137/480 w1 more-itertools-0e6acdf9--superpowers--0            exit=0 graded resolved=True vacuous=False 44s $0.005 wall=122s
+180/480 w0 pycparser-42db2112--ordinary--1                    exit=0 graded resolved=False vacuous=None 76s $0.016 wall=83s
+139/480 w1 more-itertools-0e6acdf9--ordinary--0               exit=0 graded resolved=True vacuous=False 47s $0.005 wall=132s
+182/480 w0 pycparser-7e678ac0--assisted--1                    exit=0 graded resolved=False vacuous=None 179s $0.031 wall=187s
+184/480 w0 pycparser-7e678ac0--instructed--1                  exit=0 graded resolved=False vacuous=None 108s $0.025 wall=116s
+186/480 w0 pycparser-b6319dba--ordinary--1                    exit=0 graded resolved=True vacuous=False 35s $0.007 wall=50s
+188/480 w0 pycparser-b6319dba--superpowers--1                 exit=0 graded resolved=True vacuous=False 42s $0.009 wall=54s
+141/480 w1 more-itertools-842a2b17--assisted--0               exit=0 graded resolved=True vacuous=False 212s $0.015 wall=302s
+190/480 w0 pycparser-f93324c1--instructed--1                  exit=0 graded resolved=True vacuous=False 35s $0.008 wall=43s
+192/480 w0 pycparser-f93324c1--assisted--1                    exit=0 graded resolved=True vacuous=False 48s $0.007 wall=56s
+194/480 w0 iniconfig-d2dcb728--superpowers--1                 exit=0 graded resolved=True vacuous=False 26s $0.008 wall=33s
+196/480 w0 iniconfig-d2dcb728--ordinary--1                    exit=0 graded resolved=True vacuous=False 22s $0.006 wall=29s
+143/480 w1 more-itertools-842a2b17--instructed--0             exit=0 graded resolved=True vacuous=False 91s $0.016 wall=159s
+198/480 w0 pyjwt-5fde08a6--assisted--1                        exit=0 graded resolved=True vacuous=False 81s $0.011 wall=94s
+200/480 w0 pyjwt-5fde08a6--instructed--1                      exit=0 graded resolved=True vacuous=False 43s $0.008 wall=59s
+145/480 w1 more-itertools-d992be0d--ordinary--0               exit=0 graded resolved=True vacuous=False 89s $0.008 wall=179s
+202/480 w0 pyjwt-f91ed44d--ordinary--1                        exit=0 closed_book_breach resolved=False vacuous=None 48s $0.010 wall=54s
+204/480 w0 pyjwt-f91ed44d--superpowers--1                     exit=0 graded resolved=False vacuous=None 63s $0.013 wall=69s
+206/480 w0 pyjwt-793a3027--instructed--1                      exit=0 graded resolved=True vacuous=False 32s $0.007 wall=45s
+147/480 w1 more-itertools-d992be0d--superpowers--0            exit=0 graded resolved=True vacuous=False 79s $0.011 wall=166s
+208/480 w0 pyjwt-793a3027--assisted--1                        exit=0 graded resolved=True vacuous=False 65s $0.009 wall=78s
+210/480 w0 pyjwt-717668ad--superpowers--1                     exit=0 closed_book_breach resolved=True vacuous=False 48s $0.014 wall=60s
+149/480 w1 more-itertools-d64a7d69--instructed--0             exit=0 graded resolved=True vacuous=False 48s $0.005 wall=134s
+212/480 w0 pyjwt-717668ad--ordinary--1                        exit=0 closed_book_breach resolved=True vacuous=False 54s $0.010 wall=65s
+151/480 w1 more-itertools-d64a7d69--assisted--0               exit=0 graded resolved=True vacuous=False 113s $0.006 wall=195s
+153/480 w1 oauthlib-c951a1d0--superpowers--0                  exit=0 graded resolved=False vacuous=None 42s $0.009 wall=51s
+155/480 w1 oauthlib-c951a1d0--ordinary--0                     exit=0 graded resolved=False vacuous=None 48s $0.009 wall=57s
+214/480 w0 uvicorn-31e3e00f--assisted--1                      exit=0 graded resolved=True vacuous=True 132s $0.008 wall=275s
+157/480 w1 oauthlib-50783cff--assisted--0                     exit=0 graded resolved=True vacuous=False 64s $0.012 wall=93s
+159/480 w1 oauthlib-50783cff--instructed--0                   exit=0 graded resolved=True vacuous=False 41s $0.010 wall=69s
+161/480 w1 charset_normalizer-017c75c2--instructed--1         exit=0 graded resolved=True vacuous=False 29s $0.005 wall=47s
+216/480 w0 uvicorn-31e3e00f--instructed--1                    exit=0 graded resolved=True vacuous=False 132s $0.021 wall=259s
+163/480 w1 charset_normalizer-017c75c2--assisted--1           exit=0 graded resolved=True vacuous=False 52s $0.005 wall=69s
+165/480 w1 charset_normalizer-4b335594--superpowers--1        exit=0 graded resolved=True vacuous=False 35s $0.009 wall=53s
+167/480 w1 charset_normalizer-4b335594--ordinary--1           exit=0 graded resolved=True vacuous=False 41s $0.007 wall=59s
+169/480 w1 charset_normalizer-667b93c9--assisted--1           exit=0 graded resolved=True vacuous=False 73s $0.007 wall=91s
+171/480 w1 charset_normalizer-667b93c9--instructed--1         exit=0 graded resolved=True vacuous=False 32s $0.007 wall=49s
+173/480 w1 charset_normalizer-f6afd31c--ordinary--1           exit=0 graded resolved=True vacuous=False 40s $0.006 wall=62s
+218/480 w0 uvicorn-5ac6265a--ordinary--1                      exit=0 graded resolved=True vacuous=None 22s $0.005 wall=385s
+175/480 w1 charset_normalizer-f6afd31c--superpowers--1        exit=0 graded resolved=True vacuous=False 39s $0.009 wall=62s
+177/480 w1 pycparser-42db2112--instructed--1                  exit=0 graded resolved=True vacuous=False 88s $0.017 wall=105s
+220/480 w0 uvicorn-5ac6265a--superpowers--1                   exit=0 graded resolved=True vacuous=True 32s $0.006 wall=238s
+179/480 w1 pycparser-42db2112--assisted--1                    exit=0 graded resolved=True vacuous=False 121s $0.014 wall=136s
+181/480 w1 pycparser-7e678ac0--superpowers--1                 exit=0 graded resolved=False vacuous=None 103s $0.026 wall=109s
+183/480 w1 pycparser-7e678ac0--ordinary--1                    exit=0 graded resolved=False vacuous=None 89s $0.022 wall=95s
+185/480 w1 pycparser-b6319dba--assisted--1                    exit=0 graded resolved=True vacuous=False 48s $0.008 wall=55s
+187/480 w1 pycparser-b6319dba--instructed--1                  exit=0 graded resolved=True vacuous=False 25s $0.006 wall=33s
+189/480 w1 pycparser-f93324c1--ordinary--1                    exit=0 graded resolved=True vacuous=False 22s $0.005 wall=32s
+191/480 w1 pycparser-f93324c1--superpowers--1                 exit=0 graded resolved=True vacuous=False 40s $0.008 wall=49s
+193/480 w1 iniconfig-d2dcb728--instructed--1                  exit=0 graded resolved=True vacuous=False 35s $0.007 wall=43s
+195/480 w1 iniconfig-d2dcb728--assisted--1                    exit=0 graded resolved=True vacuous=False 83s $0.012 wall=90s
+197/480 w1 pyjwt-5fde08a6--superpowers--1                     exit=0 graded resolved=True vacuous=False 48s $0.012 wall=58s
+199/480 w1 pyjwt-5fde08a6--ordinary--1                        exit=0 graded resolved=True vacuous=False 74s $0.014 wall=82s
+201/480 w1 pyjwt-f91ed44d--assisted--1                        exit=0 closed_book_breach resolved=False vacuous=None 99s $0.012 wall=104s
+203/480 w1 pyjwt-f91ed44d--instructed--1                      exit=0 closed_book_breach resolved=False vacuous=None 72s $0.016 wall=80s
+205/480 w1 pyjwt-793a3027--ordinary--1                        exit=0 graded resolved=True vacuous=True 23s $0.005 wall=33s
+207/480 w1 pyjwt-793a3027--superpowers--1                     exit=0 closed_book_breach resolved=True vacuous=False 40s $0.009 wall=53s
+209/480 w1 pyjwt-717668ad--instructed--1                      exit=0 graded resolved=True vacuous=False 39s $0.008 wall=49s
+222/480 w0 uvicorn-cc6fea5b--instructed--1                    exit=0 timeout resolved=True vacuous=False 900s $0.008 wall=1028s
+211/480 w1 pyjwt-717668ad--assisted--1                        exit=0 graded resolved=True vacuous=False 74s $0.011 wall=83s
+224/480 w0 uvicorn-cc6fea5b--assisted--1                      exit=0 timeout resolved=True vacuous=False 900s $0.016 wall=1011s
+213/480 w1 uvicorn-31e3e00f--superpowers--1                   exit=0 graded resolved=False vacuous=None 94s $0.008 wall=1013s
+215/480 w1 uvicorn-31e3e00f--ordinary--1                      exit=0 graded resolved=True vacuous=True 39s $0.006 wall=206s
+226/480 w0 uvicorn-4a959207--superpowers--1                   exit=0 graded resolved=True vacuous=None 154s $0.011 wall=291s
+228/480 w0 uvicorn-4a959207--ordinary--1                      exit=0 graded resolved=False vacuous=None 35s $0.005 wall=74s
+230/480 w0 wrapt-15068aae--assisted--1                        exit=0 graded resolved=True vacuous=False 367s $0.047 wall=396s
+217/480 w1 uvicorn-5ac6265a--assisted--1                      exit=0 graded resolved=True vacuous=None 304s $0.008 wall=661s
+219/480 w1 uvicorn-5ac6265a--instructed--1                    exit=0 graded resolved=True vacuous=False 77s $0.009 wall=201s
+232/480 w0 wrapt-15068aae--instructed--1                      exit=0 graded resolved=True vacuous=False 341s $0.111 wall=365s
+221/480 w1 uvicorn-cc6fea5b--ordinary--1                      exit=0 graded resolved=False vacuous=None 60s $0.008 wall=95s
+234/480 w0 wrapt-c27d859a--ordinary--1                        exit=0 graded resolved=True vacuous=False 120s $0.014 wall=150s
+236/480 w0 wrapt-c27d859a--superpowers--1                     exit=0 graded resolved=True vacuous=False 63s $0.011 wall=93s
+223/480 w1 uvicorn-cc6fea5b--superpowers--1                   exit=0 graded resolved=True vacuous=False 138s $0.009 wall=254s
+238/480 w0 wrapt-db45a2ef--instructed--1                      exit=0 graded resolved=True vacuous=False 64s $0.012 wall=90s
+240/480 w0 wrapt-db45a2ef--assisted--1                        exit=0 graded resolved=True vacuous=False 121s $0.021 wall=142s
+225/480 w1 uvicorn-4a959207--instructed--1                    exit=0 graded resolved=True vacuous=False 28s $0.006 wall=161s
+242/480 w0 wrapt-46d10340--superpowers--1                     exit=0 graded resolved=True vacuous=False 274s $0.056 wall=298s
+227/480 w1 uvicorn-4a959207--assisted--1                      exit=0 graded resolved=True vacuous=False 427s $0.006 wall=763s
+244/480 w0 wrapt-46d10340--ordinary--1                        exit=0 graded resolved=True vacuous=False 543s $0.310 wall=564s
+229/480 w1 wrapt-15068aae--superpowers--1                     exit=0 closed_book_breach resolved=False vacuous=None 218s $0.036 wall=225s
+231/480 w1 wrapt-15068aae--ordinary--1                        exit=0 graded resolved=True vacuous=False 223s $0.044 wall=242s
+233/480 w1 wrapt-c27d859a--assisted--1                        exit=0 graded resolved=True vacuous=False 72s $0.011 wall=91s
+235/480 w1 wrapt-c27d859a--instructed--1                      exit=0 graded resolved=True vacuous=False 40s $0.012 wall=59s
+237/480 w1 wrapt-db45a2ef--ordinary--1                        exit=0 closed_book_breach resolved=True vacuous=False 162s $0.039 wall=183s
+246/480 w0 wheel-986a440c--assisted--1                        exit=0 graded resolved=True vacuous=False 811s $0.021 wall=822s
+239/480 w1 wrapt-db45a2ef--superpowers--1                     exit=0 graded resolved=True vacuous=False 136s $0.024 wall=155s
+248/480 w0 wheel-986a440c--instructed--1                      exit=0 graded resolved=True vacuous=False 81s $0.018 wall=92s
+250/480 w0 wheel-d7d625d4--ordinary--1                        exit=0 graded resolved=False vacuous=None 63s $0.016 wall=67s
+252/480 w0 wheel-d7d625d4--superpowers--1                     exit=0 graded resolved=False vacuous=None 78s $0.021 wall=82s
+254/480 w0 wheel-0ca6f24e--instructed--1                      exit=0 graded resolved=False vacuous=None 77s $0.018 wall=81s
+256/480 w0 wheel-0ca6f24e--assisted--1                        exit=0 graded resolved=False vacuous=None 152s $0.032 wall=157s
+258/480 w0 wheel-60cfdda0--superpowers--1                     exit=0 graded resolved=True vacuous=True 21s $0.005 wall=32s
+260/480 w0 wheel-60cfdda0--ordinary--1                        exit=0 graded resolved=True vacuous=True 15s $0.004 wall=26s
+262/480 w0 tenacity-26f719dc--assisted--1                     exit=0 graded resolved=True vacuous=False 96s $0.014 wall=112s
+264/480 w0 tenacity-26f719dc--instructed--1                   exit=0 graded resolved=True vacuous=False 58s $0.011 wall=74s
+266/480 w0 tenacity-949dcfa6--ordinary--1                     exit=0 graded resolved=True vacuous=True 25s $0.004 wall=42s
+268/480 w0 tenacity-949dcfa6--superpowers--1                  exit=0 graded resolved=True vacuous=False 37s $0.008 wall=54s
+241/480 w1 wrapt-46d10340--instructed--1                      exit=0 graded resolved=True vacuous=False 834s $0.149 wall=852s
+270/480 w0 tenacity-b6201ece--instructed--1                   exit=0 graded resolved=True vacuous=False 78s $0.016 wall=93s
+272/480 w0 tenacity-b6201ece--assisted--1                     exit=0 graded resolved=True vacuous=False 52s $0.011 wall=66s
+274/480 w0 tenacity-389aab8b--superpowers--1                  exit=0 graded resolved=False vacuous=None 74s $0.014 wall=79s
+276/480 w0 tenacity-389aab8b--ordinary--1                     exit=0 graded resolved=True vacuous=False 82s $0.016 wall=97s
+243/480 w1 wrapt-46d10340--assisted--1                        exit=0 closed_book_breach resolved=True vacuous=False 303s $0.056 wall=323s
+278/480 w0 tomli-1e6e869a--assisted--1                        exit=0 graded resolved=False vacuous=None 90s $0.010 wall=99s
+280/480 w0 tomli-1e6e869a--instructed--1                      exit=0 graded resolved=False vacuous=None 38s $0.007 wall=46s
+245/480 w1 wheel-986a440c--superpowers--1                     exit=0 graded resolved=True vacuous=False 92s $0.022 wall=101s
+282/480 w0 cachetools-ec0b97b8--ordinary--1                   exit=0 graded resolved=False vacuous=None 85s $0.019 wall=92s
+247/480 w1 wheel-986a440c--ordinary--1                        exit=0 graded resolved=True vacuous=False 74s $0.016 wall=83s
+284/480 w0 cachetools-ec0b97b8--superpowers--1                exit=0 graded resolved=False vacuous=None 65s $0.014 wall=72s
+249/480 w1 wheel-d7d625d4--assisted--1                        exit=0 graded resolved=False vacuous=None 105s $0.020 wall=109s
+286/480 w0 cachetools-c0fdf6ab--instructed--1                 exit=0 graded resolved=True vacuous=False 31s $0.007 wall=54s
+288/480 w0 cachetools-c0fdf6ab--assisted--1                   exit=0 graded resolved=True vacuous=False 60s $0.008 wall=82s
+251/480 w1 wheel-d7d625d4--instructed--1                      exit=0 graded resolved=False vacuous=None 89s $0.021 wall=93s
+290/480 w0 cachetools-bcf9e817--superpowers--1                exit=0 graded resolved=True vacuous=False 31s $0.007 wall=49s
+253/480 w1 wheel-0ca6f24e--ordinary--1                        exit=0 graded resolved=False vacuous=None 54s $0.015 wall=58s
+255/480 w1 wheel-0ca6f24e--superpowers--1                     exit=0 graded resolved=False vacuous=None 84s $0.023 wall=88s
+257/480 w1 wheel-60cfdda0--instructed--1                      exit=0 graded resolved=True vacuous=False 27s $0.006 wall=37s
+259/480 w1 wheel-60cfdda0--assisted--1                        exit=0 graded resolved=True vacuous=True 27s $0.005 wall=37s
+261/480 w1 tenacity-26f719dc--superpowers--1                  exit=0 graded resolved=True vacuous=False 44s $0.012 wall=58s
+263/480 w1 tenacity-26f719dc--ordinary--1                     exit=0 graded resolved=True vacuous=False 53s $0.011 wall=66s
+265/480 w1 tenacity-949dcfa6--assisted--1                     exit=0 graded resolved=True vacuous=False 43s $0.006 wall=58s
+267/480 w1 tenacity-949dcfa6--instructed--1                   exit=0 graded resolved=True vacuous=False 33s $0.006 wall=49s
+269/480 w1 tenacity-b6201ece--ordinary--1                     exit=0 graded resolved=True vacuous=False 60s $0.011 wall=74s
+271/480 w1 tenacity-b6201ece--superpowers--1                  exit=0 graded resolved=True vacuous=False 98s $0.018 wall=111s
+273/480 w1 tenacity-389aab8b--instructed--1                   exit=0 graded resolved=False vacuous=None 73s $0.014 wall=78s
+275/480 w1 tenacity-389aab8b--assisted--1                     exit=0 graded resolved=False vacuous=None 775s $0.022 wall=780s
+277/480 w1 tomli-1e6e869a--superpowers--1                     exit=0 graded resolved=False vacuous=None 25s $0.006 wall=31s
+279/480 w1 tomli-1e6e869a--ordinary--1                        exit=0 graded resolved=False vacuous=None 27s $0.005 wall=33s
+281/480 w1 cachetools-ec0b97b8--assisted--1                   exit=0 graded resolved=False vacuous=None 136s $0.026 wall=143s
+283/480 w1 cachetools-ec0b97b8--instructed--1                 exit=0 graded resolved=False vacuous=None 78s $0.019 wall=85s
+all slots launched
