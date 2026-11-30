@@ -37,7 +37,8 @@ def changed_lines(root):
     """Non-test `.py` files the patch changed, as Cosmic Ray's regions; staged, so new files count."""
     _git(root, 'add', '-A')
     regions, here = {}, None
-    for line in _git(root, 'diff', '-U0', '--cached', 'HEAD').stdout.splitlines():
+    # A file rewritten with CRLF endings has every line changed byte for byte; only content counts.
+    for line in _git(root, 'diff', '-U0', '--cached', '--ignore-cr-at-eol', 'HEAD').stdout.splitlines():
         if line.startswith('+++ '):
             path = line[4:].strip().removeprefix('b/')
             here = path if path.endswith('.py') and not TEST_NAME.search(path) else None

@@ -58,6 +58,22 @@ def test_the_analysis_runs_the_five_pairs_over_task_means_with_holm():
     assert value["per_arm"]["ordinary"]["mutants"] == 8 and value["per_arm"]["ordinary"]["killed"] == 3
 
 
+def test_a_line_whose_only_change_is_its_ending_is_not_a_changed_line(tmp_path):
+    # An agent on Windows rewrote the whole file with CRLF endings and changed one line: the
+    # region is that line, not the file. Measured: 97 of 332 Haiku runs grew their mutant
+    # pools from line-ending-only lines when patches were first read byte for byte.
+    import subprocess
+    from eval import heldout_mutation as m
+    git = ["git", "-c", "core.autocrlf=false", "-c", "user.email=e@e", "-c", "user.name=e"]
+    subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    subprocess.run(["git", "config", "core.autocrlf", "false"], cwd=tmp_path, check=True)
+    (tmp_path / "mod.py").write_bytes(b"a = 1\nb = 2\nc = 3\n")
+    subprocess.run([*git, "add", "-A"], cwd=tmp_path, check=True)
+    subprocess.run([*git, "commit", "-qm", "base"], cwd=tmp_path, check=True)
+    (tmp_path / "mod.py").write_bytes(b"a = 1\r\nb = 20\r\nc = 3\r\n")
+    assert m.changed_lines(tmp_path) == {"mod.py": [[2, 2]]}
+
+
 def test_only_the_changed_lines_are_mutated_and_the_tree_is_restored(tmp_path, monkeypatch):
     # Line 2 is the change; line 3 is the original `return 1`, now in the changed function.
     # Cosmic Ray lists line 2's nine candidates first, so the limit must reach past them.
