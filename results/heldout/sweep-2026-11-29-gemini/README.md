@@ -37,8 +37,17 @@ from then on.
 |---|---|---|---|---|---|
 | 1 | 2026-11-29 | 1,200 | 60 graded | 1,205 | the budget |
 | 2 | 2026-11-30 13:40 | 1,400 | 61 graded, 1 breach, 4 refused (below) | 1,250 | a quota refusal, 15:17 |
+| 3 | 2026-12-01 22:41 | 1,100 | 3 graded | 49 | stopped by hand, 22:43 (below) |
+| 3b | 2026-12-01 22:45 | 1,000 | running | | |
 
 Logs: `E:\ep-gemini\sweep.log`, `sweep-2.log`, and one per later invocation.
+
+Invocation 3 ran in an editor session; it was stopped to move the sweep to a scheduled task
+(`E:\ep-gemini\run-windows.sh`, one invocation per window), so that closing the editor
+cannot kill a run. Only the driver was stopped, not its runs: the two in flight
+(`wheel-d7d625d4--ordinary--1` and `--instructed--1`) finished and graded on their own,
+without a per-slot driver log, their `result.json` the record. Invocation 3b, in the same
+quota window, has the 49 requests already used taken off its budget.
 
 ## Quota refusals the harness recorded as `host_failed` (2026-11-30)
 
