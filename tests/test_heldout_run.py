@@ -406,7 +406,7 @@ def test_a_gemini_run_that_never_reached_the_model_is_relaunched_and_the_attempt
     assert [r["slot"] for r in h.collect(tmp_path / "batch")] == protocol["slots"]
 
 
-# Antigravity 1.5.21's stderr on 2026-11-30; the host exited non-zero.
+# Antigravity 1.5.20's stderr on 2026-11-30; the host exited non-zero.
 QUOTA = ('error: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in '
          '3h23m24s.\nAGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached.",'
          '"status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true}\n')

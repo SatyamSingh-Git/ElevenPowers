@@ -16,11 +16,15 @@ Antigravity CLI 1.5.20, `gemini-4-hydrogen-medium`. Driver: `harness/sweep.py`.
 | closed-book breach (excluded) | 1 | 1 |
 | host_failed (final) | 0 | 1 |
 | resolved | 99 | 99 |
-| resolved without a verdict (survive control failed) | 1 | 1 |
+| resolved without a verdict (survive control failed; suite timed out) | 1 | 1 |
 | **VACUOUS among scored** | 1 / 98 (1%) | **0 / 98** |
 | resolved patches changing a test file | 99 | 99 |
 | mean model requests per graded run | 20.1 | 20.9 |
+| mean run seconds, as Antigravity reports them (`duration_seconds`) | 139.5 | 143.0 |
 | mean process seconds | 145.7 | 149.3 |
+
+The design asks for model seconds; Antigravity reports no model-only time, so its own run
+time, which includes the agent's commands, is given beside the process time.
 
 Primary (ordinary - instructed, two-sided Wilcoxon signed-rank over tasks of the VACUOUS
 share among resolved runs): **one task differs** (`pyjwt-5fde08a6`, ordinary 1 of 3), 33
@@ -29,18 +33,29 @@ tied, sign test p = 1.0. Task-clustered bootstrap (`effects.json`): +0.010, 95% 
 [0.00, +0.03]. 4,921 model requests in all, on the subscription; no dollar cost.
 
 By the reading fixed in advance, the instruction made no difference here, and the reason
-is the baseline: **with nothing added, Gemini in Antigravity wrote a test in every one of
-its 99 resolved runs**, and only one of them failed to pin the change. Sonnet left 79% of
+is the baseline: **with nothing added, Gemini in Antigravity changed a test file in every
+one of its 99 resolved runs**; 97 of them pinned the change, 1 was VACUOUS and 1 got no
+verdict. Sonnet left 79% of
 its resolved patches VACUOUS and Haiku 22%; the instruction took both to 0. Here there was
 nothing left for it to remove. Model and host are not separable in this design:
 Antigravity's own agent instructions may be what asks for the test.
 
-## Deviation: the host updated itself during the sweep
+## Deviations
+
+Two, neither touching how a run is graded:
+
+- **Three refused runs relabelled by hand.** The sealed harness recorded three runs that
+  never reached the model as `host_failed`; by the design's definition they are
+  `host_refused`, and they were kept and relaunched as such
+  ([below](#quota-refusals-the-harness-recorded-as-host_failed-2026-11-30)). The kept
+  attempts still carry the harness's label.
+- **The host updated itself during the sweep**, as follows.
 
 The design names Antigravity CLI 1.5.20; the CLI updates itself and was not pinned. Runs
 up to 2026-11-30 used 1.5.20, those of 2026-12-01 and 12-02 1.5.21, and the last 11
 (2026-12-11) 1.5.29: graded runs 60 / 53 / 6 in `ordinary` and 61 / 52 / 5 in
-`instructed`. Slots run replicate by replicate, so every task has runs on two versions,
+`instructed`. Slots run replicate by replicate, so every task has runs on two versions (34
+tasks) or three (6),
 and the two arms of a replicate ran on the same one in 118 of 120 pairs (the exceptions:
 `wheel-986a440c` replicate 1, its `ordinary` slot relaunched after a refusal, and
 `more-itertools-0e6acdf9` replicate 2, split by the pause between invocations 4 and 5). The
@@ -76,12 +91,16 @@ from then on.
 
 | invocation | launched | budget | runs ended | requests | ended by |
 |---|---|---|---|---|---|
-| 1 | 2026-11-29 | 1,200 | 60 graded | 1,205 | the budget |
+| 1 | 2026-11-29 | 1,200 | 60 graded | 1,222 | the budget |
 | 2 | 2026-11-30 13:40 | 1,400 | 61 graded, 1 breach, 4 refused (below) | 1,250 | a quota refusal, 15:17 |
 | 3 | 2026-12-01 22:41 | 1,100 | 3 graded | 49 | stopped by hand, 22:43 (below) |
-| 3b | 2026-12-01 22:45 | 1,000 | 52 graded | 1,012 | the budget |
-| 4 | 2026-12-02 03:48 | 1,100 | 50 graded, 1 breach | 1,116 | the budget |
+| 3b | 2026-12-01 22:45 | 1,000 | 52 graded | 1,026 | the budget |
+| 4 | 2026-12-02 03:48 | 1,100 | 50 graded, 1 breach | 1,130 | the budget |
 | 5 | 2026-12-11 19:09 | 1,100 | 11 graded | 244 | every slot launched |
+
+Requests are every run's, including the one still finishing when the driver stopped
+launching (the budget is checked before a launch, so it is overshot by up to one run per
+worker); they sum to the 4,921 above.
 
 Between 4 and 5 the scheduled task's process was ended while it waited for the next
 window (the laptop slept from 07:08 to 08:39 on 2026-12-02); no run was in flight.
@@ -94,8 +113,9 @@ Invocation 3 ran in an editor session; it was stopped to move the sweep to a sch
 (`E:\ep-gemini\run-windows.sh`, one invocation per window), so that closing the editor
 cannot kill a run. Only the driver was stopped, not its runs: the two in flight
 (`wheel-d7d625d4--ordinary--1` and `--instructed--1`) finished and graded on their own,
-without a per-slot driver log, their `result.json` the record. Invocation 3b, in the same
-quota window, has the 49 requests already used taken off its budget.
+without a per-slot driver log, their `result.json` the record. Invocation 3b ran in the
+same quota window, so it was given 1,000 rather than 1,100, leaving room for invocation
+3's runs (49 requests in the end).
 
 ## Quota refusals the harness recorded as `host_failed` (2026-11-30)
 

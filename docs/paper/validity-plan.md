@@ -13,7 +13,7 @@
 | T5 | the model may have seen the fixes | each task's commit date; the share of agent patches identical to the upstream change, per arm (*added*) | $0 | done (Sonnet), below |
 | T6 | small fixes only | the vacuity differences split at the median upstream fix size (*added*) | $0 | done (Sonnet), below |
 | T7 | the authors built one of the setups | sealed protocols and analysis pushed before runs (done); one fresh-context review of the analysis code against the records, told nothing of the conclusions | review only | done (Sonnet records), below |
-| T8 | one host, Python only | a second model family and host: Gemini 4 Hydrogen in Antigravity CLI, instruction against nothing ([design](../superpowers/specs/2026-11-29-heldout-gemini-design.md)); still Python only | quota only | done: the agent wrote a test in all 99 resolved runs unasked; VACUOUS 1 of 98 against 0 of 98, p = 1.0 ([result](../../results/heldout/sweep-2026-11-29-gemini/README.md)) |
+| T8 | one host, Python only | a second model family and host: Gemini 4 Hydrogen in Antigravity CLI, instruction against nothing ([design](../superpowers/specs/2026-11-29-heldout-gemini-design.md)); still Python only | quota only | done: the agent changed a test file in all 99 resolved runs unasked; VACUOUS 1 of 98 against 0 of 98, p = 1.0 ([result](../../results/heldout/sweep-2026-11-29-gemini/README.md)) |
 | T9 | the VACUOUS verdict may not be repeatable | the T4 re-grade is a second grading of every resolved run: agreement and Cohen's kappa, and the primaries without the least reliable tasks (*added*) | $0 | done (Sonnet, October), below |
 
 ## T2 design (fixed now)

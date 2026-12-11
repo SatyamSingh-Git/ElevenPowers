@@ -27,7 +27,7 @@ the instruction again took vacuity to 0% (Holm p = 0.035), but the baseline was 
 on both. On Haiku the difference is small enough that it is no longer significant once
 the four least repeatable tasks are left out. On a third model, from another family and
 host (Gemini 4 Hydrogen in Antigravity CLI, 240 sealed runs, nothing against the
-instruction), the agent wrote a test in every resolved run unasked: 1% of resolved patches
+instruction), the agent changed a test in every resolved run unasked: 1% of resolved patches
 were vacuous without the instruction, 0% with it, and there was no difference to find.
 
 ## 1. Introduction
@@ -216,9 +216,10 @@ after the model had answered.
 | **vacuous among resolved** | 1 of 98 (1%) | **0 of 98 (0%)** |
 | resolved patches changing a test file | 99 | 99 |
 
-One task differs (p = 1.0; bootstrap +0.01 [0.00, 0.03]); resolve rates are equal. With
-nothing added, Gemini in Antigravity wrote a test in every resolved run, and all but one
-pinned the change, so the instruction had nothing to remove. Model and host cannot be
+One task differs (p = 1.0; bootstrap +0.01 [0.00, 0.03]); the same number resolved in
+each. With nothing added, Gemini in Antigravity changed a test file in every resolved run,
+and 97 of the 99 pinned the change (1 vacuous, 1 without a verdict), so the instruction had
+nothing to remove. Model and host cannot be
 separated here: Antigravity's own agent instructions may be what asks for the test. Across
 the three, the baseline ran from 79% (Sonnet) through 22% (Haiku) to 1% (Gemini), and with
 the instruction no model left a resolved patch vacuous. The host updated itself during the
