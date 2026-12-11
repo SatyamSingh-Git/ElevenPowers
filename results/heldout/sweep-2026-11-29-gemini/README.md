@@ -6,7 +6,7 @@ The held-out instruction study on a second model family and host:
 Two arms, `ordinary` and `instructed` (`GEMINI.md`), 40 tasks × 3 replicates = 240 slots,
 Antigravity CLI 1.5.20, `gemini-4-hydrogen-medium`. Driver: `harness/sweep.py`.
 
-**Status: running.**
+**Status: running, 229 of 240 slots done (2026-12-11).**
 
 ## Before sealing
 
@@ -38,7 +38,11 @@ from then on.
 | 1 | 2026-11-29 | 1,200 | 60 graded | 1,205 | the budget |
 | 2 | 2026-11-30 13:40 | 1,400 | 61 graded, 1 breach, 4 refused (below) | 1,250 | a quota refusal, 15:17 |
 | 3 | 2026-12-01 22:41 | 1,100 | 3 graded | 49 | stopped by hand, 22:43 (below) |
-| 3b | 2026-12-01 22:45 | 1,000 | running | | |
+| 3b | 2026-12-01 22:45 | 1,000 | 52 graded | 1,012 | the budget |
+| 4 | 2026-12-02 03:48 | 1,100 | 50 graded, 1 breach | 1,116 | the budget |
+
+As of 2026-12-11: 226 of 240 graded, 2 breaches, 1 `host_failed`, 11 not yet launched (one
+more window).
 
 Logs: `E:\ep-gemini\sweep.log`, `sweep-2.log`, and one per later invocation.
 
