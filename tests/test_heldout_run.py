@@ -318,7 +318,7 @@ def test_a_haiku_batch_records_its_model_and_launches_it(tmp_path, monkeypatch):
         h.prepare(tmp_path / "other", corpus, model="claude-haiku-4")
 
 
-def _gemini(tmp_path, monkeypatch, steps=None, reported="gemini-4-hydrogen-medium", status="SUCCESS"):
+def _gemini(tmp_path, monkeypatch, steps=None, reported="gemini-4-hydrogen-medium", status="SUCCESS", code=0, stderr=""):
     """A sealed Gemini batch on one task, and a fake Antigravity host replaying the given steps."""
     from tests.test_subscription import AGY_RUN
     corpus, _ = _corpus(tmp_path)
@@ -341,7 +341,7 @@ def _gemini(tmp_path, monkeypatch, steps=None, reported="gemini-4-hydrogen-mediu
         init = {**AGY_RUN[0], "init": {**AGY_RUN[0]["init"], "model": reported}}
         result = {"event": "result", "result": {**AGY_RUN[-1]["result"], "status": status}}
         events = [init, *(AGY_RUN[1:-1] if steps is None else steps), result]
-        return SimpleNamespace(returncode=0, stdout="\n".join(json.dumps(e) for e in events), stderr="")
+        return SimpleNamespace(returncode=code, stdout="\n".join(json.dumps(e) for e in events), stderr=stderr)
     monkeypatch.setattr(h, "run", external)
     return protocol, calls
 
@@ -404,6 +404,25 @@ def test_a_gemini_run_that_never_reached_the_model_is_relaunched_and_the_attempt
     with pytest.raises(ValueError, match="never retry"):
         h.execute(tmp_path / "batch", slot, "fake-agy")
     assert [r["slot"] for r in h.collect(tmp_path / "batch")] == protocol["slots"]
+
+
+# Antigravity 1.5.21's stderr on 2026-11-30; the host exited non-zero.
+QUOTA = ('error: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in '
+         '3h23m24s.\nAGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Individual quota reached.",'
+         '"status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":true}\n')
+
+
+def test_a_quota_refusal_that_exits_non_zero_is_still_a_refusal(tmp_path, monkeypatch):
+    # Three runs of the sealed Gemini sweep never reached the model and were recorded
+    # host_failed, because only an exit of 0 was tested for a refusal.
+    protocol, _ = _gemini(tmp_path, monkeypatch, steps=[], status="ERROR", code=1, stderr=QUOTA)
+    assert h.execute(tmp_path / "batch", protocol["slots"][0], "fake-agy")["state"] == "host_refused"
+
+
+def test_a_run_cut_off_after_the_model_answered_stays_failed(tmp_path, monkeypatch):
+    protocol, _ = _gemini(tmp_path, monkeypatch, status="ERROR", code=1, stderr=QUOTA)
+    record = h.execute(tmp_path / "batch", protocol["slots"][0], "fake-agy")
+    assert record["state"] == "host_failed" and record["observation"]["requests"]
 
 
 def test_a_gemini_run_reporting_another_model_is_unqualified(tmp_path, monkeypatch):

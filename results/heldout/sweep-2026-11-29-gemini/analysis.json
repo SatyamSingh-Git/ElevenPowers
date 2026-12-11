@@ -1,0 +1,50 @@
+{
+  "runs": {
+    "scheduled": 240,
+    "graded": 237,
+    "incomplete": 3
+  },
+  "tasks": 40,
+  "primary": {
+    "ordinary - instructed": {
+      "test": "two-sided Wilcoxon signed-rank over tasks, ordinary - instructed vacuous fraction",
+      "differences": {
+        "pyjwt-5fde08a6": 0.3333333333333333
+      },
+      "tied": 33,
+      "dropped_unresolved": 6,
+      "p": 1.0,
+      "resolve": {
+        "instructed_better": 2,
+        "ordinary_better": 2,
+        "tied": 36,
+        "p": 1.0
+      },
+      "holm_p": 1.0
+    }
+  },
+  "secondary": {
+    "resolved_changing_a_test": {
+      "ordinary": {
+        "resolved": 99,
+        "changing_a_test": 99
+      },
+      "instructed": {
+        "resolved": 99,
+        "changing_a_test": 99
+      }
+    },
+    "mean_seconds": {
+      "ordinary": 145.66471428571427,
+      "instructed": 149.29483050847458
+    },
+    "mean_requests": {
+      "ordinary": 20.07563025210084,
+      "instructed": 20.889830508474578
+    },
+    "total_cost": {
+      "ordinary": 0,
+      "instructed": 0
+    }
+  }
+}

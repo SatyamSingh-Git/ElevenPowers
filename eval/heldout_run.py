@@ -266,8 +266,9 @@ def execute(batch, slot, executable):
         record['observation'] = subscription.observation(host, output, diagnostic)
         commands = [line for name, line in tools if name == 'run_command']
         reaching = [name for name, _ in tools if name in AGY_REACHING or name.startswith('browser_')]
-        if state == 'returned' and not record['observation']['requests']:
+        if state in ('returned', 'host_failed') and not record['observation']['requests']:
             # No model response at all, a quota refusal for one: nothing to grade, and the slot runs again.
+            # Antigravity exits non-zero on a quota refusal, so the exit code cannot decide it.
             record['state'] = 'host_refused'
             _write(folder / 'result.json', record)
             return record

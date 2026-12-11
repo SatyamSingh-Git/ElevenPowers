@@ -1,0 +1,9 @@
+{
+ "ordinary - instructed": {
+  "difference": 0.01020408163265306,
+  "low": 0.0,
+  "high": 0.03260869565217391,
+  "tasks": 40
+ },
+ "method": "eval.heldout_effects.bootstrap, task-clustered, its default resamples and seed"
+}

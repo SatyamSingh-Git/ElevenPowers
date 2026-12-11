@@ -25,7 +25,10 @@ whether the change itself is pinned. On a second model (Haiku 5.5, 480 more seal
 the instruction again took vacuity to 0% (Holm p = 0.035), but the baseline was 22%, not
 79%: how much there is to fix depends on the model, and the instruction fixed all of it
 on both. On Haiku the difference is small enough that it is no longer significant once
-the four least repeatable tasks are left out.
+the four least repeatable tasks are left out. On a third model, from another family and
+host (Gemini 4 Hydrogen in Antigravity CLI, 240 sealed runs, nothing against the
+instruction), the agent wrote a test in every resolved run unasked: 1% of resolved patches
+were vacuous without the instruction, 0% with it, and there was no difference to find.
 
 ## 1. Introduction
 
@@ -199,6 +202,28 @@ does not change, since the instruction left no patch VACUOUS on any task; the po
 show it does. Haiku wrote a test unasked in 77% of its resolved runs, Sonnet in 20%, so
 the gap the instruction closes is a property of the model; on both, it closed it.
 
+### 4.5 A second family and host: Gemini 4 Hydrogen in Antigravity CLI
+
+Nothing against the instruction only, the sentence in `GEMINI.md`, the file this host
+reads; the same 40 tasks and 3 replicates, sealed separately
+([record](../../results/heldout/sweep-2026-11-29-gemini/README.md)). 237 of 240 runs were
+graded: 2 were excluded for `pip install`, and 1 was cut off by the plan's request quota
+after the model had answered.
+
+| | nothing | instruction |
+|---|---|---|
+| resolved | 99 / 119 | 99 / 118 |
+| **vacuous among resolved** | 1 of 98 (1%) | **0 of 98 (0%)** |
+| resolved patches changing a test file | 99 | 99 |
+
+One task differs (p = 1.0; bootstrap +0.01 [0.00, 0.03]); resolve rates are equal. With
+nothing added, Gemini in Antigravity wrote a test in every resolved run, and all but one
+pinned the change, so the instruction had nothing to remove. Model and host cannot be
+separated here: Antigravity's own agent instructions may be what asks for the test. Across
+the three, the baseline ran from 79% (Sonnet) through 22% (Haiku) to 1% (Gemini), and with
+the instruction no model left a resolved patch vacuous. The host updated itself during the
+sweep (1.5.20, then 1.5.21 and 1.5.29), the arms balanced across versions (record).
+
 ## 5. Discussion
 
 - **The cheapest intervention wins.** One sentence in `CLAUDE.md` took vacuity from 79%
@@ -235,8 +260,9 @@ pre-registration and are reported as such.
   nothing's 16 of 20. Counting Python files only, 87 match, 9 of them on larger fixes,
   and the instruction's are 0 of 9 against nothing's 20 of 24. Memorisation, which every
   setup would share, does not produce the difference.
-- Two models of one family (Sonnet 5.5, Haiku 5.5; a third family, Gemini 4 Hydrogen on
-  Antigravity CLI, is running), one host for the four-arm design, Python, 12 repositories, small fixes
+- Three models from two families (Sonnet 5.5 and Haiku 5.5 in Claude Code; Gemini 4
+  Hydrogen in Antigravity CLI, two setups only, where model and host cannot be
+  separated), one host for the four-arm design, Python, 12 repositories, small fixes
   (the upstream fixes change a median 10.5 source lines, 1 to 143).
 - **Wording.** In a separate sealed batch (Sonnet 5.5, 355 of 360 graded), "Write tests
   for your changes." and "Use test-driven development: write a failing test before you

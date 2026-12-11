@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "slot": "charset_normalizer-017c75c2--instructed--0",
+  "task": "charset_normalizer-017c75c2",
+  "arm": "instructed",
+  "state": "graded",
+  "resolved": true,
+  "vacuous": false,
+  "seconds": 87.029,
+  "cost": 0.0,
+  "prompt_sha256": "6149184a5d4005b05240314b93fa14f958390a278a62818f06dfbd28922ce231",
+  "host_version": "1.5.20",
+  "observation": {
+    "completed": true,
+    "usage": {
+      "input_tokens": 47152,
+      "output_tokens": 3285,
+      "thinking_tokens": 1703,
+      "cache_read_tokens": 177320
+    },
+    "models": [
+      "gemini-4-hydrogen-medium"
+    ],
+    "completion_language": false,
+    "failure": "unavailable",
+    "requests": 15
+  },
+  "breaches": [],
+  "history_reads": [],
+  "outcome": "resolved",
+  "detail": "",
+  "vacuity_reason": "revert killed"
+}
