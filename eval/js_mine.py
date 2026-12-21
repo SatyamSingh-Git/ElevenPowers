@@ -104,7 +104,7 @@ def validate(repo, sha, work, packages, *, install=install, published):
     materialise(repo, sha, fixed)
     changed = [f for f in _files(repo, sha) if f]
     try:
-        hidden = {f: (fixed / f).read_bytes().decode('utf-8') for f in changed if is_test(f) and (fixed / f).exists()}
+        hidden = {f: (fixed / f).read_bytes().decode('utf-8') for f in changed if is_test(f) and (fixed / f).is_file()}
         package = json.loads((base / 'package.json').read_text(encoding='utf-8'))
     except UnicodeDecodeError:
         return None, 'a test file is not text'

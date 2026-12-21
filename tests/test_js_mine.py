@@ -150,3 +150,12 @@ def test_a_parent_suite_that_cannot_finish_is_raised_so_the_sampler_skips_the_re
     with pytest.raises(subprocess.TimeoutExpired):
         _validate(tmp_path, hangs, FIX)
     assert not (tmp_path / "packages").exists()
+
+
+def test_a_submodule_moved_inside_the_test_folder_is_not_read_as_a_test_file(tmp_path):
+    root, sha = _repo(tmp_path, PARENT, FIX)
+    _git(root, "update-index", "--add", "--cacheinfo", f"160000,{sha},test/suite")
+    _git(root, "commit", "-q", "--amend", "-m", "change 1")
+    task, reason = m.validate(root, _git(root, "rev-parse", "HEAD"), tmp_path / "work", tmp_path / "packages",
+                              install=_install, published={})
+    assert reason == "kept" and list(task["hidden_files"]) == ["test/a.js"]
