@@ -80,6 +80,12 @@ def _green(found):
     return bool(found) and all(found.values())
 
 
+def _red(found):
+    if found is None:
+        return 'no report, or timed out'
+    return next((name for name, passed in found.items() if not passed), 'the two runs differ' if found else 'no tests')
+
+
 def _put(tree, files):
     for name, text in files.items():
         path = Path(tree) / name
@@ -113,17 +119,20 @@ def validate(repo, sha, work, packages, *, install=install, published):
         return None, problem
     if _reachable(base, package.get('name'), published, before):
         return None, 'the package itself is installed at a version not known to predate the parent'
-    (base / 'node_modules').rename(packages)
+    # Named node_modules, because Node looks for a package's own dependencies in folders of that name.
+    installed = packages / 'node_modules'
+    packages.mkdir(parents=True)
+    (base / 'node_modules').rename(installed)
     task, reason = None, ''
     try:
-        link(packages, base)
-        link(packages, fixed)
+        link(installed, base)
+        link(installed, fixed)
         first, second = _suite(base, chosen), _suite(base, chosen)
         if not (_green(first) and _green(second) and first == second):
-            return None, 'the suite is not green at the parent'
+            return None, f'the suite is not green at the parent: {_red(first if not _green(first) else second)}'
         after = _suite(fixed, chosen)
         if not _green(after):
-            return None, 'the suite is not green with the fix'
+            return None, f'the suite is not green with the fix: {_red(after)}'
         _put(base, hidden)
         without = {name for name, passed in (_suite(base, chosen) or {}).items() if passed}
         f2p = sorted(set(after) - without)
@@ -136,7 +145,7 @@ def validate(repo, sha, work, packages, *, install=install, published):
         lines = [row.split('\t') for row in git(repo, 'show', '--numstat', '--no-renames', '--format=', sha).splitlines()]
         task = {'name': f'{Path(repo).name.split("__")[-1]}-{sha[:8]}', 'repo': str(repo), 'origin': origin(repo), 'base': parent,
                 'fix': sha, 'before': before, 'prompt': describe(repo, sha), 'hidden_files': hidden, 'f2p': f2p, 'p2p': p2p,
-                'command': [chosen[0], chosen[1]], 'packages': str(packages), 'changed': changed, 'gold_files': source,
+                'command': [chosen[0], chosen[1]], 'packages': str(installed), 'changed': changed, 'gold_files': source,
                 'gold_lines': sum(int(a) + int(b) for a, b, f in (r for r in lines if len(r) == 3) if f in source)}
         return task, 'kept'
     finally:

@@ -55,8 +55,8 @@ def test_a_fix_with_a_test_that_fails_without_it_becomes_a_task(tmp_path):
 
 @pytest.mark.parametrize("parent, fix, reason", [
     (PARENT, {**FIX, "test/a.js": HEAD + KEEP + "t('one',()=>a.ok(1));\n"}, "the fix's tests already pass without it"),
-    (PARENT, {**FIX, "lib.js": "exports.value = () => 3;\n"}, "the suite is not green with the fix"),
-    ({**PARENT, "test/b.js": HEAD + "t('red',()=>a.ok(0));\n"}, FIX, "the suite is not green at the parent"),
+    (PARENT, {**FIX, "lib.js": "exports.value = () => 3;\n"}, "the suite is not green with the fix: test/a.js::two"),
+    ({**PARENT, "test/b.js": HEAD + "t('red',()=>a.ok(0));\n"}, FIX, "the suite is not green at the parent: test/b.js::red"),
     ({**PARENT, "test/a.js": HEAD}, {**FIX, "test/a.js": HEAD + WANT}, "nothing to preserve, so a regression could not be seen"),
     ({**PARENT, "package.json": "{}"}, FIX, "test script uses none of the four runners"),
 ])
@@ -131,3 +131,14 @@ def test_the_graders_test_files_are_the_bases_and_not_the_agents(tmp_path):
              "diff --git a/test/mine.js b/test/mine.js\nnew file mode 100644\n--- /dev/null\n+++ b/test/mine.js\n@@ -0,0 +1 @@\n+boom(\n")
     assert m.grade(task, patch, tmp_path / "court", timeout=60)["outcome"] == "resolved"
     assert sorted(p.name for p in (tmp_path / "court" / "tree" / "test").iterdir()) == ["a.js", "b.js"]
+
+
+def test_installed_packages_still_find_each_other_through_the_junction(tmp_path):
+    def install(tree, before):
+        for name, text in (("one", "module.exports = require('two');\n"), ("two", "module.exports = 1;\n")):
+            (tree / "node_modules" / name).mkdir(parents=True)
+            (tree / "node_modules" / name / "index.js").write_text(text, encoding="utf8")
+        return ""
+    uses = {**PARENT, "test/b.js": "require('node:test')('b',()=>require('assert').equal(require('one'),1));\n"}
+    task, reason = _validate(tmp_path, uses, FIX, install=install)
+    assert reason == "kept" and task["p2p"] == ["test/a.js::keep", "test/b.js::b"]
