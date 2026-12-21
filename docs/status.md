@@ -1,5 +1,19 @@
 # Current delivery status
 
+**2026-12-11 — Measured: how much there is to pin depends on the model.**
+- **Study:** three more sealed batches on the same 40 held-out tasks: the four setups on
+  Haiku 5.5, three wordings of the instruction on Sonnet 5.5, and nothing against the
+  instruction on Gemini 4 Hydrogen in Antigravity CLI.
+- **Result:** with nothing added, VACUOUS among scored patches was 22% on Haiku and 1% on
+  Gemini, against Sonnet's 79%; with the instruction, 0% on all three. Haiku's difference
+  is significant (Holm p = 0.035) but not without the four uvicorn tasks (0.10); Gemini
+  had nothing to reduce (p = 1.0). The instruction's exact wording did not matter.
+- **Bound:** on Gemini, model and host cannot be separated; all tasks are Python.
+- **Records:** [Haiku](../results/heldout/sweep-2026-11-29-haiku/README.md),
+  [wordings](../results/heldout/sweep-2026-11-29-wording/README.md),
+  [Gemini](../results/heldout/sweep-2026-11-29-gemini/README.md),
+  [paper draft](paper/draft.md).
+
 **2026-11-26 — Measured: one line of instruction pins changes better than ElevenPowers.**
 - **Study:** pre-registered, 480 sealed runs on the 40 held-out tasks (Sonnet 5.5,
   medium): nothing, `CLAUDE.md` saying "Add a test that fails without your
@@ -14,7 +28,7 @@
 - **Follow-ups, 2026-11-28, no model:** the tests pin behaviour, not the agent's
   code: 183 of the instruction's 186 pinning tests pass on the upstream fix
   (`eval/heldout_transfer.py`). Mutation score on the changed lines barely separates
-  the arms (73-88%, no pair significant): 75% of mutants die even on vacuous patches
+  the arms (74-88%, no pair significant): 75% of mutants die even on vacuous patches
   (`eval/heldout_mutation.py`). Paper draft: [docs/paper/draft.md](paper/draft.md).
 
 **2026-11-26 — Java changes get test strength, through PIT.**
@@ -1000,7 +1014,7 @@ incidents are still to be added. See [field report](field/2026-10-real-project.m
 On 40 independently sourced tasks from 12 Python repositories (Sonnet 5.5 medium,
 240 sealed never-retried runs, analysis committed before any run), resolved
 patches were VACUOUS in 74 of 88 ordinary runs (84%) and 33 of 89 assisted runs
-(37%). Primary: per-task Wilcoxon signed-rank, p = 0.00016; assisted lower on 17
+(37%). Primary: per-task Wilcoxon signed-rank, p = 0.00017; assisted lower on 17
 tasks, ordinary on 1, 13 tied, 9 dropped. Resolve rates did not differ (p = 0.625);
 assisted took about 3.1x the model time and 1.4x the cost. One model, one host,
 Python only, small fixes and stated frame limits: not a population estimate, and

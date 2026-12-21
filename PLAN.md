@@ -95,7 +95,7 @@ See [journey 90](journey/90-nothing-better-was-left-behind.md).
 On 40 independently sourced tasks from 12 Python repositories (Sonnet 5.5 medium,
 240 sealed never-retried runs, analysis committed before any run), resolved
 patches were VACUOUS in 74 of 88 ordinary runs (84%) and 33 of 89 assisted runs
-(37%). Primary: per-task Wilcoxon signed-rank, p = 0.00016; assisted lower on 17
+(37%). Primary: per-task Wilcoxon signed-rank, p = 0.00017; assisted lower on 17
 tasks, ordinary on 1, 13 tied, 9 dropped. Resolve rates did not differ (p = 0.625);
 assisted took about 3.1x the model time and 1.4x the cost. One model, one host,
 Python only, small fixes and stated frame limits: not a population estimate, and
@@ -876,7 +876,7 @@ measured here to be hard to do by instruction, and the evidence points at a
 reviewer reading the unpinned lines rather than an agent being told to kill
 them. **Replicated on held-out code, 2026-10-23:** on 40 independently sourced
 tasks, an installed ElevenPowers at the default `guide` profile cut VACUOUS
-resolved patches from 84% to 37% (per-task signed-rank p = 0.00016) with no
+resolved patches from 84% to 37% (per-task signed-rank p = 0.00017) with no
 change in resolve rate, and again through whether a test is written at all:
 106 of the 107 VACUOUS patches carried no test file
 (`results/heldout/sweep-2026-10-22/`).
@@ -1996,7 +1996,8 @@ which inputs.
 
 **Measured so far**
 - **Held-out sweep, 2026-10-22.** VACUOUS among resolved patches fell from
-  84% to 37% (p = 0.00016), with resolve rates unchanged
+  84% to 37% (p = 0.00017, corrected from 0.00016 once an unscored
+  run was left out), with resolve rates unchanged
   ([results](results/heldout/sweep-2026-10-22/README.md)). The mechanism was
   whether a test is written at all.
   - **Its bound:** plain Claude Code against Claude Code with ElevenPowers.
@@ -2007,6 +2008,15 @@ which inputs.
     October's effect replicates (Holm p = 0.0047,
     corrected from 0.0053 by the T7 audit: tied ranks); resolve unchanged in every
     pair ([results](results/heldout/sweep-2026-11-26-four/README.md)).
+  - **Three more sealed batches, 2026-11-29 to 12-11,** same 40 tasks. VACUOUS among
+    scored patches with nothing added, then with the instruction: Haiku 5.5 22% to 0%
+    (Holm p = 0.035, but 0.10 without the four uvicorn tasks;
+    [results](results/heldout/sweep-2026-11-29-haiku/README.md)); Gemini 4 Hydrogen in
+    Antigravity CLI 1% to 0% (p = 1.0; it changed a test file in every resolved run
+    unasked; [results](results/heldout/sweep-2026-11-29-gemini/README.md)). Two other
+    wordings on Sonnet did what the original did
+    ([results](results/heldout/sweep-2026-11-29-wording/README.md)). How much there is
+    to reduce depends on the model, and may depend on its host.
   - **On the multi-stage cases a superpowers user has nothing to reduce** (v3 snapshots,
     2026-11-01, $0, pre-registered). Superpowers alone left 1 VACUOUS
     stage of 475 resolved, against 0 of 472 with ElevenPowers; 11 of 12

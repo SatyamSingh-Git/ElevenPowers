@@ -18,7 +18,7 @@ beat the runtime check on every task where they differed (Holm-adjusted p = 0.00
 and the skill system did nothing on these single requests. The instruction's tests are
 not tuned to the agent's own code: 183 of its 186 pinning tests also pass on the
 upstream maintainers' fix, which the agent never saw. Mutation score on the changed
-lines, by contrast, barely separates the setups (73% to 88%, no pair significant): it
+lines, by contrast, barely separates the setups (74% to 88%, no pair significant): it
 killed 75% of mutants even on vacuous patches, because small mutations break behaviour
 the existing suite already checks. Undoing the whole change is the measure that sees
 whether the change itself is pinned. On a second model (Haiku 5.5, 480 more sealed runs)
@@ -285,7 +285,7 @@ pre-registration and are reported as such.
   (the upstream fixes change a median 10.5 source lines, 1 to 143).
 - **Wording.** In a separate sealed batch (Sonnet 5.5, 355 of 360 graded), "Write tests
   for your changes." and "Use test-driven development: write a failing test before you
-  change the code." each did what the original sentence did: 0 of 85 and 1 of 82 resolved
+  change the code." each did what the original sentence did: 0 of 84 and 1 of 80 scored
   patches VACUOUS against 0 of 77 (Holm p = 1.0 for both pairs), resolve unchanged. Any
   sentence asking for a test closed the gap; the precise wording did not matter.
 - **Repeatability.** Every resolved run was graded a second time on a fresh base tree:
