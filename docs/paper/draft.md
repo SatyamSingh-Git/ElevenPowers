@@ -47,8 +47,11 @@ revert probe (Section 3.3) and ask three questions:
 - **RQ3.** How much of each changed line do the tests pin, by mutation score?
 
 Contributions: a pre-registered four-arm comparison on independently sourced tasks;
-the finding that a one-line instruction removes vacuity entirely while a skill system
-and a runtime check do not; a test-transfer check showing the instruction's tests
+the finding that on Sonnet 5.5 a one-line instruction removes vacuity entirely while a
+skill system and a runtime check do not; three further sealed batches (a second model, two
+other wordings, and a second model family and host) showing that the instruction's effect
+holds wherever there is vacuity to remove, and that how much there is differs widely by
+model; a test-transfer check showing the instruction's tests
 describe behaviour; and every protocol, record and analysis script, sealed before the
 runs.
 
@@ -118,6 +121,17 @@ of the per-task vacuous fraction among resolved runs (zero differences dropped, 
 approximation with tie and continuity corrections, which is conservative at these task
 counts), Holm-adjusted together. The
 design, the analysis code and the sealed protocol were pushed before the first run.
+
+### 3.5 Later batches
+
+Three more batches use the same 40 tasks, 3 replicates, grading and never-retry rule, each
+with its own design pushed and protocol sealed before its runs: the four setups on Haiku
+5.5 (480 slots, Section 4.4); three wordings of the instruction on Sonnet 5.5 (360 slots,
+Section 6); and nothing against the instruction on Gemini 4 Hydrogen in Antigravity CLI (240
+slots, Section 4.5). The Gemini design allows one kind of relaunch, fixed in advance: a run
+the host refused before the model answered at all. Three quota refusals were relaunched
+under it, their first attempts kept; the harness had labelled them failures, and they were
+relabelled by hand to match the design. Batches are compared descriptively, never pooled.
 
 ## 4. Results
 
@@ -230,6 +244,10 @@ sweep (1.5.20, then 1.5.21 and 1.5.29), the arms balanced across versions (recor
 - **The cheapest intervention wins.** One sentence in `CLAUDE.md` took vacuity from 79%
   to 0%, at 32% more model time (22.3 s against 16.9 s) and no change in resolve rate,
   and its tests describe behaviour the maintainers' fix shares.
+- **How much there is to fix depends on the model.** With nothing added, 79% of Sonnet's
+  resolved patches were vacuous, 22% of Haiku's, and 1% of Gemini's in its own host. The
+  instruction is worth its cost where the baseline is high, and one cheap measurement of
+  the baseline says whether it is.
 - **A skill system that is loaded is not a skill system that is used.** Superpowers'
   skills loaded in every run; on small single requests the agent mostly did not invoke
   them, and vacuity matched having nothing.
