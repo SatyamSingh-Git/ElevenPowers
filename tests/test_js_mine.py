@@ -142,3 +142,11 @@ def test_installed_packages_still_find_each_other_through_the_junction(tmp_path)
     uses = {**PARENT, "test/b.js": "require('node:test')('b',()=>require('assert').equal(require('one'),1));\n"}
     task, reason = _validate(tmp_path, uses, FIX, install=install)
     assert reason == "kept" and task["p2p"] == ["test/a.js::keep", "test/b.js::b"]
+
+
+def test_a_parent_suite_that_cannot_finish_is_raised_so_the_sampler_skips_the_repository(tmp_path, monkeypatch):
+    monkeypatch.setattr(m, "SUITE", 5)
+    hangs = {**PARENT, "test/b.js": "for (;;);\n"}
+    with pytest.raises(subprocess.TimeoutExpired):
+        _validate(tmp_path, hangs, FIX)
+    assert not (tmp_path / "packages").exists()

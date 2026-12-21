@@ -111,3 +111,10 @@ Java was not costed: Maven is not installed here.
 Sonnet's four-arm runs averaged about $0.08 to $0.09, so about **$20 to $25** on the
 subscription, and 3 to 4 hours for the sweep at two workers. JavaScript runs may differ; the
 check batch gives the first real figure, and the estimate is restated before the sweep.
+
+## Deviations
+
+- **2026-12-21, during mining, at 29 tasks.** The rule above does not say what happens when a
+  suite cannot finish. As in the Python study, a repository is now skipped once a parent
+  commit's suite exceeds the 120 s limit, instead of trying its remaining commits. Prompted by
+  undici (212 candidates), before any of its results were seen.

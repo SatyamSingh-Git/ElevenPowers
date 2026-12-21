@@ -127,7 +127,8 @@ def validate(repo, sha, work, packages, *, install=install, published):
     try:
         link(installed, base)
         link(installed, fixed)
-        first = _suite(base, chosen)
+        # Raised, not a reason: a suite that cannot finish once never will, and the sampler skips the repository.
+        first = tests(base, chosen, timeout=SUITE)
         again = _suite(base, chosen) if _green(first) else first
         if not _green(again) or again != first:
             return None, f'the suite is not green at the parent: {_red(again)}'
