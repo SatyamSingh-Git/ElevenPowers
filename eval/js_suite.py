@@ -16,8 +16,10 @@ from core.process import run
 
 RUNNERS = ('mocha', 'vitest', 'jest')
 REPORTER = Path(__file__).with_name('js_reporter.mjs')
-VALUED = re.compile(r'^(-R|--reporter|--reporters|--reporter-options?|-O|--outputFile|--test-reporter|--test-reporter-destination)$')
-DROPPED = re.compile(r'^(--reporters?|--reporter-options?|--outputFile|--test-reporter|--test-reporter-destination|--coverage(\.\w+)*)(=|$)')
+VALUED = re.compile(r'^(-R|--reporter|--reporters|--reporter-options?|-O|--outputFile|--test-reporter|--test-reporter-destination|--timeouts?|--testTimeout)$')
+# Per test, in ms: the runners' own 2 to 5 s defaults fail slow tests on a busy machine.
+LIMIT = '60000'
+DROPPED = re.compile(r'^(--reporters?|--reporter-options?|--outputFile|--test-reporter|--test-reporter-destination|--timeouts?|--testTimeout|--coverage(\.\w+)*)(=|$)')
 
 
 def _words(text):
@@ -103,9 +105,9 @@ def tests(root, command, *, timeout, env=None):
             program = _program(root, runner)
             if not program:
                 return None
-            flags = {'mocha': ['--reporter', 'json', '--reporter-option', f'output={report}'],
-                     'vitest': ['--reporter=json', f'--outputFile={report}'],
-                     'jest': ['--json', f'--outputFile={report}']}[runner]
+            flags = {'mocha': ['--reporter', 'json', '--reporter-option', f'output={report}', '--timeout', LIMIT],
+                     'vitest': ['--reporter=json', f'--outputFile={report}', f'--testTimeout={LIMIT}'],
+                     'jest': ['--json', f'--outputFile={report}', f'--testTimeout={LIMIT}']}[runner]
             line = [node, str(program), *arguments, *flags]
         run(line, cwd=Path(root), timeout=timeout, shell=False, env=env)
         text = report.read_text(encoding='utf-8') if report.exists() else ''

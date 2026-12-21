@@ -22,6 +22,8 @@ def _package(script, **more):
     ("vitest run --dir src", ("vitest", ["run", "--dir", "src"])),
     ("jest --coverage --config 'a b.json'", ("jest", ["--config", "a b.json"])),
     ("node --import tsx --test --test-reporter=spec 'test/*.ts'", ("node", ["--import", "tsx", "--test", "test/*.ts"])),
+    ("mocha --timeout 5000 --bail", ("mocha", ["--bail"])),
+    ("jest --testTimeout=1000 -t name", ("jest", ["-t", "name"])),
     ("npm run lint && npm run unit", ("mocha", ["x"])),
     ("node test.js", None),
     ("tape test/*.js", None),
@@ -73,3 +75,21 @@ def test_a_runner_that_stops_before_reporting_gives_none(tmp_path):
 
 def test_a_runner_the_project_has_not_installed_gives_none(tmp_path):
     assert s.tests(tmp_path, ("mocha", []), timeout=60) is None
+
+
+@needs_node
+@pytest.mark.parametrize("runner, flag, report", [
+    ("mocha", "--timeout,60000", {"passes": [{"file": "a.js", "fullTitle": "ran"}], "failures": []}),
+    ("vitest", "--testTimeout=60000", {"testResults": [{"name": "a.js", "status": "passed", "assertionResults": [
+        {"fullName": "ran", "status": "passed"}]}]}),
+    ("jest", "--testTimeout=60000", {"testResults": [{"name": "a.js", "status": "passed", "assertionResults": [
+        {"fullName": "ran", "status": "passed"}]}]})])
+def test_each_runner_is_given_a_minute_per_test(tmp_path, runner, flag, report):
+    # The defaults, 2 to 5 s, failed a sound test on a busy machine. This runner reports only if given the limit.
+    home = tmp_path / "node_modules" / runner
+    home.mkdir(parents=True)
+    (home / "package.json").write_text(json.dumps({"bin": {runner: "bin.js"}}), encoding="utf8")
+    (home / "bin.js").write_text(
+        "const a=process.argv.slice(2).join(',');const out=a.match(/(?:output|--outputFile)=([^,]+)/)[1];"
+        f"if(a.includes({json.dumps(flag)}))require('fs').writeFileSync(out,{json.dumps(json.dumps(report))});", encoding="utf8")
+    assert s.tests(tmp_path, (runner, []), timeout=60) == {"a.js::ran": True}
