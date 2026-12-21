@@ -285,9 +285,20 @@ pre-registration and are reported as such.
 
 ## 7. Availability
 
-Design: `docs/superpowers/specs/2026-11-26-heldout-four-arms-design.md`. Protocol, records,
-analysis: `results/heldout/sweep-2026-11-26-four/`. Code: `eval/heldout_run.py`,
-`eval/heldout_analyse.py`, `eval/heldout_transfer.py`, `eval/heldout_mutation.py`.
+Designs are in `docs/superpowers/specs/`, each pushed before its runs; collected records and
+analyses are in `results/heldout/`:
+
+| study | design | records |
+|---|---|---|
+| four setups, Sonnet 5.5 | `2026-11-26-heldout-four-arms-design.md` | `sweep-2026-11-26-four/` |
+| four setups, Haiku 5.5 | `2026-11-29-heldout-four-arms-haiku-design.md` | `sweep-2026-11-29-haiku/` |
+| three wordings, Sonnet 5.5 | `2026-11-29-heldout-wording-design.md` | `sweep-2026-11-29-wording/` |
+| two setups, Gemini 4 Hydrogen | `2026-11-29-heldout-gemini-design.md` | `sweep-2026-11-29-gemini/` |
+
+Code: `eval/heldout_run.py` (runs and grading), `eval/heldout_analyse.py`,
+`eval/heldout_effects.py`, `eval/heldout_regrade.py`, `eval/heldout_transfer.py`,
+`eval/heldout_mutation.py`. Per-run transcripts and patches are kept locally, not in the
+repository.
 
 ## References
 
