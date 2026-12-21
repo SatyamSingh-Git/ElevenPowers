@@ -419,6 +419,18 @@ def test_a_quota_refusal_that_exits_non_zero_is_still_a_refusal(tmp_path, monkey
     assert h.execute(tmp_path / "batch", protocol["slots"][0], "fake-agy")["state"] == "host_refused"
 
 
+def test_each_refused_attempt_keeps_its_driver_log_and_the_next_number(tmp_path, monkeypatch):
+    # The driver writes <slot>.log beside the slot, so a relaunch would overwrite the refusal's.
+    protocol, _ = _gemini(tmp_path, monkeypatch, steps=[], status="ERROR", code=1, stderr=QUOTA)
+    slot, batch = protocol["slots"][0], tmp_path / "batch"
+    for n in range(3):
+        assert h.execute(batch, slot, "fake-agy")["state"] == "host_refused"
+        (batch / f"{slot}.log").write_text(f"attempt {n}", encoding="utf8")
+    kept = sorted(p.name for p in batch.glob(f"{slot}.refused-*"))
+    assert kept == [f"{slot}.refused-{n}{end}" for n in (0, 1) for end in ("", ".log")]
+    assert [(batch / f"{slot}.refused-{n}.log").read_text(encoding="utf8") for n in (0, 1)] == ["attempt 0", "attempt 1"]
+
+
 def test_a_run_cut_off_after_the_model_answered_stays_failed(tmp_path, monkeypatch):
     protocol, _ = _gemini(tmp_path, monkeypatch, status="ERROR", code=1, stderr=QUOTA)
     record = h.execute(tmp_path / "batch", protocol["slots"][0], "fake-agy")

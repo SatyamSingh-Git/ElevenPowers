@@ -194,7 +194,11 @@ def execute(batch, slot, executable):
         if _read(folder / 'result.json').get('state') != 'host_refused':
             raise ValueError('attempt already exists; never retry launched slots')
         # The Gemini design: a slot that never reached the model runs again, its attempt kept beside it.
-        folder.rename(root / f'{slot}.refused-{len(list(root.glob(slot + ".refused-*")))}')
+        kept = f'{slot}.refused-{sum(p.is_dir() for p in root.glob(slot + ".refused-*"))}'
+        folder.rename(root / kept)
+        log = root / f'{slot}.log'
+        if log.exists():
+            log.rename(root / f'{kept}.log')
     protocol, task, arm = verify(root, slot)
     host = protocol['host']
     if host == 'antigravity':
