@@ -1,7 +1,7 @@
 # The instruction on JavaScript and TypeScript: design
 
-> **Proposed 2026-12-21, not approved, nothing built or run.** Once approved, this file is
-> the pre-registration: it is frozen before any task is mined.
+> **Approved 2026-12-21 (approach A) and frozen before any task was mined.** This file is the
+> pre-registration. Any later change is listed under "Deviations", never made in place.
 
 ## Intent
 
