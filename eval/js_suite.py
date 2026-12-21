@@ -16,6 +16,7 @@ from core.process import run
 
 RUNNERS = ('mocha', 'vitest', 'jest')
 REPORTER = Path(__file__).with_name('js_reporter.mjs')
+MOCHA_REPORTER = Path(__file__).with_name('js_mocha_reporter.cjs')
 VALUED = re.compile(r'^(-R|--reporter|--reporters|--reporter-options?|-O|--outputFile|--test-reporter|--test-reporter-destination|--timeouts?|--testTimeout)$')
 # Per test, in ms: the runners' own 2 to 5 s defaults fail slow tests on a busy machine.
 LIMIT = '60000'
@@ -105,7 +106,7 @@ def tests(root, command, *, timeout, env=None):
             program = _program(root, runner)
             if not program:
                 return None
-            flags = {'mocha': ['--reporter', 'json', '--reporter-option', f'output={report}', '--timeout', LIMIT],
+            flags = {'mocha': ['--reporter', str(MOCHA_REPORTER), '--reporter-options', f'output={report}', '--timeout', LIMIT],
                      'vitest': ['--reporter=json', f'--outputFile={report}', f'--testTimeout={LIMIT}'],
                      'jest': ['--json', f'--outputFile={report}', f'--testTimeout={LIMIT}']}[runner]
             line = [node, str(program), *arguments, *flags]

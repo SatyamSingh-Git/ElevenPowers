@@ -93,3 +93,17 @@ def test_each_runner_is_given_a_minute_per_test(tmp_path, runner, flag, report):
         "const a=process.argv.slice(2).join(',');const out=a.match(/(?:output|--outputFile)=([^,]+)/)[1];"
         f"if(a.includes({json.dumps(flag)}))require('fs').writeFileSync(out,{json.dumps(json.dumps(report))});", encoding="utf8")
     assert s.tests(tmp_path, (runner, []), timeout=60) == {"a.js::ran": True}
+
+
+@needs_node
+def test_the_mocha_reporter_needs_only_what_every_mocha_gives_it(tmp_path):
+    # ws pins mocha 8, whose own JSON reporter cannot write to a file: 440 passing tests read as none.
+    home = tmp_path / "node_modules" / "mocha"
+    home.mkdir(parents=True)
+    (home / "package.json").write_text(json.dumps({"bin": {"mocha": "bin.js"}}), encoding="utf8")
+    (home / "bin.js").write_text(
+        "const a=process.argv,at=n=>a[a.indexOf(n)+1];const R=require(at('--reporter'));"
+        "const run=new (require('events'))();const test=(title,file)=>({file,fullTitle:()=>title,parent:{file:'t/a.js'}});"
+        "new R(run,{reporterOptions:{output:at('--reporter-options').slice('output='.length)}});"
+        "run.emit('pass',test('grp ok','t/a.js'));run.emit('fail',test('grp hook'));run.emit('end');", encoding="utf8")
+    assert s.tests(tmp_path, ("mocha", []), timeout=60) == {"t/a.js::grp ok": True, "t/a.js::grp hook": False}

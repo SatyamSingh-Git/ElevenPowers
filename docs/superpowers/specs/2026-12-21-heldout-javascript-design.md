@@ -118,3 +118,8 @@ check batch gives the first real figure, and the estimate is restated before the
   suite cannot finish. As in the Python study, a repository is now skipped once a parent
   commit's suite exceeds the 120 s limit, instead of trying its remaining commits. Prompted by
   undici (212 candidates), before any of its results were seen.
+- **2026-12-21, same point.** Two harness faults were fixed and eight repositories mined again
+  from the start (every one with an unread report, and node-cross-spawn, which follows them in
+  the ranking): mocha before 9.2 cannot write its JSON report to a file, so its suites read as
+  having no result; and each test now gets 60 s instead of the runners' 2 to 5 s, because a
+  sound entities test failed on a busy machine. No agent had run.
