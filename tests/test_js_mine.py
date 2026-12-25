@@ -58,7 +58,7 @@ def test_a_fix_with_a_test_that_fails_without_it_becomes_a_task(tmp_path):
     (PARENT, {**FIX, "lib.js": "exports.value = () => 3;\n"}, "the suite is not green with the fix: test/a.js::two"),
     ({**PARENT, "test/b.js": HEAD + "t('red',()=>a.ok(0));\n"}, FIX, "the suite is not green at the parent: test/b.js::red"),
     ({**PARENT, "test/a.js": HEAD}, {**FIX, "test/a.js": HEAD + WANT}, "nothing to preserve, so a regression could not be seen"),
-    ({**PARENT, "package.json": "{}"}, FIX, "test script uses none of the four runners"),
+    ({**PARENT, "package.json": "{}"}, FIX, "the main tests use none of the four runners"),
 ])
 def test_each_rejection_says_why_and_leaves_no_packages(tmp_path, parent, fix, reason):
     assert _validate(tmp_path, parent, fix) == (None, reason)

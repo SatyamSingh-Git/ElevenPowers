@@ -13,8 +13,10 @@ import shutil
 import tempfile
 
 from core.process import run
+from core.surface import TEST_NAME
 
 RUNNERS = ('mocha', 'vitest', 'jest')
+OTHERS = ('ava', 'borp', 'jasmine', 'karma', 'lab', 'qunit', 'tap', 'tape', 'uvu')
 REPORTER = Path(__file__).with_name('js_reporter.mjs')
 MOCHA_REPORTER = Path(__file__).with_name('js_mocha_reporter.cjs')
 VALUED = re.compile(r'^(-R|--reporter|--reporters|--reporter-options?|-O|--outputFile|--test-reporter|--test-reporter-destination|--timeouts?|--testTimeout)$')
@@ -42,20 +44,29 @@ def _arguments(words):
     return kept
 
 
-def command(package, script='test', depth=0):
-    """(runner, arguments) from the package's test script, following `npm run`; None if it uses another."""
-    scripts = package.get('scripts') or {}
+def _steps(scripts, script, depth=0):
     for part in re.split(r'&&|\|\||;', scripts.get(script) or ''):
         words = _words(part)
+        if words[:2] == ['npm', 'run'] and len(words) > 2 and depth < 3:
+            yield from _steps(scripts, words[2], depth + 1)
+        else:
+            yield words
+
+
+def command(package):
+    """(runner, arguments) from the package's test script, following `npm run`.
+
+    None if its first tests run another way: a runner named later covers only a side suite.
+    """
+    for words in _steps(package.get('scripts') or {}, 'test'):
         for i, word in enumerate(words):
             if word in RUNNERS:
                 rest = _arguments(words[i + 1:])
                 return (word, ['run', *(w for w in rest if w not in ('run', 'watch'))] if word == 'vitest' else rest)
             if word == 'node' and '--test' in words[i:]:
                 return 'node', _arguments(words[i + 1:])
-        if words[:2] == ['npm', 'run'] and len(words) > 2 and depth < 3:
-            if found := command(package, words[2], depth + 1):
-                return found
+            if word in OTHERS or word == 'node' and any(TEST_NAME.search(w) for w in words[i + 1:]):
+                return None
     return None
 
 

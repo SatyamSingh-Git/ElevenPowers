@@ -123,3 +123,12 @@ check batch gives the first real figure, and the estimate is restated before the
   the ranking): mocha before 9.2 cannot write its JSON report to a file, so its suites read as
   having no result; and each test now gets 60 s instead of the runners' 2 to 5 s, because a
   sound entities test failed on a busy machine. No agent had run.
+- **2026-12-25, during mining, at 33 tasks.** A project is now rejected when the first tests in
+  its test script run another way than the four runners (borp, tape, a plain `node test/x.js`),
+  even if one of the four is named later. The miner had taken that later runner, so undici's
+  113 commits tried so far were all rejected as "the fix's tests already pass without it" from
+  a small jest side suite that never ran the fix's tests. Of the 154 accepted repositories, as
+  their scripts stand on this date, only undici and esprima change; neither had given a task,
+  and the 33 kept tasks' commands are unchanged. `repos.json` still lists both, and the miner
+  rejects their commits. Known limit, left as it is: only the first test command of a script
+  is run, so a project that splits its tests over several (marked) may lose sound commits.

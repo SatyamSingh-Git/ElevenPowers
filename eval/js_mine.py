@@ -114,7 +114,7 @@ def validate(repo, sha, work, packages, *, install=install, published):
         return None, "the commit's test files are not in its tree"
     chosen = command(package)
     if not chosen:
-        return None, 'test script uses none of the four runners'
+        return None, 'the main tests use none of the four runners'
     if problem := install(base, before):
         return None, problem
     if _reachable(base, package.get('name'), published, before):

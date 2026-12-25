@@ -28,9 +28,15 @@ def _package(script, **more):
     ("node test.js", None),
     ("tape test/*.js", None),
     ("mocha-junit-thing", None),
+    ("borp test/*.js && jest", None),
+    ("npm run main && jest", None),
+    ("node test/unit-tests.js && mocha test/api-tests.js", None),
+    ("mocha a.js && karma start && node tests/pkg.test.cjs", ("mocha", ["a.js"])),
+    ("node scripts/build.js && jest", ("jest", [])),
+    ("npm run absent && jest", ("jest", [])),
 ])
 def test_the_projects_own_test_command_is_kept_without_its_reporters(script, want):
-    assert s.command(_package(script, unit="mocha x", lint="eslint .")) == want
+    assert s.command(_package(script, unit="mocha x", lint="eslint .", main="borp -p test/*.js")) == want
 
 
 def test_a_package_without_scripts_has_no_command():
