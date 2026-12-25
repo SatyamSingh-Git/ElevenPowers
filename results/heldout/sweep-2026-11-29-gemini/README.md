@@ -106,11 +106,11 @@ Between 4 and 5 the scheduled task's process was ended while it waited for the n
 window (the laptop slept from 07:08 to 08:39 on 2026-12-02); no run was in flight.
 Invocation 5 ran in an editor session.
 
-Logs: `E:\ep-gemini\sweep.log`, `sweep-2.log`, and one per later invocation; per-run records
+Logs: [`logs/`](logs/), one per invocation; per-run records
 in `runs/` (kept by `eval/keep_runs.py`, not in Git), pre-sealing records in `before-sealing/`.
 
 Invocation 3 ran in an editor session; it was stopped to move the sweep to a scheduled task
-(`E:\ep-gemini\run-windows.sh`, one invocation per window), so that closing the editor
+(`logs/run-windows.sh`, one invocation per window), so that closing the editor
 cannot kill a run. Only the driver was stopped, not its runs: the two in flight
 (`wheel-d7d625d4--ordinary--1` and `--instructed--1`) finished and graded on their own,
 without a per-slot driver log, their `result.json` the record. Invocation 3b ran in the

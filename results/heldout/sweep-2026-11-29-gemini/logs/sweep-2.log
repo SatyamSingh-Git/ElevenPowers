@@ -1,0 +1,67 @@
+ 64/240 w0 cachetools-c0fdf6ab--ordinary--0                   exit=0 graded resolved=True vacuous=False 115s requests=17 total=17 wall=147s
+ 59/240 w1 tomli-1e6e869a--instructed--0                      exit=0 graded resolved=False vacuous=None 151s requests=14 total=31 wall=167s
+ 66/240 w0 cachetools-bcf9e817--instructed--0                 exit=0 graded resolved=True vacuous=False 92s requests=13 total=44 wall=116s
+ 68/240 w0 cachetools-95e6addb--ordinary--0                   exit=0 graded resolved=True vacuous=False 199s requests=27 total=71 wall=212s
+ 61/240 w1 cachetools-ec0b97b8--ordinary--0                   exit=0 graded resolved=True vacuous=False 292s requests=28 total=99 wall=316s
+ 63/240 w1 cachetools-c0fdf6ab--instructed--0                 exit=0 graded resolved=True vacuous=False 131s requests=19 total=118 wall=159s
+ 70/240 w0 more-itertools-0e6acdf9--instructed--0             exit=0 graded resolved=True vacuous=False 97s requests=14 total=132 wall=176s
+ 65/240 w1 cachetools-bcf9e817--ordinary--0                   exit=0 graded resolved=True vacuous=False 87s requests=10 total=142 wall=112s
+ 67/240 w1 cachetools-95e6addb--instructed--0                 exit=0 graded resolved=True vacuous=False 134s requests=18 total=160 wall=146s
+ 72/240 w0 more-itertools-842a2b17--ordinary--0               exit=0 graded resolved=True vacuous=False 215s requests=35 total=195 wall=294s
+ 69/240 w1 more-itertools-0e6acdf9--ordinary--0               exit=0 graded resolved=True vacuous=False 91s requests=12 total=207 wall=169s
+ 74/240 w0 more-itertools-d992be0d--instructed--0             exit=0 graded resolved=True vacuous=False 122s requests=14 total=221 wall=208s
+ 76/240 w0 more-itertools-d64a7d69--ordinary--0               exit=0 graded resolved=True vacuous=False 99s requests=14 total=235 wall=182s
+ 71/240 w1 more-itertools-842a2b17--instructed--0             exit=0 graded resolved=True vacuous=False 187s requests=29 total=264 wall=272s
+ 73/240 w1 more-itertools-d992be0d--ordinary--0               exit=0 graded resolved=True vacuous=False 97s requests=11 total=275 wall=187s
+ 75/240 w1 more-itertools-d64a7d69--instructed--0             exit=0 graded resolved=True vacuous=False 97s requests=13 total=288 wall=184s
+ 78/240 w0 oauthlib-c951a1d0--instructed--0                   exit=0 graded resolved=False vacuous=None 368s requests=41 total=329 wall=381s
+ 80/240 w0 oauthlib-50783cff--ordinary--0                     exit=0 graded resolved=True vacuous=False 93s requests=12 total=341 wall=120s
+ 82/240 w0 charset_normalizer-017c75c2--ordinary--1           exit=0 graded resolved=True vacuous=False 75s requests=11 total=352 wall=93s
+ 84/240 w0 charset_normalizer-4b335594--instructed--1         exit=0 graded resolved=True vacuous=False 115s requests=18 total=370 wall=134s
+ 77/240 w1 oauthlib-c951a1d0--ordinary--0                     exit=0 graded resolved=False vacuous=None 348s requests=41 total=411 wall=361s
+ 86/240 w0 charset_normalizer-667b93c9--ordinary--1           exit=0 graded resolved=True vacuous=False 60s requests=10 total=421 wall=78s
+ 79/240 w1 oauthlib-50783cff--instructed--0                   exit=0 graded resolved=True vacuous=False 97s requests=17 total=438 wall=124s
+ 88/240 w0 charset_normalizer-f6afd31c--instructed--1         exit=0 graded resolved=True vacuous=False 103s requests=16 total=454 wall=122s
+ 81/240 w1 charset_normalizer-017c75c2--instructed--1         exit=0 graded resolved=True vacuous=False 71s requests=14 total=468 wall=88s
+ 83/240 w1 charset_normalizer-4b335594--ordinary--1           exit=0 graded resolved=True vacuous=False 101s requests=18 total=486 wall=120s
+ 90/240 w0 pycparser-42db2112--ordinary--1                    exit=0 graded resolved=True vacuous=False 173s requests=23 total=509 wall=187s
+ 85/240 w1 charset_normalizer-667b93c9--instructed--1         exit=0 graded resolved=True vacuous=False 73s requests=13 total=522 wall=91s
+ 87/240 w1 charset_normalizer-f6afd31c--ordinary--1           exit=0 graded resolved=True vacuous=False 108s requests=17 total=539 wall=127s
+ 92/240 w0 pycparser-7e678ac0--instructed--1                  exit=0 graded resolved=False vacuous=None 198s requests=32 total=571 wall=206s
+ 94/240 w0 pycparser-b6319dba--ordinary--1                    exit=0 graded resolved=True vacuous=False 62s requests=11 total=582 wall=74s
+ 89/240 w1 pycparser-42db2112--instructed--1                  exit=0 graded resolved=True vacuous=False 145s requests=22 total=604 wall=159s
+ 96/240 w0 pycparser-f93324c1--instructed--1                  exit=0 graded resolved=True vacuous=False 97s requests=19 total=623 wall=110s
+ 98/240 w0 iniconfig-d2dcb728--ordinary--1                    exit=0 graded resolved=True vacuous=False 74s requests=13 total=636 wall=84s
+ 91/240 w1 pycparser-7e678ac0--ordinary--1                    exit=0 graded resolved=False vacuous=None 194s requests=27 total=663 wall=202s
+100/240 w0 pyjwt-5fde08a6--instructed--1                      exit=0 graded resolved=True vacuous=False 112s requests=18 total=681 wall=127s
+ 93/240 w1 pycparser-b6319dba--instructed--1                  exit=0 graded resolved=True vacuous=False 78s requests=13 total=694 wall=90s
+ 95/240 w1 pycparser-f93324c1--ordinary--1                    exit=0 graded resolved=True vacuous=False 77s requests=13 total=707 wall=89s
+102/240 w0 pyjwt-f91ed44d--ordinary--1                        exit=0 graded resolved=False vacuous=None 179s requests=23 total=730 wall=187s
+ 97/240 w1 iniconfig-d2dcb728--instructed--1                  exit=0 graded resolved=True vacuous=False 76s requests=13 total=743 wall=86s
+104/240 w0 pyjwt-793a3027--instructed--1                      exit=0 graded resolved=True vacuous=False 87s requests=14 total=757 wall=101s
+ 99/240 w1 pyjwt-5fde08a6--ordinary--1                        exit=0 graded resolved=True vacuous=False 141s requests=27 total=784 wall=155s
+106/240 w0 pyjwt-717668ad--ordinary--1                        exit=0 graded resolved=True vacuous=False 131s requests=18 total=802 wall=145s
+101/240 w1 pyjwt-f91ed44d--instructed--1                      exit=0 graded resolved=False vacuous=None 251s requests=35 total=837 wall=259s
+103/240 w1 pyjwt-793a3027--ordinary--1                        exit=0 graded resolved=True vacuous=False 81s requests=14 total=851 wall=96s
+108/240 w0 uvicorn-31e3e00f--instructed--1                    exit=0 graded resolved=True vacuous=False 243s requests=31 total=882 wall=372s
+105/240 w1 pyjwt-717668ad--instructed--1                      exit=0 graded resolved=True vacuous=False 189s requests=25 total=907 wall=202s
+110/240 w0 uvicorn-5ac6265a--ordinary--1                      exit=0 graded resolved=True vacuous=False 149s requests=22 total=929 wall=266s
+107/240 w1 uvicorn-31e3e00f--ordinary--1                      exit=0 graded resolved=True vacuous=False 234s requests=28 total=957 wall=360s
+112/240 w0 uvicorn-cc6fea5b--instructed--1                    exit=0 graded resolved=True vacuous=False 185s requests=30 total=987 wall=287s
+109/240 w1 uvicorn-5ac6265a--instructed--1                    exit=0 graded resolved=True vacuous=False 119s requests=19 total=1006 wall=268s
+114/240 w0 uvicorn-4a959207--ordinary--1                      exit=0 graded resolved=True vacuous=False 67s requests=13 total=1019 wall=215s
+111/240 w1 uvicorn-cc6fea5b--ordinary--1                      exit=0 graded resolved=True vacuous=False 193s requests=30 total=1049 wall=297s
+116/240 w0 wrapt-15068aae--instructed--1                      exit=0 graded resolved=False vacuous=None 290s requests=22 total=1071 wall=301s
+118/240 w0 wrapt-c27d859a--ordinary--1                        exit=0 graded resolved=True vacuous=False 139s requests=18 total=1089 wall=168s
+113/240 w1 uvicorn-4a959207--instructed--1                    exit=0 graded resolved=True vacuous=False 150s requests=23 total=1112 wall=292s
+120/240 w0 wrapt-db45a2ef--instructed--1                      exit=0 graded resolved=True vacuous=False 150s requests=18 total=1130 wall=177s
+115/240 w1 wrapt-15068aae--ordinary--1                        exit=0 graded resolved=False vacuous=None 253s requests=27 total=1157 wall=264s
+117/240 w1 wrapt-c27d859a--instructed--1                      exit=0 graded resolved=True vacuous=False 133s requests=17 total=1174 wall=161s
+122/240 w0 wrapt-46d10340--ordinary--1                        exit=0 closed_book_breach resolved=True vacuous=False 349s requests=36 total=1210 wall=380s
+119/240 w1 wrapt-db45a2ef--ordinary--1                        exit=0 graded resolved=True vacuous=False 155s requests=19 total=1229 wall=182s
+124/240 w0 wheel-986a440c--instructed--1                      exit=0 graded resolved=True vacuous=False 134s requests=19 total=1248 wall=152s
+126/240 w0 wheel-d7d625d4--ordinary--1                        exit=0 host_failed resolved=False vacuous=None 8s requests=0 total=1248 wall=16s
+121/240 w1 wrapt-46d10340--instructed--1                      exit=0 host_failed resolved=False vacuous=None 23s requests=2 total=1250 wall=35s
+128/240 w0 wheel-0ca6f24e--instructed--1                      exit=0 host_failed resolved=False vacuous=None 8s requests=0 total=1250 wall=16s
+123/240 w1 wheel-986a440c--ordinary--1                        exit=0 host_failed resolved=False vacuous=None 7s requests=0 total=1250 wall=16s
+stopped: three consecutive host-side failures, last wheel-986a440c--ordinary--1: host_failed

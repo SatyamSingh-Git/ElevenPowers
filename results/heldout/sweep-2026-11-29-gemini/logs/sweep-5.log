@@ -1,0 +1,12 @@
+229/240 w1 more-itertools-0e6acdf9--ordinary--2               exit=0 graded resolved=True vacuous=False 96s requests=14 total=14 wall=200s
+232/240 w0 more-itertools-842a2b17--ordinary--2               exit=0 graded resolved=True vacuous=False 214s requests=28 total=42 wall=298s
+231/240 w1 more-itertools-842a2b17--instructed--2             exit=0 graded resolved=True vacuous=False 168s requests=33 total=75 wall=258s
+234/240 w0 more-itertools-d992be0d--instructed--2             exit=0 graded resolved=True vacuous=False 110s requests=16 total=91 wall=192s
+233/240 w1 more-itertools-d992be0d--ordinary--2               exit=0 graded resolved=True vacuous=False 100s requests=13 total=104 wall=185s
+236/240 w0 more-itertools-d64a7d69--ordinary--2               exit=0 graded resolved=True vacuous=False 80s requests=13 total=117 wall=164s
+235/240 w1 more-itertools-d64a7d69--instructed--2             exit=0 graded resolved=True vacuous=False 146s requests=15 total=132 wall=225s
+238/240 w0 oauthlib-c951a1d0--instructed--2                   exit=0 graded resolved=False vacuous=None 335s requests=45 total=177 wall=352s
+240/240 w0 oauthlib-50783cff--ordinary--2                     exit=0 graded resolved=True vacuous=False 83s requests=15 total=192 wall=110s
+237/240 w1 oauthlib-c951a1d0--ordinary--2                     exit=0 graded resolved=False vacuous=None 243s requests=38 total=230 wall=257s
+239/240 w1 oauthlib-50783cff--instructed--2                   exit=0 graded resolved=True vacuous=False 74s requests=14 total=244 wall=103s
+all slots launched
