@@ -1764,6 +1764,7 @@ window.ELEVENPOWERS_GRAPH = {
         "eval/js_reporter.mjs",
         "eval/js_mocha_reporter.cjs",
         "eval/js_rehearse.py",
+        "tests/test_js_run.py",
         "tests/test_js_rehearse.py",
         "eval/js_vacuity.py",
         "tests/test_js_source.py",

@@ -22,7 +22,9 @@ GEMINI_PAIRS = (('ordinary', 'instructed'),)
 # docs/superpowers/specs/2026-11-29-heldout-wording-design.md: each wording against the instruction.
 WORDING_PAIRS = (('generic', 'instructed'), ('tdd', 'instructed'))
 STUDIES = {'four': (FOUR_ARMS, PAIRS), 'gemini': (('ordinary', 'instructed'), GEMINI_PAIRS),
-           'wording': (('instructed', 'generic', 'tdd'), WORDING_PAIRS)}
+           'wording': (('instructed', 'generic', 'tdd'), WORDING_PAIRS),
+           # docs/superpowers/specs/2026-12-21-heldout-javascript-design.md: the Gemini study's pair and test.
+           'javascript': (('ordinary', 'instructed'), GEMINI_PAIRS)}
 
 
 def _by_task(graded, arms):
@@ -112,7 +114,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('results', type=Path, help='a JSON list of run records')
     parser.add_argument('--four-arms', action='store_true', help='the 2026-11-26 study: five pairs, Holm-adjusted')
-    parser.add_argument('--study', choices=('gemini', 'wording'), help='the 2026-11-29 studies, by their designs')
+    parser.add_argument('--study', choices=('gemini', 'wording', 'javascript'), help='the 2026-11-29 studies, by their designs')
     args = parser.parse_args()
     records = json.loads(args.results.read_text(encoding='utf8'))
     study = 'four' if args.four_arms else args.study

@@ -8,12 +8,12 @@ independent review before sealing, a push after each task.
 mutation-checked; report readers written from captured output; no change to the four sealed
 Python studies' results; Python 3.11 floor.
 
-- [ ] **1. Suite runner** (`eval/js_suite.py`): `tests(root, runner, node) -> {test id: passed}`
+- [x] **1. Suite runner** (`eval/js_suite.py`): `tests(root, runner, node) -> {test id: passed}`
   or None when no report was written, for mocha, vitest, node:test and jest.
-- [ ] **2. Revert probe** (`eval/js_vacuity.py`): same result shape as
+- [x] **2. Revert probe** (`eval/js_vacuity.py`): same result shape as
   `eval.heldout_vacuity.vacuity`; set comparison, new files deleted, survive control.
-- [ ] **3. Repository rule** (`eval/js_source.py`): ranking to accepted repositories, reasons kept.
-- [ ] **4. Environment and canary** (`eval/js_env.py`): dated install, scripts off, own-package check.
+- [x] **3. Repository rule** (`eval/js_source.py`): ranking to accepted repositories, reasons kept.
+- [x] **4. Environment and canary** (`eval/js_env.py`): dated install, scripts off, own-package check.
 - [ ] **5. Mine and rehearse** (`eval/js_mine.py`): validation, `heldout_sample.sample` for the
   order and cap; corpus and rejections under `results/heldout-js/`. Stop below 20 tasks.
 - [ ] **6. Runner support** (`eval/heldout_run.py`): grade a JavaScript task, network rule

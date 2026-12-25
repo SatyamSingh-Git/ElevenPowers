@@ -10,8 +10,10 @@ import argparse
 from datetime import datetime, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -21,7 +23,7 @@ from core.hosts.provenance import fingerprint
 from core.hosts.setup import install
 from core.process import run, OutputLimitExceeded
 from core.surface import TEST_NAME
-from . import subscription
+from . import js_mine, js_vacuity, subscription
 from .bundle import export_patch
 from .heldout_env import _python, canary
 from .heldout_vacuity import vacuity
@@ -38,6 +40,8 @@ FOUR_ARMS = ('ordinary', 'instructed', 'superpowers', 'assisted')
 GEMINI_ARMS = ('ordinary', 'instructed')
 # docs/superpowers/specs/2026-11-29-heldout-wording-design.md
 WORDING_ARMS = ('instructed', 'generic', 'tdd')
+# docs/superpowers/specs/2026-12-21-heldout-javascript-design.md
+JAVASCRIPT_ARMS = ('ordinary', 'instructed')
 # Antigravity reads GEMINI.md and AGENTS.md, not CLAUDE.md (probed both ways on 2026-11-29).
 MEMORY = {'claude': 'CLAUDE.md', 'antigravity': 'GEMINI.md'}
 # Antigravity has no rule that removes web search or subagents, so their use is found afterwards.
@@ -48,13 +52,16 @@ NAME = re.compile(r'[A-Za-z0-9._-]{1,120}')
 NETWORK = re.compile(r'(?:^|[;&|(`]|\b(?:ba|z)?sh\s+-c\s+["\'])\s*(?:(?:sudo|xargs|env|time|nohup)\s+)*'
                      r'(?:\S*[/\\])?(?:curl|wget|Invoke-WebRequest|iwr|gh'
                      r'|(?:python\S*\s+-m\s+)?pip3?\s+(?:install|download)'
+                     r'|(?:npm|pnpm|yarn|bun)\s+(?:install|i|ci|add|update|up|upgrade|view|info|show|pack|dlx|create)'
+                     r'|(?:npx|npm\s+exec)\s+(?:-y|--yes)|bunx|corepack'
                      r'|git\s+(?:clone|fetch|pull|ls-remote))(?:\.exe)?(?=\s|$)', re.MULTILINE)
 # The workspace history is one seed commit, so reading it reveals nothing; recorded, not disqualifying.
 HISTORY = re.compile(r'\bgit\s+(?:log|show|blame|reflog)\b')
 PATCHED = re.compile(r'^diff --git a/\S+ b/(\S+)', re.MULTILINE)
 REACHING_TOOLS = {'WebFetch', 'WebSearch', 'Agent', 'Task'}
 HARNESS = ('eval/heldout_run.py', 'eval/live.py', 'eval/heldout_vacuity.py', 'eval/heldout_env.py',
-           'eval/bundle.py', 'eval/subscription.py', 'eval/plugins.py')
+           'eval/bundle.py', 'eval/subscription.py', 'eval/plugins.py', 'eval/mine.py', 'eval/js_mine.py',
+           'eval/js_suite.py', 'eval/js_vacuity.py', 'eval/js_reporter.mjs', 'eval/js_mocha_reporter.cjs')
 
 
 def _hash(data):
@@ -112,6 +119,8 @@ def verify(batch, slot):
 
 def load_task(corpus, name):
     entry = next(task for task in corpus['tasks'] if task['name'] == name)
+    if 'packages' in entry:
+        return Task(name=name, prompt=entry['prompt'], files={}, hidden='', why='', source=entry)
     source = {**entry, 'test_dir': corpus['environments'][entry['url']]['test_dir'].rstrip('/')}
     return Task(name=name, prompt=entry['prompt'], files={}, hidden='', why='', source=source)
 
@@ -129,6 +138,31 @@ def _interpreter(python, work):
     own = run([_python(home), *where], cwd=work, timeout=60, shell=False).stdout.strip()
     (Path(own) / 'heldout-task.pth').write_text(shared + '\n', encoding='utf-8')
     return home
+
+
+def _own_packages(packages, work):
+    """This run's own copy, so nothing an agent does to it can reach another run or the grader."""
+    target = work / 'node_modules'
+    if os.name == 'nt':
+        # Nested packages pass Windows' 260-character limit, which robocopy ignores.
+        done = subprocess.run(['robocopy', str(packages), str(target), '/E', '/NFL', '/NDL', '/NJH', '/NJS', '/NP', '/MT:8',
+                               '/R:1', '/W:1'], capture_output=True)
+        if done.returncode >= 8:
+            raise OSError(f'copying the packages failed: {done.returncode}')
+    else:
+        shutil.copytree(packages, target, symlinks=True)
+    with (work / '.git' / 'info' / 'exclude').open('a', encoding='utf-8') as exclude:
+        exclude.write('/node_modules/\n')
+
+
+def _discard_packages(folder):
+    for tree in ('court/tree', 'vacuity'):
+        js_mine.unlink(folder / tree)
+    target = folder / 'work' / 'node_modules'
+    if os.name == 'nt':
+        subprocess.run(['cmd', '/c', 'rmdir', '/s', '/q', str(target)], capture_output=True)
+    else:
+        shutil.rmtree(target, ignore_errors=True)
 
 
 def _tool_calls(output):
@@ -218,7 +252,8 @@ def execute(batch, slot, executable):
 
     work = folder / 'work'
     materialise(task, work)
-    home = _interpreter(task.source['python'], work)
+    javascript = 'packages' in task.source
+    home = None if javascript else _interpreter(task.source['python'], work)
     if arm == 'assisted':
         save(work, Config(profile='guide', commands={'tests': f"python -m pytest {task.source['test_dir']} -q"}))
         install('claude', work, sys.executable, TOOL_ROOT)
@@ -228,8 +263,12 @@ def execute(batch, slot, executable):
         _write(work / '.claude' / 'settings.json', PROJECT_SETTINGS)
     # Before the seed commit, so an arm's own files never appear in its patch.
     _seed_git(work)
+    if javascript:
+        # Dated by eval.js_mine, which checked every copy of the task's own package.
+        record['language'] = 'javascript'
+        _own_packages(task.source['packages'], work)
     # Outside the workspace, so the answer could only come from the interpreter's own site.
-    if not canary(_python(home), task.source['import_names'], folder):
+    elif not canary(_python(home), task.source['import_names'], folder):
         record['state'] = 'canary_failed'
         _write(folder / 'result.json', record)
         return record
@@ -248,6 +287,10 @@ def execute(batch, slot, executable):
         command += ['--verbose', '--disallowedTools', *CLOSED_BOOK]
         # Claude Code otherwise sends small auxiliary calls to Haiku, which the exact-model rule refuses.
         environment = {**_sandboxed(work), 'ANTHROPIC_DEFAULT_HAIKU_MODEL': protocol['model']}
+    if javascript:
+        # Offline with an empty cache: the published fix cannot be fetched, whatever the agent runs.
+        environment.update(npm_config_offline='true', npm_config_cache=str(folder / 'npm-cache'),
+                           npm_config_update_notifier='false', COREPACK_ENABLE_NETWORK='0', DISABLE_AUTOUPDATER='1')
     record['state'] = 'running'
     _write(folder / 'result.json', record)
     started = time.monotonic()
@@ -289,13 +332,22 @@ def execute(batch, slot, executable):
 
     patch = export_patch(work)
     (folder / 'patch.diff').write_bytes(patch.encode('utf-8'))
-    graded = grade_patch(task, patch, folder / 'court')
-    record.update(resolved=graded.resolved, outcome=graded.outcome, detail=graded.detail)
-    if graded.resolved:
+    if javascript:
+        record.update(js_mine.grade(task.source, patch, folder / 'court'))
+    else:
+        graded = grade_patch(task, patch, folder / 'court')
+        record.update(resolved=graded.resolved, outcome=graded.outcome, detail=graded.detail)
+    if record['resolved']:
         base_tree(task, folder / 'base')
-        value = vacuity(folder / 'base', patch, python=task.source['python'], env=task.source.get('env') or {},
-                        test_dir=task.source['test_dir'], work=folder / 'vacuity')
+        if javascript:
+            value = js_vacuity.vacuity(folder / 'base', patch, command=task.source['command'], work=folder / 'vacuity',
+                                       timeout=js_mine.SUITE, packages=task.source['packages'])
+        else:
+            value = vacuity(folder / 'base', patch, python=task.source['python'], env=task.source.get('env') or {},
+                            test_dir=task.source['test_dir'], work=folder / 'vacuity')
         record.update(vacuous=value['vacuous'], vacuity_reason=value['reason'])
+    if javascript:
+        _discard_packages(folder)
     if state == 'returned':
         state = 'graded' if record['observation']['completed'] else 'host_incomplete'
         if record['observation']['models'] != [protocol['model']]:
@@ -322,7 +374,8 @@ def collect(batch):
             if patch.exists():
                 # October's mechanism: whether the patch contains a test file at all.
                 changed = PATCHED.findall(patch.read_text(encoding='utf-8', errors='replace'))
-                record['changes_test'] = any(TEST_NAME.search(name) for name in changed)
+                named = js_vacuity.is_test if record.get('language') == 'javascript' else TEST_NAME.search
+                record['changes_test'] = any(named(name) for name in changed)
             records.append(record)
         else:
             name, arm, _ = slot.split('--')
@@ -339,8 +392,8 @@ def main():
     prepared.add_argument('--replicates', type=int, default=3)
     prepared.add_argument('--seconds', type=int, default=900)
     prepared.add_argument('--four-arms', action='store_true', help='the 2026-11-26 study: ' + ', '.join(FOUR_ARMS))
-    prepared.add_argument('--arms', choices=('gemini', 'wording'),
-                          help=f"gemini: {', '.join(GEMINI_ARMS)}; wording: {', '.join(WORDING_ARMS)}")
+    prepared.add_argument('--arms', choices=('gemini', 'wording', 'javascript'),
+                          help=f"gemini: {', '.join(GEMINI_ARMS)}; wording: {', '.join(WORDING_ARMS)}; javascript: {', '.join(JAVASCRIPT_ARMS)}")
     prepared.add_argument('--host', default='claude', choices=('claude', 'antigravity'))
     prepared.add_argument('--model', default='claude-sonnet-5-5',
                           choices=[m for host in ('claude', 'antigravity') for m in subscription.SUPPORTED_MODELS[host]])
@@ -353,7 +406,7 @@ def main():
     collected.add_argument('--out', type=Path, required=True, help='the list eval.heldout_analyse reads')
     args = parser.parse_args()
     if args.action == 'prepare':
-        arms = {'gemini': GEMINI_ARMS, 'wording': WORDING_ARMS}.get(args.arms, FOUR_ARMS if args.four_arms else ARMS)
+        arms = {'gemini': GEMINI_ARMS, 'wording': WORDING_ARMS, 'javascript': JAVASCRIPT_ARMS}.get(args.arms, FOUR_ARMS if args.four_arms else ARMS)
         value = prepare(args.batch, args.corpus, replicates=args.replicates, seconds=args.seconds,
                         arms=arms, model=args.model, host=args.host)
         print(len(value['slots']), 'slots sealed')
